@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-01",
+  "statut": "brouillon",
+  "slug": "quoicoubeh",
+  "mot": "Quoicoubeh",
+  "aussi_ecrit": [
+    "quoicoubeuh",
+    "quoicoubé",
+    "quoicoubaka",
+    "quoi feur"
+  ],
+  "prononciation": "kwa-kou-bè",
+  "nature": "interjection",
+  "definition": "« Quoicoubeh » ne veut rien dire : c'est un piège. Dès que tu lâches « Quoi ? », l'ado te répond « Quoicoubeh ! » et il a gagné. C'est la version 2023 du vieux « Quoi ? — Feur ! », avec ses petits frères : « Hein ? — Apayinye ! » ou « Qui ? — Quirikiki ! ».",
+  "definition_courte": "Piège sans aucun sens quand tu dis « quoi ? »",
+  "origine": "Le 5 décembre 2022, le TikTokeur Camsko La Vache (@camskolavache) publie une vidéo où il piège sa classe avec « quoicoubeh ». Le jeu explose dans les cours de récré début 2023 : la presse s'en empare dès janvier, et en mars David Le Cailler y ajoute une danse de victoire vue des millions de fois. La phrase-appât la plus connue : « T'as les cramptés ? ». Le youtubeur Fililala l'a même fait à Emmanuel Macron. Aucun dictionnaire ne l'a retenu.",
+  "exemple": "— Maman, t'as vu mes cramptés ? — Tes quoi ? — Quoicoubeh !",
+  "traduction_boomer": "Coiffeur ! Version turbo, et sans le moindre sens.",
+  "gene_parent": 5,
+  "etat": "en-declin",
+  "rarete": "legendaire",
+  "apparu": "2022",
+  "meme": {
+    "description": "Une vidéo TikTok de Camsko La Vache, publiée en décembre 2022 : il piège ses camarades et ses profs en classe, attend leur « Quoi ? » et répond « Quoicoubeh ! ». En mars 2023, David Le Cailler piège la personne qui le filme puis enchaîne une danse de victoire, qui devient le geste officiel du piège.",
+    "plateforme": "TikTok",
+    "annee": "2022",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIIe siècle",
+      "dit": "Faire un calembour",
+      "incarne": "Le marquis de Bièvre, champion des jeux de mots à la cour de Louis XVI"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Une blague Carambar",
+      "incarne": "Les devinettes imprimées sur l'emballage des Carambar"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Tu l'as dit, bouffi !",
+      "incarne": "Les Nuls et leurs fausses pubs sur Canal+"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Quoi ? Feur !",
+      "incarne": "La cour de récré, bien avant Internet"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Ça, c'est fait",
+      "incarne": "La série Caméra Café sur M6"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Quoicoubeh",
+      "incarne": "Camsko La Vache et ses vidéos pièges sur TikTok"
+    }
+  ],
+  "genealogie": [
+    "Calembour",
+    "Blague Carambar",
+    "Tu l'as dit bouffi",
+    "Feur",
+    "Ça c'est fait",
+    "Quoicoubeh"
+  ],
+  "trendle": {
+    "reponse": "TEMA",
+    "libelle": "Téma",
+    "indices": [
+      "C'est un verbe, souvent à l'impératif.",
+      "On le lance pour attirer l'attention de quelqu'un sur un truc.",
+      "C'est du verlan.",
+      "4 lettres, et à l'endroit ça donne « mater ».",
+      "Un boomer dirait : « Regarde-moi ça ! »"
+    ],
+    "explication": "« Téma », c'est « mater » en verlan : « regarde ». Souvent suivi de « la taille du rat »."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Le langage : terrain de jeu adolescent",
+      "source": "Sciences Ouest",
+      "url": "https://www.espace-sciences.org/sciences-ouest/422/dossier/le-langage-terrain-de-jeu-adolescent",
+      "langue": "fr",
+      "pourquoi": "Deux linguistes de Rennes expliquent pourquoi les ados inventent des mots : pour poser leur signature sur le monde."
+    },
+    {
+      "type": "article",
+      "titre": "What is behind the craze for nonsense made-up words in French?",
+      "source": "The Connexion",
+      "url": "https://www.connexionfrance.com/magazine/what-is-behind-the-craze-for-nonsense-made-up-words-in-french/592325",
+      "langue": "en",
+      "pourquoi": "Quoicoubeh, « apanyae » et compagnie : d'où vient la mode des mots qui ne veulent rien dire."
+    },
+    {
+      "type": "livre",
+      "titre": "Je parle comme je suis. Ce que nos mots disent de nous",
+      "auteur": "Julie Neveux",
+      "editeur": "Grasset",
+      "annee": "2020",
+      "pourquoi": "La linguiste qui voit dans « quoicoubeh » un « cri de l'âge bête » décrypte ce que nos mots du XXIe siècle disent de nous."
+    }
+  ],
+  "sources": [
+    "https://knowyourmeme.com/memes/quoicoubeh",
+    "https://www.parismatch.be/actualites/societe/2023/04/19/quoicoubeh-que-veut-dire-cette-expression-qui-ne-quitte-plus-la-bouche-des-jeunes-22S6KYQFZNFMFJ3M7UZRVNFKLM/",
+    "https://www.tomsguide.fr/quoicoubeh-que-signifie-cette-expression-utilisee-par-les-ados/",
+    "https://www.letemps.ch/societe/quoicoubeh-veut-dire-cette-nouvelle-expression-favorite-ados"
+  ]
+}
