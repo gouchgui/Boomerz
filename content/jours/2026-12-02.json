@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-02",
+  "statut": "brouillon",
+  "slug": "guez",
+  "mot": "Guez",
+  "aussi_ecrit": [
+    "être guez",
+    "c'est guez",
+    "trop guez"
+  ],
+  "prononciation": "guèz",
+  "nature": "adjectif",
+  "definition": "« Guez », ça veut dire nul, raté, pas terrible. Un film guez, un jeu guez, et toi, peut-être, guez en maths. C'est le petit mot sec que les ados collent sur tout ce qui les déçoit.",
+  "definition_courte": "Nul, raté, de mauvaise qualité",
+  "origine": "Le mot ne vient ni de l'anglais ni d'Afrique : il est 100 % français. La piste la plus citée, par Presse-citron comme par Le Bonbon, en fait la fin de « merguez », raccourcie à sa dernière syllabe. Une autre hypothèse y voit un bout de « dégueulasse ». Au printemps 2026, « guez » s'affiche partout sur X : en avril, des internautes l'utilisent pour descendre Prime Video ou le scénario du jeu Crimson Desert. Le Bonbon le range dans ses « nouvelles expressions de jeunes que vous allez entendre partout en 2026 ». Aucun dictionnaire ne l'a encore retenu.",
+  "exemple": "Franchement, la saison 2 est guez, j'ai lâché au deuxième épisode.",
+  "traduction_boomer": "C'est nul. Ou, pour les puristes : c'est tarte.",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2026",
+  "meme": {
+    "description": "Pas de vidéo culte, mais une avalanche de posts sur X au printemps 2026 : « c'est trop dommage que la plateforme soit guez comme ça » pour Prime Video, « l'histoire est guez mais tout le reste est incroyable » pour le jeu Crimson Desert. Le verdict tient en un mot, et il ne fait pas de quartier.",
+    "plateforme": "X",
+    "annee": "2026",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Ridicule",
+      "incarne": "Les Précieuses ridicules de Molière, en 1659"
+    },
+    {
+      "epoque": "1960",
+      "dit": "C'est tarte",
+      "incarne": "Les yéyés et le magazine Salut les copains"
+    },
+    {
+      "epoque": "1980",
+      "dit": "C'est nul",
+      "incarne": "Les Nuls et leurs fausses pubs sur Canal+"
+    },
+    {
+      "epoque": "1990",
+      "dit": "C'est pourri",
+      "incarne": "La cassette VHS qui saute pile au meilleur moment"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Ça craint",
+      "incarne": "Le Nokia 3310 et ses SMS à 160 caractères"
+    },
+    {
+      "epoque": "2020",
+      "dit": "C'est guez",
+      "incarne": "Les posts de X qui démolissent une série ou un jeu vidéo"
+    }
+  ],
+  "genealogie": [
+    "Ridicule",
+    "Tarte",
+    "Nul",
+    "Pourri",
+    "Ça craint",
+    "Guez"
+  ],
+  "trendle": {
+    "reponse": "KHEY",
+    "libelle": "Khey",
+    "indices": [
+      "C'est un nom qu'on lance souvent en début de phrase.",
+      "Il vient de l'arabe du Maghreb.",
+      "Il désigne quelqu'un de très proche, pas forcément de ta famille.",
+      "4 lettres, et ça commence par un K.",
+      "Un boomer dirait : « mon pote » ou « mon frangin »."
+    ],
+    "explication": "« Khey », de l'arabe « khouya » (mon frère), c'est le pote, le frère de cœur."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Que signifie l’expression “guez” qu’on voit partout sur les réseaux sociaux ?",
+      "source": "Presse-citron",
+      "url": "https://www.presse-citron.net/que-signifie-lexpression-guez-quon-voit-partout-sur-les-reseaux-sociaux/",
+      "langue": "fr",
+      "pourquoi": "Les exemples repérés sur X et les deux pistes d'origine du mot : la merguez ou le « dégueulasse »."
+    },
+    {
+      "type": "article",
+      "titre": "L'époque écope de l'apocope",
+      "source": "La Libre",
+      "url": "https://www.lalibre.be/2010/10/16/lepoque-ecope-de-lapocope-ECGWNDSF4ZG77LAYNCRGFZCDUM/",
+      "langue": "fr",
+      "pourquoi": "Prof, maths, écolo : notre manie de raccourcir les mots ne date pas des ados, et elle s'accélère depuis les années 1960."
+    },
+    {
+      "type": "livre",
+      "titre": "Comment tu tchatches ! Dictionnaire du français contemporain des cités",
+      "auteur": "Jean-Pierre Goudaillier",
+      "editeur": "Maisonneuve et Larose",
+      "annee": "1997",
+      "pourquoi": "Le linguiste montre comment l'argot des jeunes coupe, retourne et recycle les mots, comme « guez » l'a fait avec la merguez."
+    }
+  ],
+  "sources": [
+    "https://www.presse-citron.net/que-signifie-lexpression-guez-quon-voit-partout-sur-les-reseaux-sociaux/",
+    "https://www.lebonbon.fr/paris/wtf/20-nouvelles-expressions-de-jeunes-en-2025/"
+  ]
+}
