@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-03",
+  "statut": "brouillon",
+  "slug": "crash-out",
+  "mot": "Crash out",
+  "aussi_ecrit": [
+    "crashout",
+    "crash-out",
+    "crashing out"
+  ],
+  "prononciation": "krach-aoute",
+  "nature": "verbe / nom",
+  "definition": "« Crash out », ça veut dire péter un câble : perdre d'un coup le contrôle de ses nerfs, sous la colère, la honte ou la fatigue. Ça va de la vraie crise devant tout le monde au drame minuscule, genre le livreur qui oublie tes frites. Et un « crashout », c'est la crise elle-même, ou la personne qui démarre au quart de tour.",
+  "definition_courte": "Péter un câble, perdre ses nerfs d'un coup",
+  "origine": "Avant, « to crash out » voulait surtout dire s'écrouler de sommeil. Le sens « péter les plombs » vient de l'anglais afro-américain : Dictionary.com en trouve des traces en ligne dès 2013. Le rappeur de Baton Rouge (Louisiane) NBA YoungBoy l'a popularisé en 2017 avec le morceau « Stepped On » et sa phrase « crash out if I'm nervous ». Début 2024, TikTok s'en empare et le mot explose. L'American Dialect Society le classe parmi les finalistes de son mot de l'année 2024, et Merriam-Webster l'ajoute à sa rubrique argot. En France, Elle Belgique y consacre un article en octobre 2025, et en 2026 Euronews le range parmi les mots d'argot de la Gen Alpha les plus recherchés sur Google.",
+  "exemple": "Si mon train a encore vingt minutes de retard, je crash out en direct sur le quai.",
+  "traduction_boomer": "Péter les plombs. Ou, version tonton : sortir de ses gonds.",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "epique",
+  "apparu": "2024",
+  "meme": {
+    "description": "Sur TikTok, le hashtag #crashout aligne des milliers de vidéos de gens qui craquent, en vrai ou pour rire : à cause d'un ex, d'un jeu vidéo, d'une commande ratée. Certains classent même leurs pires crashouts, comme un palmarès. Le plus souvent, c'est de l'auto-dérision : « si mon vol est retardé, je vais crash out ».",
+    "plateforme": "TikTok",
+    "annee": "2024",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "Antiquité",
+      "dit": "La colère d'Achille",
+      "incarne": "L'Iliade d'Homère, qui s'ouvre sur la colère du héros"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Piquer une crise",
+      "incarne": "Les colères de Louis de Funès au cinéma"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Péter les plombs",
+      "incarne": "John McEnroe qui hurle sur l'arbitre à Wimbledon"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Péter un câble",
+      "incarne": "Michael Douglas dans le film Chute libre, en 1993"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Péter un boulon",
+      "incarne": "Le coup de tête de Zidane en finale de la Coupe du monde 2006"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Crash out",
+      "incarne": "Les vidéos #crashout sur TikTok"
+    }
+  ],
+  "genealogie": [
+    "Colère d'Achille",
+    "Piquer une crise",
+    "Péter les plombs",
+    "Péter un câble",
+    "Péter un boulon",
+    "Crash out"
+  ],
+  "trendle": {
+    "reponse": "CHOKBAR",
+    "libelle": "Chokbar",
+    "indices": [
+      "On le dit quand une nouvelle te coupe le souffle.",
+      "C'est une déformation d'un mot français tout à fait banal.",
+      "On peut l'être par un prix, un ragot ou un résultat de match.",
+      "7 lettres, et ça commence par CHOK.",
+      "Un boomer dirait : « je suis sous le choc »."
+    ],
+    "explication": "« Chokbar », c'est « choqué » passé à la moulinette de l'argot : estomaqué, sidéré, sur le cul."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Tendance \"crash out\" : et si péter un câble était devenu cool ?",
+      "source": "Elle Belgique",
+      "url": "https://www.elle.be/fr/461924-tendance-crash-out-et-si-peter-un-cable-etait-devenu-cool.html",
+      "langue": "fr",
+      "pourquoi": "Pourquoi craquer en public, sous l'œil de la caméra, est devenu une façon presque assumée de dire que tout déborde."
+    },
+    {
+      "type": "article",
+      "titre": "Why are people crashing out? Emotional breakdowns have gone viral",
+      "source": "Northeastern Global News",
+      "url": "https://news.northeastern.edu/2025/07/08/why-gen-z-is-crashing-out-emotional-breakdowns/",
+      "langue": "en",
+      "pourquoi": "Un linguiste et des psychologues expliquent d'où vient le mot et quand une crise de nerfs devient un vrai signal d'alarme."
+    },
+    {
+      "type": "livre",
+      "titre": "Génération anxieuse",
+      "auteur": "Jonathan Haidt",
+      "editeur": "Les Arènes",
+      "annee": "2025",
+      "pourquoi": "Le psychologue américain relie l'arrivée du smartphone à la montée du stress chez les ados, le terreau des crashouts."
+    }
+  ],
+  "sources": [
+    "https://www.dictionary.com/e/slang/crash-out/",
+    "https://www.merriam-webster.com/slang/crash-out",
+    "https://news.northeastern.edu/2025/07/08/why-gen-z-is-crashing-out-emotional-breakdowns/",
+    "https://www.elle.be/fr/461924-tendance-crash-out-et-si-peter-un-cable-etait-devenu-cool.html",
+    "https://fr.euronews.com/2026/09/28/de-chud-a-bop-les-termes-dargot-gen-alpha-les-plus-recherches-en-2026-a-ce-jour"
+  ]
+}
