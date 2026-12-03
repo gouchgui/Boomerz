@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-04",
+  "statut": "brouillon",
+  "slug": "pain",
+  "mot": "Pain",
+  "aussi_ecrit": [
+    "un pain",
+    "mon pain",
+    "avoir un pain",
+    "la boulangerie est ouverte"
+  ],
+  "prononciation": "pin, comme la baguette",
+  "nature": "nom",
+  "definition": "Un « pain », c'est une personne que tu trouves belle, ou carrément ton crush. Ça marche pour les filles comme pour les garçons. « Mon pain », c'est la personne qui te fait craquer, et quand il y a plein de gens canons au même endroit, on dit que « la boulangerie est ouverte ».",
+  "definition_courte": "Une personne craquante, ton crush",
+  "origine": "Le mot vient du nouchi, l'argot né dans les quartiers d'Abidjan, en Côte d'Ivoire, à la fin des années 1970. Il mélange le français avec le dioula, le baoulé ou l'anglais, et le Petit Larousse a fait entrer le mot « nouchi » dans ses pages en 2020. Porté par le rap, le zouglou et le coupé-décalé, cet argot traverse la Méditerranée : « gaou » avec Magic System en 2002, « goumin » chez MHD en 2021. « Pain » suit le même chemin et explose sur TikTok et X en 2025. En juin 2025, Netflix France en fait même un tweet de promo. Fin 2025, Presse-citron lui consacre un article, puis Le Bonbon, Paris Match Belgique et The Connexion le rangent parmi les expressions de jeunes de 2026. En novembre 2026, le média Afrique XXI le cite parmi les mots que la langue française doit au nouchi.",
+  "exemple": "Je ne peux pas aller au mariage en jogging, il paraît que la boulangerie sera ouverte.",
+  "traduction_boomer": "Un beau gosse, une belle plante. Ou, version mamie : un bon parti.",
+  "gene_parent": 4,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2025",
+  "meme": {
+    "description": "Sur X et TikTok, la phrase « la boulangerie est ouverte » accompagne les photos de soirées, de mariages ou de tapis rouges remplis de gens canons. Les variantes pleuvent : le « pain brioché » est le crush ultime, le « pain perdu » un ancien crush, et Netflix France a même comparé deux acteurs façon « pain chaud vs pain de la veille ».",
+    "plateforme": "X et TikTok",
+    "annee": "2025",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "Antiquité",
+      "dit": "Un Adonis",
+      "incarne": "Adonis, le jeune homme si beau qu'Aphrodite en tombe amoureuse, dans la mythologie grecque"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Un jeune premier",
+      "incarne": "Alain Delon dans Plein Soleil, en 1960"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Un canon",
+      "incarne": "Les posters de Sophie Marceau après La Boum"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Une bombe",
+      "incarne": "Leonardo DiCaprio dans Titanic, en 1997"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Un BG",
+      "incarne": "Les commentaires « t tro bg » sous les photos Skyblog"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Un pain",
+      "incarne": "« La boulangerie est ouverte » sur X et TikTok"
+    }
+  ],
+  "genealogie": [
+    "Adonis",
+    "Jeune premier",
+    "Canon",
+    "Bombe",
+    "BG",
+    "Pain"
+  ],
+  "trendle": {
+    "reponse": "GOUMIN",
+    "libelle": "Goumin",
+    "indices": [
+      "Ce mot a fait le voyage d'Abidjan jusqu'aux cours de récré françaises.",
+      "Le rappeur MHD l'a glissé dans un morceau en 2021.",
+      "On l'a quand son crush ne répond plus, ou pire, quand il s'en va.",
+      "6 lettres, et ça commence par GOU.",
+      "Un boomer dirait : « avoir un chagrin d'amour »."
+    ],
+    "explication": "« Goumin », c'est le chagrin d'amour en nouchi, l'argot d'Abidjan. Et souvent, c'est ton pain qui te met dans le goumin."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Ce que la langue française doit au nouchi, l’argot d’Abidjan",
+      "source": "Afrique XXI",
+      "url": "https://afriquexxi.info/Ce-que-la-langue-francaise-doit-au-nouchi-l-argot-d-Abidjan",
+      "langue": "fr",
+      "pourquoi": "Un reportage qui raconte comment l'argot des rues d'Abidjan, du zouglou au rap français, a fini dans la bouche des ados de France, « pain » compris."
+    },
+    {
+      "type": "article",
+      "titre": "Que signifie l'expression \"pain\" qu'on voit partout sur les réseaux sociaux ?",
+      "source": "Presse-citron",
+      "url": "https://www.presse-citron.net/que-signifie-lexpression-pain-quon-voit-partout-sur-les-reseaux-sociaux/",
+      "langue": "fr",
+      "pourquoi": "Pour tout le vocabulaire de la boulangerie amoureuse, du « pain brioché » au « pain perdu », et la façon dont les marques s'en sont emparées."
+    },
+    {
+      "type": "livre",
+      "titre": "Comment tu tchatches ! Dictionnaire du français contemporain des cités",
+      "auteur": "Jean-Pierre Goudaillier",
+      "editeur": "Maisonneuve et Larose",
+      "annee": "1997",
+      "pourquoi": "Le linguiste montre comment le parler des jeunes emprunte aux langues des familles venues d'Afrique et d'ailleurs, bien avant TikTok."
+    }
+  ],
+  "sources": [
+    "https://www.presse-citron.net/que-signifie-lexpression-pain-quon-voit-partout-sur-les-reseaux-sociaux/",
+    "https://www.parismatch.be/actualites/societe/2026/04/14/on-vous-a-recemment-qualifie-de-pain-vous-devriez-vous-rejouir-voici-ce-que-cela-signifie-55YJHCHL7RBZFLVL57OVVNBCBE/",
+    "https://www.lebonbon.fr/paris/wtf/20-nouvelles-expressions-de-jeunes-en-2025/",
+    "https://lebonbon.fr/paris/wtf/25-expressions-a-deja-bannir-2026/",
+    "https://www.connexionfrance.com/magazine/phrases-used-by-young-people-in-france-in-2026/782136",
+    "https://afriquexxi.info/Ce-que-la-langue-francaise-doit-au-nouchi-l-argot-d-Abidjan"
+  ]
+}
