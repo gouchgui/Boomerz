@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-05",
+  "statut": "brouillon",
+  "slug": "sah",
+  "mot": "Sah",
+  "aussi_ecrit": [
+    "sahh",
+    "en sah",
+    "t'es sah",
+    "sah quel plaisir"
+  ],
+  "prononciation": "sa, avec un h qui racle un peu",
+  "nature": "adjectif / interjection",
+  "definition": "« Sah » veut dire « vrai », « sérieux » ou « sérieusement ». Tout seul, c'est un cri du cœur : « Sah ! ». En question, « t'es sah ? », ça veut dire « t'es sérieux ? ». Et « en sah », c'est « en vrai », pour annoncer une parole franche.",
+  "definition_courte": "Vrai, sérieux, sérieusement",
+  "origine": "Le mot vient de l'arabe dialectal du Maghreb, notamment d'Algérie et du Maroc : « ṣaḥḥ » (صح) veut dire « c'est vrai », « c'est juste ». Il est cousin de l'arabe classique « sahih », « authentique ». Longtemps cantonné à l'argot des quartiers, il rejoint « wesh », « wallah » ou « seum » dans la grande famille des mots arabes du français des jeunes. Il décolle sur les réseaux à partir de 2017, puis explose en 2019 avec le mème « sah quel plaisir », repris notamment par le compte Twitter RebeuDeter. Consécration en décembre 2020 : le ministère des Sports tweete lui-même « Sah quel plaisir ! » après une victoire des handballeuses françaises à l'Euro, ce qui fait jaser. En 2026, les dictionnaires en ligne pour parents, comme Dictionnaires.com, lui consacrent encore une fiche.",
+  "exemple": "Ma mère a dit oui pour la soirée sans poser une seule question. T'es sah ?",
+  "traduction_boomer": "Sans blague ? Ou, version solennelle : parole d'honneur.",
+  "gene_parent": 4,
+  "etat": "en-forme",
+  "rarete": "commune",
+  "apparu": "2017",
+  "meme": {
+    "description": "Une phrase toute simple, « Je vais me faire un café allongé, sah quel plaisir ! », devient en 2019 un mème sur Twitter : on colle « sah quel plaisir » à tous les petits bonheurs de la vie, du premier jour de vacances au plat préféré. Même le ministère des Sports finit par le tweeter, en décembre 2020.",
+    "plateforme": "Twitter (X)",
+    "annee": "2019",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Ma foi !",
+      "incarne": "Les valets bavards des comédies de Molière"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Sans blague ?",
+      "incarne": "Les copains de l'émission Salut les copains, sur Europe 1"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Sans déc' ?",
+      "incarne": "Le franc-parler de Coluche"
+    },
+    {
+      "epoque": "1990",
+      "dit": "T'es sérieux ?",
+      "incarne": "La Haine, de Mathieu Kassovitz, en 1995"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Sur ma vie !",
+      "incarne": "Les textos en langage SMS sur les téléphones à clapet"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Sah",
+      "incarne": "Le mème « sah quel plaisir » sur Twitter"
+    }
+  ],
+  "genealogie": [
+    "Ma foi",
+    "Sans blague",
+    "Sans déc'",
+    "T'es sérieux",
+    "Sur ma vie",
+    "Sah"
+  ],
+  "trendle": {
+    "reponse": "WALLAH",
+    "libelle": "Wallah",
+    "indices": [
+      "Ce mot vient de l'arabe et veut dire, mot à mot, « par Dieu ».",
+      "On le glisse à la fin d'une phrase pour qu'on te croie.",
+      "Il fait souvent équipe avec « sah » : « sah wallah ».",
+      "6 lettres, et ça commence par WAL.",
+      "Un boomer dirait : « je te jure »."
+    ],
+    "explication": "« Wallah », c'est « je te jure », emprunté à l'arabe. Et quand on veut vraiment être cru, on dit « sah wallah » : vrai de vrai, juré craché."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "\"Une langue qui va bien\" : comment le rap et le hip-hop transforment le français quotidien ?",
+      "source": "Euronews",
+      "url": "https://fr.euronews.com/2026/02/22/une-langue-qui-va-bien-comment-le-rap-et-le-hip-hop-transforment-le-francais-quotidien",
+      "langue": "fr",
+      "pourquoi": "Comment le rap a fait entrer dans le français de tous les jours des mots venus de la darija, l'arabe du Maghreb, de « wesh » aux refrains de PNL."
+    },
+    {
+      "type": "article",
+      "titre": "Journée mondiale de langue arabe: le français doit plus aux Arabes qu'aux Gaulois",
+      "source": "RTBF",
+      "url": "https://www.rtbf.be/article/journee-mondiale-de-langue-arabe-le-francais-doit-plus-aux-arabes-qu-aux-gaulois-9792925",
+      "langue": "fr",
+      "pourquoi": "Pour rappeler que « sah » n'est pas le premier : de « toubib » à « sucre », le français emprunte à l'arabe depuis des siècles."
+    },
+    {
+      "type": "livre",
+      "titre": "Nos ancêtres les Arabes. Ce que notre langue leur doit",
+      "auteur": "Jean Pruvost",
+      "editeur": "JC Lattès",
+      "annee": "2017",
+      "pourquoi": "Le lexicologue raconte, mot après mot, l'histoire des centaines de mots que le français a empruntés à l'arabe au fil des siècles."
+    }
+  ],
+  "sources": [
+    "https://www.demotivateur.fr/lifestyle/sah-l-origine-et-la-signification-de-ce-mot-28004",
+    "https://www.laculturegenerale.com/sah-definition-signification-origine-arabe/",
+    "https://www.dictionnaires.com/ado/sah.html",
+    "https://minutepunchline.com/glossaire/sah/"
+  ]
+}
