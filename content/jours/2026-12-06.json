@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-06",
+  "statut": "brouillon",
+  "slug": "mogging",
+  "mot": "Mogging",
+  "aussi_ecrit": [
+    "mog",
+    "mogger",
+    "se faire mog",
+    "mogged"
+  ],
+  "prononciation": "mo-guingue",
+  "nature": "nom / verbe (« il m'a mog »)",
+  "definition": "Le « mogging », c'est le fait d'écraser quelqu'un par la comparaison : être plus beau, plus grand, plus stylé ou plus fort que lui, au point de l'éclipser. « Il m'a mog », ça veut dire « à côté de lui, je n'existais plus ». Ça se dit pour un physique, une tenue, une perf sportive, et même pour rire d'une voiture ou d'un chien.",
+  "definition_courte": "Éclipser quelqu'un par la comparaison",
+  "origine": "Le mot vient de l'anglais « AMOG », l'acronyme de « Alpha Male of the Group », le mâle dominant de la bande. Selon Dictionary.com, le sigle circule dès le début des années 2000 dans la manosphère, ces forums masculinistes en ligne. Dans les années 2010, les forums de looksmaxxing, où des garçons cherchent à optimiser leur apparence, le raccourcissent en « mog » et en font un verbe, avec des dérivés comme « jawmogging » (gagner à la mâchoire). En 2023, L'ADN le range déjà dans le lexique des looksmaxxers. Puis le mot sort de sa niche sur TikTok, Instagram et X, où il devient une blague : on « mog » ses amis sur une photo de groupe, ou en marchant dans la rue. En septembre 2026, une étude des recherches Google relayée par Euronews le place dans le top 10 de l'argot de la Gen Alpha. Consécration le 3 novembre 2026 : le dictionnaire britannique Collins en fait son mot de l'année, après une hausse d'usage de 210 % en un an.",
+  "exemple": "Sur la photo de classe, Théo s'est mis à côté du nouveau qui fait 1,90 m. Il s'est fait mog, le pauvre.",
+  "traduction_boomer": "Il lui a fait de l'ombre. Ou, version plus vache : à côté de lui, il ne faisait pas le poids.",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "epique",
+  "apparu": "années 2010",
+  "meme": {
+    "description": "Sur TikTok et Instagram, la tendance du « walk-mogging » : quelqu'un passe devant la caméra avec une démarche de défilé et « écrase » tous ceux qui marchent autour. On « mog » aussi sur les photos de groupe, et même sur les montagnes russes, en gardant un visage impassible pendant que les autres hurlent. En 2026, la patineuse olympique américaine Alysa Liu s'en amuse elle aussi en parlant de sa stratégie pour « mog ».",
+    "plateforme": "TikTok",
+    "annee": "2026",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Éclipser",
+      "incarne": "Louis XIV, le Roi-Soleil, qui fait pâlir toute la cour de Versailles"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Lui faire de l'ombre",
+      "incarne": "Alain Delon, trop beau pour laisser une chance aux autres sur l'affiche"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Il ne fait pas le poids",
+      "incarne": "Top Gun, Maverick et Iceman qui se toisent en lunettes d'aviateur"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Il l'a mis à l'amende",
+      "incarne": "Zidane et ses deux têtes en finale de la Coupe du monde 1998"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Il l'a mis minable",
+      "incarne": "Usain Bolt qui fête sa victoire avant la ligne, aux Jeux de Pékin en 2008"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Il l'a mog",
+      "incarne": "Les vidéos de walk-mogging sur TikTok"
+    }
+  ],
+  "genealogie": [
+    "Éclipser",
+    "Faire de l'ombre",
+    "Pas faire le poids",
+    "Mettre à l'amende",
+    "Mettre minable",
+    "Mogging"
+  ],
+  "trendle": {
+    "reponse": "MEWING",
+    "libelle": "Mewing",
+    "indices": [
+      "Ce mot porte le nom d'une famille d'orthodontistes britanniques.",
+      "C'est une technique : on colle la langue contre le palais, bouche fermée.",
+      "Le but rêvé : une mâchoire bien carrée, comme sur les filtres.",
+      "6 lettres, et on dirait un chat qui miaule en anglais.",
+      "Les ados le font en silence, un doigt sur la bouche, puis le long de la mâchoire."
+    ],
+    "explication": "Le « mewing », c'est la technique qui consiste à plaquer sa langue contre le palais pour sculpter sa mâchoire. Popularisé sur TikTok par les looksmaxxers, ceux-là mêmes qui ont lancé le « mogging ». Son efficacité n'est pas démontrée."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Les looksmaxxers, ces hommes aux accents mascu désireux d'avoir la mâchoire carrée",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/nouveaux-usages/les-looksmaxxers-ces-hommes-qui-piquent-la-routine-beaute-des-youtubeuses-de-2010/",
+      "langue": "fr",
+      "pourquoi": "Plongée dans la communauté des looksmaxxers, d'où vient le mot, avec son lexique et ses dérives les plus inquiétantes."
+    },
+    {
+      "type": "article",
+      "titre": "Après Metoo, la pensée masculiniste gagne les esprits",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/nouveaux-usages/apres-metoo-la-pensee-masculiniste-gagne-les-esprits/",
+      "langue": "fr",
+      "pourquoi": "Entretien avec la journaliste Pauline Ferrari sur la manosphère, ce monde en ligne où l'« alpha » à l'origine du mot est un idéal."
+    },
+    {
+      "type": "livre",
+      "titre": "Formés à la haine des femmes. Comment les masculinistes infiltrent les réseaux sociaux",
+      "auteur": "Pauline Ferrari",
+      "editeur": "JC Lattès",
+      "annee": "2023",
+      "pourquoi": "L'enquête de référence en français pour comprendre comment ces idées arrivent jusque sur le téléphone des collégiens."
+    },
+    {
+      "type": "livre",
+      "titre": "Mensonge romantique et vérité romanesque",
+      "auteur": "René Girard",
+      "editeur": "Grasset",
+      "annee": "1961",
+      "pourquoi": "Le classique sur le désir mimétique : on veut ce que veut l'autre, et la rivalité naît de la comparaison. Le mogging avant l'heure."
+    }
+  ],
+  "sources": [
+    "https://fr.euronews.com/2026/11/03/collins-choisit-mogging-comme-mot-de-lannee-2026",
+    "https://www.dictionary.com/culture/slang/mog",
+    "https://fr.euronews.com/2026/09/28/de-chud-a-bop-les-termes-dargot-gen-alpha-les-plus-recherches-en-2026-a-ce-jour",
+    "https://www.ladn.eu/nouveaux-usages/les-looksmaxxers-ces-hommes-qui-piquent-la-routine-beaute-des-youtubeuses-de-2010/"
+  ]
+}
