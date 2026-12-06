@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-07",
+  "statut": "brouillon",
+  "slug": "no-cap",
+  "mot": "No cap",
+  "aussi_ecrit": [
+    "cap",
+    "nocap",
+    "c'est cap",
+    "no cap 🧢"
+  ],
+  "prononciation": "no-kap",
+  "nature": "expression (et « cap », nom : un mytho)",
+  "definition": "« No cap », ça veut dire « sans mentir », « pour de vrai ». On l'ajoute à une phrase pour jurer qu'on n'exagère pas. À l'inverse, « c'est cap » ou juste « cap », ça veut dire « c'est faux, tu mens ». En commentaire, on remplace souvent le mot par l'émoji casquette 🧢, parce que « cap », en anglais, c'est aussi une casquette.",
+  "definition_courte": "Sans mentir, pour de vrai",
+  "origine": "Le verbe « to cap » vient de l'argot afro-américain, où il veut dire se vanter, exagérer, mentir. Selon Dictionary.com, cet usage remonte au début des années 1900. Dans les années 1960, le « capping » désigne aussi les joutes d'insultes entre copains. Dans le rap, le rappeur texan Willie D parle déjà de « high capping » (frimer) en 1989. Mais c'est à Atlanta que « no cap » explose : en 2017, Future et Young Thug sortent un morceau qui s'appelle tout simplement « No Cap ». Le dictionnaire Merriam-Webster l'ajoute à sa liste des « mots à surveiller ». L'expression passe ensuite de Twitter à TikTok, puis traverse l'Atlantique avec le rap US. En septembre 2026, une étude des recherches Google relayée par Euronews range « cap / no cap » dans le top 10 des expressions de la Gen Alpha les plus recherchées.",
+  "exemple": "J'ai fini mes devoirs avant le goûter, no cap. Bon, sauf les maths.",
+  "traduction_boomer": "Je te jure. Croix de bois, croix de fer. Sur ma vie.",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2017",
+  "meme": {
+    "description": "Dans les commentaires TikTok et Instagram, l'émoji casquette 🧢 sert à dire « mytho ! » sous une vidéo trop belle pour être vraie. Et quand quelqu'un raconte un exploit, toute la section commentaires lui demande : « no cap ? ».",
+    "plateforme": "TikTok",
+    "annee": "2020",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Foi d'animal",
+      "incarne": "La Cigale de La Fontaine, qui jure à la Fourmi de la rembourser « avant l'oût »"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Croix de bois, croix de fer, si je mens je vais en enfer",
+      "incarne": "Les serments de cour de récré, doigts croisés dans le dos"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Juré craché",
+      "incarne": "Le pacte entre copains, avec un vrai crachat par terre"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Sur la tête de ma mère",
+      "incarne": "Le serment suprême des cours de collège, main levée"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Sérieux de chez sérieux",
+      "incarne": "Les messages MSN tapés en majuscules pour être cru"
+    },
+    {
+      "epoque": "2020",
+      "dit": "No cap",
+      "incarne": "L'émoji casquette 🧢 sous les vidéos TikTok"
+    }
+  ],
+  "genealogie": [
+    "Foi d'animal",
+    "Croix de bois, croix de fer",
+    "Juré craché",
+    "Sur la tête de ma mère",
+    "Sérieux de chez sérieux",
+    "No cap"
+  ],
+  "trendle": {
+    "reponse": "SHEESH",
+    "libelle": "Sheesh",
+    "indices": [
+      "Cette interjection existe en anglais depuis des décennies, bien avant TikTok.",
+      "Elle sert à montrer qu'on est impressionné, ou un peu choqué.",
+      "Plus on l'étire, plus on est épaté : on peut tenir la dernière syllabe longtemps.",
+      "6 lettres, et elle commence comme « shampoing ».",
+      "On la lâche devant un dunk, une tenue de folie ou une note de 20/20, en grimaçant d'admiration."
+    ],
+    "explication": "« Sheesh », c'est l'interjection qui veut dire « waouh » ou « eh bah dis donc ». Vieille exclamation anglaise, elle a connu une seconde jeunesse sur TikTok, où on la prononce en la faisant durer."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Appreciation or appropriation? How Black culture is shaping Gen Z slang",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/appreciation-appropriation-black-culture-shaping-gen-z-slang-rcna265993",
+      "langue": "en",
+      "pourquoi": "Des linguistes montrent que « cap », « rizz » ou « slay » viennent de l'anglais afro-américain, et posent la question de l'appropriation."
+    },
+    {
+      "type": "article",
+      "titre": "Les emprunts aux langues étrangères appauvrissent‑ils les pratiques linguistiques des jeunes ?",
+      "source": "The Conversation (repris par la RTBF)",
+      "url": "https://www.rtbf.be/article/les-emprunts-aux-langues-etrangeres-appauvrissent-ils-les-pratiques-linguistiques-des-jeunes-11695012",
+      "langue": "fr",
+      "pourquoi": "Une chercheuse en sciences du langage explique pourquoi « flex », « crush » ou « wesh » enrichissent le français au lieu de l'appauvrir."
+    },
+    {
+      "type": "article",
+      "titre": "Followers, spoiler… Arrêtons de paniquer avec les anglicismes",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/nouveaux-usages/anglicisme-linguistes-atterrees-livre/",
+      "langue": "fr",
+      "pourquoi": "De quoi rassurer les parents qui entendent leurs enfants parler à moitié anglais : l'emprunt est vieux comme la langue."
+    },
+    {
+      "type": "livre",
+      "titre": "Le français va très bien, merci",
+      "auteur": "Les Linguistes atterrées",
+      "editeur": "Gallimard (Tracts)",
+      "annee": "2023",
+      "pourquoi": "Un petit livre de linguistes qui démonte, avec humour, les idées reçues sur le déclin du français."
+    }
+  ],
+  "sources": [
+    "https://www.dictionary.com/culture/slang/no-cap",
+    "https://www.merriam-webster.com/wordplay/word-were-watching-cap",
+    "https://fr.euronews.com/2026/09/28/de-chud-a-bop-les-termes-dargot-gen-alpha-les-plus-recherches-en-2026-a-ce-jour",
+    "https://www.buzzwebzine.fr/lexique/cap-no-cap/"
+  ]
+}
