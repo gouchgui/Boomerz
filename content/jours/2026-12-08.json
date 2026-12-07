@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-08",
+  "statut": "brouillon",
+  "slug": "situationship",
+  "mot": "Situationship",
+  "aussi_ecrit": [
+    "situationship",
+    "situation-ship",
+    "situation ship",
+    "situationships"
+  ],
+  "prononciation": "si-tchou-é-cheune-chip",
+  "nature": "nom (de l'anglais)",
+  "definition": "Une « situationship », c'est une relation amoureuse floue : on se voit, on se plaît, on passe du temps ensemble, mais on n'est pas officiellement en couple. Plus que des amis, moins qu'un couple. Personne ne pose la question « on est quoi, nous deux ? », et c'est justement ça le problème quand l'un des deux s'attache plus que l'autre.",
+  "definition_courte": "Une relation floue, ni amis ni couple",
+  "origine": "Le mot anglais colle « situation » et « relationship » (relation). Le dictionnaire Merriam-Webster date sa première apparition connue de 2008. Selon Dictionary.com, il reste confidentiel jusqu'au milieu des années 2010, puis la presse américaine le popularise. Il explose sur TikTok à partir de fin 2020 : en 2022, L'ADN note que les recherches Google atteignent un record et que le hashtag #situationship frôle le milliard de vues, la RTBF parle même de plus d'un milliard et demi. En novembre 2023, Oxford le retient parmi les huit finalistes de son mot de l'année, face à « parasocial » (c'est « rizz » qui gagnera).",
+  "exemple": "Ça fait six mois qu'ils se voient tous les week-ends, mais il ne l'a pas présentée à ses potes : c'est une situationship.",
+  "traduction_boomer": "On se fréquente. Une amourette sans lendemain. « C'est pas mon copain, c'est un ami. »",
+  "gene_parent": 4,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2020",
+  "meme": {
+    "description": "Sur TikTok, sous #situationship, des milliers de vidéos racontent la même histoire : on a tout d'un couple (les séries ensemble, les messages à 2 h du matin, le surnom), sauf le titre. Le gag récurrent : la personne qui ose enfin demander « on est quoi, nous deux ? », et le silence gêné qui suit.",
+    "plateforme": "TikTok",
+    "annee": "2021",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Une tendre amitié",
+      "incarne": "La Carte de Tendre de Madeleine de Scudéry (Clélie, 1654), où l'on risque de se perdre dans le lac d'Indifférence"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Une aventure",
+      "incarne": "L'amour libre de l'après-68, sans bague ni promesse"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Un flirt",
+      "incarne": "La Boum, les slows et les « tu veux sortir avec moi ? » pas toujours tranchés"
+    },
+    {
+      "epoque": "1990",
+      "dit": "On se voit, sans plus",
+      "incarne": "Ross et Rachel dans Friends, et leur éternel « on faisait une pause ! »"
+    },
+    {
+      "epoque": "2000",
+      "dit": "C'est compliqué",
+      "incarne": "Le statut amoureux « C'est compliqué » sur Facebook"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Situationship",
+      "incarne": "Les vidéos TikTok #situationship et la question qui tue : « on est quoi, nous deux ? »"
+    }
+  ],
+  "genealogie": [
+    "Tendre amitié",
+    "Une aventure",
+    "Un flirt",
+    "On se voit, sans plus",
+    "C'est compliqué",
+    "Situationship"
+  ],
+  "trendle": {
+    "reponse": "STAN",
+    "libelle": "Stan",
+    "indices": [
+      "Ce mot vient du titre d'une chanson sortie en 2000.",
+      "Le personnage de cette chanson écrit des lettres de plus en plus folles à son idole.",
+      "Aujourd'hui, c'est un nom et un verbe : on peut l'être, ou le faire.",
+      "4 lettres, et c'est aussi un prénom américain.",
+      "C'est un fan absolu, voire un peu trop : « je stan Aya Nakamura »."
+    ],
+    "explication": "« Stan », c'est un fan obsessionnel. Le mot vient de la chanson « Stan » d'Eminem (2000), où un admirateur écrit des lettres de plus en plus inquiétantes au rappeur. Sur les réseaux, il est devenu un verbe : « stan » quelqu'un, c'est le soutenir à fond."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Amour : c'est quoi le « situationship » ?",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/nouveaux-usages/amour-cest-quoi-le-situationship-que-pratique-la-generation-z/",
+      "langue": "fr",
+      "pourquoi": "Pourquoi la Gen Z a fait de cette zone grise, entre amitié et amour, un mode de relation presque par défaut."
+    },
+    {
+      "type": "livre",
+      "titre": "La Fin de l'amour. Enquête sur un désarroi contemporain",
+      "auteur": "Eva Illouz",
+      "editeur": "Seuil",
+      "annee": "2020",
+      "pourquoi": "Une sociologue explique comment applis de rencontre et peur de l'engagement ont rendu les relations plus floues et plus fragiles."
+    },
+    {
+      "type": "livre",
+      "titre": "L'Amour liquide. De la fragilité des liens entre les hommes",
+      "auteur": "Zygmunt Bauman",
+      "editeur": "Fayard (Pluriel)",
+      "annee": "2010",
+      "pourquoi": "Le classique qui, bien avant TikTok, décrivait des liens amoureux qu'on veut forts mais faciles à défaire."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/dictionary/situationship",
+    "https://www.dictionary.com/culture/slang/situationship",
+    "https://www.ladn.eu/nouveaux-usages/amour-cest-quoi-le-situationship-que-pratique-la-generation-z/",
+    "https://www.rtbf.be/article/le-situationship-cette-nouvelle-relation-amoureuse-sans-engagement-11115985",
+    "https://corp.oup.com/news/eight-words-go-head-to-head-for-oxford-word-of-the-year-2023/"
+  ]
+}
