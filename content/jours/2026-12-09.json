@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-09",
+  "statut": "brouillon",
+  "slug": "main-character",
+  "mot": "Main character",
+  "aussi_ecrit": [
+    "main character energy",
+    "maincharacter",
+    "syndrome du main character",
+    "i'm the main character"
+  ],
+  "prononciation": "méïne ka-rak-teur",
+  "nature": "nom (de l'anglais)",
+  "definition": "Être le « main character », c'est se voir comme le personnage principal de sa propre vie, comme dans un film. Marcher sous la pluie avec ses écouteurs, c'est une scène. Partir en vacances seul, c'est un générique de début. La « main character energy », c'est cette confiance en soi un peu cinéma. Mais attention : dit sur un ton moqueur, ça veut dire que tu te crois le centre du monde.",
+  "definition_courte": "Se voir comme le héros de sa propre vie",
+  "origine": "L'expression anglaise veut dire « personnage principal », un terme de cinéma et de jeu vidéo. Elle décolle sur TikTok en mai 2020, en plein confinement : selon Know Your Meme, le 11 mai 2020, une utilisatrice publie la première vidéo connue où elle se filme en héroïne de film en faisant le tour de son quartier. Des milliers d'autres suivent, avec ralentis et musique de générique. Dictionary.com fait naître « main character » et « main character energy » sur les réseaux en 2020. En France, L'ADN raconte la tendance dès mai 2021. Son revers critique, le « main character syndrome », désigne les gens qui se croient au centre de tout.",
+  "exemple": "Elle a mis sa playlist triste et regardé la pluie par la fenêtre du bus pendant tout le trajet : pure main character energy.",
+  "traduction_boomer": "Se prendre pour une star. Se faire son cinéma. « Il se prend pour le nombril du monde. »",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2020",
+  "meme": {
+    "description": "Au printemps 2020, sur TikTok, des jeunes confinés se filment comme dans la bande-annonce d'un film : balade au ralenti, verre de vin sur le balcon, regard perdu vers l'horizon. Le texte à l'écran dit « Moi, quand je suis le personnage principal ». La tendance tourne vite à l'autodérision.",
+    "plateforme": "TikTok",
+    "annee": "2020",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XIXe siècle",
+      "dit": "Un héros de roman",
+      "incarne": "Emma Bovary, qui rêve sa vie comme dans les romans qu'elle dévore"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Se faire son cinéma",
+      "incarne": "Les héros de la Nouvelle Vague, cigarette au bec et monologue intérieur"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Se la jouer star",
+      "incarne": "Les clips de MTV et le baladeur Walkman, bande-son de sa propre vie"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Se prendre pour le nombril du monde",
+      "incarne": "Le Truman Show (1998), l'homme dont toute la vie est filmée"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Faire son show",
+      "incarne": "La téléréalité, du Loft à la Star Academy"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Main character",
+      "incarne": "Les TikTok « main character » du confinement, ralentis et musique de film compris"
+    }
+  ],
+  "genealogie": [
+    "Héros de roman",
+    "Se faire son cinéma",
+    "Se la jouer star",
+    "Le nombril du monde",
+    "Faire son show",
+    "Main character"
+  ],
+  "trendle": {
+    "reponse": "VIBE",
+    "libelle": "Vibe",
+    "indices": [
+      "Ce mot anglais vient de « vibration ».",
+      "Les hippies l'utilisaient déjà dans les années 1960 pour parler des « bonnes ondes ».",
+      "On peut la « checker », et on la juge souvent en une seconde en entrant dans une pièce.",
+      "4 lettres, et elle peut être bonne ou mauvaise.",
+      "C'est l'ambiance, l'atmosphère : « grave la vibe de ce resto »."
+    ],
+    "explication": "« Vibe », c'est l'ambiance ou l'énergie que dégage un lieu, une personne ou un moment. Raccourci de « vibration », le mot circulait déjà chez les hippies (« good vibes ») avant de revenir en force avec les réseaux sociaux."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "« Main character » sur TikTok : mettre en scène sa vie comme dans un film",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/media-mutants/reseaux-sociaux/ado-emmenage-erreur-residence-retraites-tiktok/",
+      "langue": "fr",
+      "pourquoi": "Comment, pendant la pandémie, la Gen Z s'est mise à filmer son quotidien comme un film, entre autodérision et besoin d'échapper à la solitude."
+    },
+    {
+      "type": "article",
+      "titre": "Main character syndrome",
+      "source": "Aeon",
+      "url": "https://aeon.co/essays/why-main-character-syndrome-is-philosophically-dangerous",
+      "langue": "en",
+      "pourquoi": "Une philosophe explique pourquoi se raconter sa vie comme un film dont on est la star peut nous éloigner des autres."
+    },
+    {
+      "type": "livre",
+      "titre": "La Mise en scène de la vie quotidienne. 1. La présentation de soi",
+      "auteur": "Erving Goffman",
+      "editeur": "Éditions de Minuit",
+      "annee": "1973",
+      "pourquoi": "Le classique de sociologie qui montrait, bien avant TikTok, qu'on joue tous un rôle devant les autres, comme au théâtre."
+    }
+  ],
+  "sources": [
+    "https://www.dictionary.com/culture/slang/main-character-energy",
+    "https://knowyourmeme.com/memes/im-the-main-character",
+    "https://sherpas.com/blog/parents/a/main-character",
+    "https://www.ladn.eu/media-mutants/reseaux-sociaux/ado-emmenage-erreur-residence-retraites-tiktok/"
+  ]
+}
