@@ -7,14 +7,14 @@
  *   INSTAGRAM_TOKEN   jeton Meta (secret GitHub, jamais dans le code)
  *   INSTAGRAM_ID      identifiant du compte Instagram (facultatif : retrouvé avec le jeton sinon)
  *   MODE              "publier" (par défaut) ou "test" (tout vérifier, ne rien publier)
- *   DATE_FICHE        AAAA-MM-JJ (facultatif, par défaut : aujourd'hui à Paris)
- *   PLANIFIE          "oui" quand c'est le déclenchement automatique du matin
+ *   DATE_FICHE        AAAA-MM-JJ (facultatif ; par défaut : le plus ancien mot du site pas encore sur Instagram)
+ *   PLANIFIE          "oui" pour les déclenchements automatiques (créneaux de 8 h et 18 h, un post maximum par créneau)
  *   ATTENTE_MAX_MIN   minutes d'attente maximale des images en ligne (30 par défaut)
  *
  * Codes de sortie : 0 = publié, déjà publié ou rien à faire normalement ; 1 = problème (e-mail d'alerte).
  */
 const fs = require("fs");
-const { SITE, maintenantParis, lireFiche, lireJournal, ecrireJournal, dateFr } = require("./commun");
+const { SITE, maintenantParis, lireFiche, toutesLesFiches, lireJournal, ecrireJournal, dateFr } = require("./commun");
 const { NB_DIAPOS } = require("./gabarit");
 const { legende } = require("./legende");
 
@@ -92,14 +92,41 @@ async function dejaSurInstagram(compteId, fiche) {
   return (r.data || []).find((m) => (m.caption || "").includes(`« ${fiche.mot} »`) && Date.now() - new Date(m.timestamp).getTime() < 20 * 3600000);
 }
 
+/* Premier mot du site : tout ce qui a été publié depuis part sur Instagram, dans l'ordre. */
+const DEBUT = "2026-11-10";
+
 async function main() {
   const maintenant = maintenantParis();
-  const date = process.env.DATE_FICHE || maintenant.date;
-  dire(`## Instagram · ${dateFr(date)}${TEST ? " · MODE TEST (rien ne sera publié)" : ""}`);
-
-  if (process.env.PLANIFIE === "oui" && maintenant.heure < 8) sortie(0, `Il est ${maintenant.heure} h à Paris : trop tôt, le prochain déclenchement publiera.`);
-
   const journal = lireJournal();
+
+  /* Deux créneaux par jour : le matin (8 h) et le soir (18 h), heure de Paris. */
+  let creneau = null;
+  if (process.env.PLANIFIE === "oui") {
+    if (maintenant.heure >= 8 && maintenant.heure < 12) creneau = `${maintenant.date} matin`;
+    else if (maintenant.heure >= 18 && maintenant.heure < 22) creneau = `${maintenant.date} soir`;
+    else sortie(0, `Il est ${maintenant.heure} h à Paris : hors créneau, le prochain déclenchement publiera.`);
+    if (Object.values(journal.publications).some((p) => p.creneau === creneau)) sortie(0, `Déjà un post sur le créneau « ${creneau} ».`);
+  }
+
+  /* Sans date imposée : le plus ancien mot publié sur le site et pas encore sur Instagram. */
+  let date = process.env.DATE_FICHE;
+  if (!date) {
+    const enAttente = toutesLesFiches().filter((f) => f.statut === "publie" && f.date >= DEBUT && f.date <= maintenant.date && !journal.publications[f.date]);
+    if (enAttente.length) {
+      date = enAttente[0].date;
+      if (enAttente.length > 1) console.log(`${enAttente.length} mots en attente de publication sur Instagram.`);
+    } else {
+      dire(`## Instagram · ${dateFr(maintenant.date)}`);
+      const auj = lireFiche(maintenant.date);
+      if (creneau && creneau.endsWith("soir")) sortie(0, "Instagram est à jour : rien à publier ce soir.");
+      if (!auj) sortie(1, `Pas de fiche pour le ${maintenant.date} : rien n'est publié. La préparation de la veille a sans doute échoué.`);
+      if (auj.statut === "bloque") sortie(0, `La fiche du jour (« ${auj.mot} ») est bloquée : rien n'est publié, comme prévu.`);
+      if (auj.statut !== "publie") sortie(TEST ? 0 : 1, `La fiche du jour (« ${auj.mot} ») est encore en « ${auj.statut} » : rien n'est publié. La mise en ligne de la nuit a sans doute échoué.`);
+      sortie(0, "Instagram est à jour : le mot du jour est déjà publié.");
+    }
+  }
+  dire(`## Instagram · fiche du ${dateFr(date)}${TEST ? " · MODE TEST (rien ne sera publié)" : ""}`);
+
   if (journal.publications[date] && !TEST) sortie(0, `Déjà publié le ${date} : ${journal.publications[date].lien || journal.publications[date].id}.`);
 
   const fiche = lireFiche(date);
@@ -133,7 +160,7 @@ async function main() {
   let lien = "";
   try { lien = (await api("GET", post.id, { fields: "permalink" })).permalink || ""; } catch { /* le lien est un bonus */ }
 
-  journal.publications[date] = { id: post.id, lien, mot: fiche.mot, publie_le: new Date().toISOString() };
+  journal.publications[date] = { id: post.id, lien, mot: fiche.mot, publie_le: new Date().toISOString(), creneau: creneau || "manuel" };
   ecrireJournal(journal);
   sortie(0, `**Publié :** « ${fiche.mot} » ${lien}`);
 }

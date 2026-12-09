@@ -1,7 +1,9 @@
-# Boomerz · publie le mot du jour sur Instagram, chaque matin vers 8 h (heure de Paris).
-# Les horaires GitHub sont en heure universelle (UTC) :
-#   6 h 05 UTC = 8 h 05 à Paris en été, 7 h 05 en hiver (le script attend alors le passage suivant)
-#   7 h 05 UTC = 8 h 05 à Paris en hiver, 9 h 05 en été (déjà publié : rien ne se passe)
+# Boomerz · publie les mots du site sur Instagram, dans l'ordre, du plus ancien au plus récent.
+# Deux créneaux par jour, 8 h et 18 h (heure de Paris), un post au maximum par créneau.
+# Une fois Instagram à jour, seul le créneau de 8 h publie (le mot du jour).
+# Les horaires GitHub sont en heure universelle (UTC), d'où deux passages par créneau :
+#   6 h 05 et 16 h 05 UTC = 8 h 05 et 18 h 05 à Paris en été (7 h 05 et 17 h 05 en hiver : hors créneau, rien ne se passe)
+#   7 h 05 et 17 h 05 UTC = 8 h 05 et 18 h 05 à Paris en hiver (9 h 05 et 19 h 05 en été : créneau déjà servi)
 # Lancement manuel : onglet Actions › « Instagram · publication » › Run workflow (mode test par défaut).
 name: Instagram · publication
 
@@ -9,6 +11,8 @@ on:
   schedule:
     - cron: "5 6 * * *"
     - cron: "5 7 * * *"
+    - cron: "5 16 * * *"
+    - cron: "5 17 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -17,7 +21,7 @@ on:
         options: [test, publier]
         default: test
       date:
-        description: "Date de la fiche (AAAA-MM-JJ). Vide = aujourd'hui."
+        description: "Date de la fiche (AAAA-MM-JJ). Vide = le prochain mot en attente."
         required: false
         default: ""
 

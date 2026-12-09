@@ -44,7 +44,7 @@ Tu prépares la fiche du mot de DEMAIN pour le site Boomerz (dico de la Gen Z po
    - la rubrique « Pour aller plus loin » (titre, média ou auteur, lien) ;
    - les sources ;
    - pour finir : « Sans réponse de ta part, cette fiche sera en ligne cette nuit à 1 h. Pour la modifier ou la bloquer, écris dans la conversation Boomerz. »
-   - puis cette ligne : « Elle partira aussi sur Instagram (@boomerz.67) demain vers 8 h, en carrousel de 6 visuels. Une fiche bloquée ne part pas sur Instagram. »
+   - puis cette ligne : « Elle partira aussi sur Instagram (@boomerz.67) en carrousel de 6 visuels : demain vers 8 h, ou un peu plus tard si Instagram rattrape encore les anciens mots. Une fiche bloquée ne part pas sur Instagram. »
 
 ---
 
@@ -62,15 +62,15 @@ Tu publies le mot du jour du site Boomerz.
 
 ---
 
-## Tâche 3 · Instagram (chaque matin vers 8 h, heure de Paris, sans Claude)
+## Tâche 3 · Instagram (vers 8 h et 18 h, heure de Paris, sans Claude)
 
 Cette tâche ne passe pas par Claude : elle tourne toute seule sur GitHub (onglet **Actions** du dépôt).
 
 **Ce qui se passe**
 
 1. **Dès qu'une fiche est enregistrée** (brouillon de 6 h 38, correction, publication), le workflow « Visuels Instagram » fabrique les 6 visuels du carrousel (`insta/<date>/1.jpg` à `6.jpg`, 1080 × 1350) et les range dans le dépôt. `build.js` ne les met en ligne (https://boomerz.org/insta/<date>/1.jpg) qu'une fois la fiche publiée. Une fiche `bloque` n'a pas de visuels.
-2. **Vers 8 h**, le workflow « Instagram · publication » :
-   - ne fait rien si la fiche du jour est `bloque` ;
+2. **Vers 8 h et vers 18 h**, le workflow « Instagram · publication » publie le plus ancien mot du site (depuis « NPC », le 10/11/2026) qui n'est pas encore sur Instagram : un post au maximum par créneau. Tant qu'Instagram a du retard sur le site, il y a donc deux posts par jour ; une fois à jour, seul le créneau de 8 h publie le mot du jour. Ensuite :
+   - ne fait rien si la fiche du jour est `bloque` (une fiche bloquée ne part jamais sur Instagram) ;
    - échoue (et prévient) si la fiche manque ou est encore en `brouillon` ;
    - vérifie que les 6 images sont en ligne (il réessaie toutes les 2 min pendant 30 min) ;
    - publie le carrousel avec sa légende, puis note la date, l'identifiant et le lien du post dans `content/instagram.json`. Une date déjà notée n'est jamais republiée, et il vérifie aussi sur Instagram qu'aucun post sur le même mot n'existe déjà.
@@ -82,7 +82,7 @@ Cette tâche ne passe pas par Claude : elle tourne toute seule sur GitHub (ongle
 
 **Secrets GitHub** (Settings › Secrets and variables › Actions) : `INSTAGRAM_TOKEN` (jeton « utilisateur système » de Meta, qui n'expire pas) et, facultatif, `INSTAGRAM_ID`. Ils ne figurent jamais dans le code.
 
-**Lancer à la main** : onglet Actions › « Instagram · publication » › **Run workflow**. Mode `test` = tout vérifier sans publier ; `publier` = publier pour de vrai. On peut indiquer une date.
+**Lancer à la main** : onglet Actions › « Instagram · publication » › **Run workflow**. Mode `test` = tout vérifier sans publier ; `publier` = publier pour de vrai. Sans date, c'est le prochain mot en attente ; on peut aussi indiquer une date.
 
 **Arrêter** : pour un seul jour, bloquer la fiche (`"statut": "bloque"`). Pour tout arrêter : onglet Actions › « Instagram · publication » › menu `…` › **Disable workflow** (et **Enable workflow** pour reprendre).
 
