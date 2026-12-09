@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-10",
+  "statut": "brouillon",
+  "slug": "pov",
+  "mot": "POV",
+  "aussi_ecrit": [
+    "pov",
+    "pov signification",
+    "point of view",
+    "pov tiktok"
+  ],
+  "prononciation": "pi-o-vi (ou « pove », à la française)",
+  "nature": "abréviation (de l'anglais)",
+  "definition": "POV veut dire « point of view », c'est-à-dire « point de vue ». Sur TikTok ou Instagram, « POV : … » en haut d'une vidéo te demande de t'imaginer dans la scène. « POV : tu rentres à 3 h du matin et ta mère t'attend dans le salon. » Tu n'es plus spectateur : c'est toi, le héros (ou la victime). À l'oral, les jeunes l'utilisent aussi pour planter un décor : « POV : moi lundi matin. »",
+  "definition_courte": "Point de vue : mets-toi à la place de",
+  "origine": "POV est l'abréviation anglaise de « point of view ». Au cinéma, le « POV shot » est le plan subjectif, filmé à travers les yeux d'un personnage, et les jeux vidéo à la première personne ont popularisé le terme chez les gamers. Le format « POV : » explose sur TikTok en 2019 : Know Your Meme repère une des premières vidéos le 17 février 2019, signée @benoftheweek. En novembre 2019, le New Statesman décrit la déferlante des « boyfriend POV », où un garçon fixe la caméra comme s'il parlait à sa copine. En 2024, le hashtag #POV dépasse les 60 millions de publications selon Presse-citron.",
+  "exemple": "POV : tu dis « c'est quoi un POV ? » à ta fille et elle te répond en filmant ta tête.",
+  "traduction_boomer": "« Mets-toi à ma place. » « Imagine la scène… » Ou le bon vieux « Vu de ma fenêtre ».",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "commune",
+  "apparu": "2019",
+  "meme": {
+    "description": "En 2019, TikTok se remplit de petites scènes jouées face caméra avec en légende « POV : … ». Le spectateur devient tour à tour le nouveau de la classe, le petit ami, ou même une console Nintendo DS. Le genre tourne vite au théâtre de poche : un acteur, un décor de chambre, et toi dans le rôle principal.",
+    "plateforme": "TikTok",
+    "annee": "2019",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XIXe siècle",
+      "dit": "Le roman à la première personne",
+      "incarne": "Les mémoires et les confessions, où le narrateur te raconte tout « de son point de vue »"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Mets-toi à ma place",
+      "incarne": "La caméra subjective du cinéma, qui te fait voir avec les yeux du personnage"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Le livre dont vous êtes le héros",
+      "incarne": "Les « livres-jeux » où l'on choisit son chemin page après page"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Vue à la première personne",
+      "incarne": "Doom (1993) et les jeux de tir où l'on ne voit que ses mains et son arme"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Filmé à la GoPro",
+      "incarne": "Les caméras embarquées sur les casques de ski et de vélo"
+    },
+    {
+      "epoque": "2020",
+      "dit": "POV",
+      "incarne": "Les vidéos « POV : … » de TikTok, jouées face caméra dans une chambre"
+    }
+  ],
+  "genealogie": [
+    "Roman à la première personne",
+    "Mets-toi à ma place",
+    "Livre dont vous êtes le héros",
+    "Vue à la première personne",
+    "Filmé à la GoPro",
+    "POV"
+  ],
+  "trendle": {
+    "reponse": "FOMO",
+    "libelle": "FOMO",
+    "indices": [
+      "Cet acronyme anglais est entré dans le dictionnaire d'Oxford en 2013.",
+      "On le doit à un étudiant d'Harvard, Patrick McGinnis, au début des années 2000.",
+      "C'est lui qui te fait regarder tes stories le samedi soir depuis ton canapé.",
+      "4 lettres, et la première veut dire « fear ».",
+      "C'est la peur de rater quelque chose : une soirée, un plan, une tendance."
+    ],
+    "explication": "« FOMO », c'est « fear of missing out » : la peur de rater quelque chose. Popularisé au début des années 2000 par Patrick McGinnis, alors étudiant à Harvard, le mot a explosé avec les réseaux sociaux, qui montrent en permanence ce que font les autres."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "This Meme Explains Why TikTok Isn’t Like Any Other Social Media",
+      "source": "Vice",
+      "url": "https://www.vice.com/en/article/this-meme-explains-why-tiktok-isnt-like-any-other-social-media/",
+      "langue": "en",
+      "pourquoi": "Dès 2019, Vice explique comment les vidéos POV, qui te mettent dans le rôle du personnage principal, ont rendu TikTok plus intime que les autres réseaux."
+    },
+    {
+      "type": "article",
+      "titre": "The unstoppable rise of boyfriend point-of-view TikToks",
+      "source": "New Statesman",
+      "url": "https://www.newstatesman.com/science-tech/2019/11/unstoppable-rise-boyfriend-point-view-pov-tiktok",
+      "langue": "en",
+      "pourquoi": "Le phénomène des « petits amis POV » qui fixent la caméra : pourquoi ça marche, et pourquoi ça met un peu mal à l'aise."
+    },
+    {
+      "type": "article",
+      "titre": "TikTok, Instagram : que signifie POV, l’expression que l’on voit au début de nombreuses vidéos ?",
+      "source": "Presse-citron",
+      "url": "https://www.presse-citron.net/tiktok-instagram-que-signifie-pov-lexpression-que-lon-voit-au-debut-de-nombreuses-videos/",
+      "langue": "fr",
+      "pourquoi": "Un point en français sur l'usage du format, devenu si répandu qu'il est souvent mis partout, même quand il ne sert à rien."
+    },
+    {
+      "type": "livre",
+      "titre": "Figures III",
+      "auteur": "Gérard Genette",
+      "editeur": "Seuil",
+      "annee": "1972",
+      "pourquoi": "Le grand classique de la théorie du récit, qui a donné un nom (la « focalisation ») à la question de savoir par les yeux de qui on raconte une histoire."
+    }
+  ],
+  "sources": [
+    "https://knowyourmeme.com/memes/pov-memes",
+    "https://www.nbcnews.com/pop-culture/pop-culture-news/pov-just-point-view-s-teens-mean-say-rcna156432",
+    "https://www.rtbf.be/article/pov-la-nouvelle-abreviation-tendance-sur-tiktok-11356519",
+    "https://www.presse-citron.net/tiktok-instagram-que-signifie-pov-lexpression-que-lon-voit-au-debut-de-nombreuses-videos/",
+    "https://sherpas.com/blog/parents/a/dico-parents-pov/"
+  ]
+}
