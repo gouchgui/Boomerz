@@ -1,0 +1,58 @@
+# Boomerz · fabrique les visuels du carrousel Instagram dès qu'une fiche est ajoutée ou modifiée.
+# Les images sont rangées dans insta/<date>/ puis mises en ligne par le build Cloudflare
+# (seulement une fois la fiche publiée).
+name: Visuels Instagram
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/jours/**"
+      - "scripts/instagram/gabarit.js"
+      - "scripts/instagram/visuels.js"
+      - "scripts/instagram/commun.js"
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: "Dates à refaire (AAAA-MM-JJ, séparées par des espaces), ou --tout. Vide = seulement ce qui manque."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: visuels-instagram
+  cancel-in-progress: false
+
+jobs:
+  visuels:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Polices et navigateur
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter fonts-noto-color-emoji >/dev/null
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Fabriquer les visuels
+        run: node scripts/instagram/visuels.js ${{ github.event.inputs.dates }}
+      - name: Enregistrer dans le dépôt
+        run: |
+          git config user.name "gouchgui"
+          git config user.email "gouchgui@users.noreply.github.com"
+          git add insta
+          if git diff --cached --quiet; then echo "Aucun visuel nouveau."; exit 0; fi
+          git commit -q -m "Visuels Instagram mis à jour"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 10; done
+          exit 1
+      - name: Prévenir en cas d'échec
+        if: failure()
+        uses: ./.github/actions/alerte
+        with:
+          titre: "Les visuels Instagram n'ont pas pu être fabriqués"

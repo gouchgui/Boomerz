@@ -10,10 +10,14 @@ Site statique, sans base de données ni dépendance : `node build.js` lit `conte
 content/
   config.json          nom, URL, éditeur, codes publicitaires
   cimetiere.json       les tendances mortes
+  instagram.json       trace des posts Instagram déjà publiés (rempli tout seul)
   jours/AAAA-MM-JJ.json une fiche par jour (voir le format plus bas)
 assets/                style.css et app.js (copiés tels quels)
 build.js               le générateur
-AUTOMATISATION.md      les consignes des deux tâches quotidiennes
+AUTOMATISATION.md      les consignes des tâches quotidiennes (site et Instagram)
+insta/<date>/          visuels du carrousel Instagram (fabriqués sur GitHub)
+scripts/instagram/     fabrication des visuels et publication Instagram
+.github/workflows/     les tâches GitHub (visuels, publication, vérification du jeton)
 ```
 
 ## Pages générées

@@ -1,0 +1,93 @@
+# Boomerz · publie le mot du jour sur Instagram, chaque matin vers 8 h (heure de Paris).
+# Les horaires GitHub sont en heure universelle (UTC) :
+#   6 h 05 UTC = 8 h 05 à Paris en été, 7 h 05 en hiver (le script attend alors le passage suivant)
+#   7 h 05 UTC = 8 h 05 à Paris en hiver, 9 h 05 en été (déjà publié : rien ne se passe)
+# Lancement manuel : onglet Actions › « Instagram · publication » › Run workflow (mode test par défaut).
+name: Instagram · publication
+
+on:
+  schedule:
+    - cron: "5 6 * * *"
+    - cron: "5 7 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = tout vérifier sans publier ; publier = publier pour de vrai"
+        type: choice
+        options: [test, publier]
+        default: test
+      date:
+        description: "Date de la fiche (AAAA-MM-JJ). Vide = aujourd'hui."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: instagram-publication
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Filet de sécurité : si les visuels du jour manquent dans le dépôt, on les fabrique ici.
+      - name: Vérifier que les visuels existent
+        id: verif
+        run: |
+          D="${{ github.event.inputs.date }}"; [ -z "$D" ] && D="$(TZ=Europe/Paris date +%F)"
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          if [ -f "content/jours/$D.json" ] && [ ! -f "insta/$D/1.jpg" ]; then echo "manquants=oui" >> "$GITHUB_OUTPUT"; fi
+      - name: Fabriquer les visuels manquants
+        if: steps.verif.outputs.manquants == 'oui'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter fonts-noto-color-emoji >/dev/null
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+          node scripts/instagram/visuels.js "${{ steps.verif.outputs.date }}"
+          git config user.name "gouchgui"; git config user.email "gouchgui@users.noreply.github.com"
+          git add insta && git commit -q -m "Visuels Instagram du ${{ steps.verif.outputs.date }} (rattrapage)" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 10; done
+          exit 1
+
+      - name: Publier sur Instagram
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_ID: ${{ secrets.INSTAGRAM_ID }}
+          MODE: ${{ github.event.inputs.mode || 'publier' }}
+          DATE_FICHE: ${{ github.event.inputs.date }}
+          PLANIFIE: ${{ github.event_name == 'schedule' && 'oui' || 'non' }}
+        run: node scripts/instagram/publier.js
+
+      - name: Garder une trace de la publication
+        if: always()
+        run: |
+          git config user.name "gouchgui"; git config user.email "gouchgui@users.noreply.github.com"
+          git add content/instagram.json 2>/dev/null || exit 0
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Instagram : publication du ${{ steps.verif.outputs.date }}"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 10; done
+          exit 1
+
+      - name: Fermer l'alerte en cours
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --label alerte-instagram --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Tout remarche : publication du ${{ steps.verif.outputs.date }} réussie." || true
+          done
+
+      - name: Prévenir en cas d'échec
+        if: failure()
+        uses: ./.github/actions/alerte
+        with:
+          titre: "La publication Instagram du ${{ steps.verif.outputs.date }} a échoué"

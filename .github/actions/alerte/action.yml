@@ -1,0 +1,20 @@
+# Ouvre (ou complète) un ticket « Alerte Instagram » dans le dépôt : GitHub envoie alors un e-mail au propriétaire.
+name: Alerte Instagram
+description: Prévient Guillaume par un ticket GitHub quand une tâche Instagram échoue.
+inputs:
+  titre:
+    description: Titre du ticket
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        TITRE: ${{ inputs.titre }}
+        LIEN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      run: |
+        gh label create alerte-instagram --color D93F0B --description "Problème Instagram automatique" --force >/dev/null 2>&1 || true
+        CORPS="$(printf '%s\n\nDétail : %s\n\nCe ticket se ferme tout seul à la prochaine publication réussie. Tu peux aussi écrire dans la conversation Boomerz.' "$TITRE" "$LIEN")"
+        NUM="$(gh issue list --label alerte-instagram --state open --json number --jq '.[0].number')"
+        if [ -n "$NUM" ]; then gh issue comment "$NUM" --body "$CORPS"; else gh issue create --title "$TITRE" --label alerte-instagram --assignee "${{ github.repository_owner }}" --body "$CORPS" || gh issue create --title "$TITRE" --label alerte-instagram --body "$CORPS"; fi

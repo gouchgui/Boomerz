@@ -1,0 +1,31 @@
+# Boomerz · vérifie chaque lundi que le jeton Instagram fonctionne toujours (lundi 9 h 17 UTC).
+name: Instagram · vérification du jeton
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  verifier:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tester le jeton
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_ID: ${{ secrets.INSTAGRAM_ID }}
+        run: node scripts/instagram/verifier-jeton.js
+      - name: Prévenir en cas d'échec
+        if: failure()
+        uses: ./.github/actions/alerte
+        with:
+          titre: "Le jeton Instagram ne fonctionne plus"

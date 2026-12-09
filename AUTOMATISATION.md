@@ -1,4 +1,4 @@
-# Les deux tâches quotidiennes de Boomerz
+# Les tâches quotidiennes de Boomerz
 
 Règle convenue : l'aperçu du lendemain part par e-mail à 7 h. Sans réponse, il est publié à 1 h du matin. Pour modifier ou bloquer une fiche, Guillaume écrit dans la conversation Boomerz ; la fiche est alors corrigée, ou passée en `"statut": "bloque"`.
 
@@ -44,6 +44,7 @@ Tu prépares la fiche du mot de DEMAIN pour le site Boomerz (dico de la Gen Z po
    - la rubrique « Pour aller plus loin » (titre, média ou auteur, lien) ;
    - les sources ;
    - pour finir : « Sans réponse de ta part, cette fiche sera en ligne cette nuit à 1 h. Pour la modifier ou la bloquer, écris dans la conversation Boomerz. »
+   - puis cette ligne : « Elle partira aussi sur Instagram (@boomerz.67) demain vers 8 h, en carrousel de 6 visuels. Une fiche bloquée ne part pas sur Instagram. »
 
 ---
 
@@ -58,3 +59,31 @@ Tu publies le mot du jour du site Boomerz.
 5. Lance `node build.js`. En cas d'erreur, ne pousse rien et termine en décrivant l'erreur.
 6. Commit et push sur `main` avec le message « Publication du JJ/MM : <mot> », même si le contenu n'a pas changé (`git commit --allow-empty`). Ce push relance le build Cloudflare, qui affiche le nouveau jour.
 7. Termine par une phrase : le mot publié, ou la raison pour laquelle rien n'a été publié.
+
+---
+
+## Tâche 3 · Instagram (chaque matin vers 8 h, heure de Paris, sans Claude)
+
+Cette tâche ne passe pas par Claude : elle tourne toute seule sur GitHub (onglet **Actions** du dépôt).
+
+**Ce qui se passe**
+
+1. **Dès qu'une fiche est enregistrée** (brouillon de 6 h 38, correction, publication), le workflow « Visuels Instagram » fabrique les 6 visuels du carrousel (`insta/<date>/1.jpg` à `6.jpg`, 1080 × 1350) et les range dans le dépôt. `build.js` ne les met en ligne (https://boomerz.org/insta/<date>/1.jpg) qu'une fois la fiche publiée. Une fiche `bloque` n'a pas de visuels.
+2. **Vers 8 h**, le workflow « Instagram · publication » :
+   - ne fait rien si la fiche du jour est `bloque` ;
+   - échoue (et prévient) si la fiche manque ou est encore en `brouillon` ;
+   - vérifie que les 6 images sont en ligne (il réessaie toutes les 2 min pendant 30 min) ;
+   - publie le carrousel avec sa légende, puis note la date, l'identifiant et le lien du post dans `content/instagram.json`. Une date déjà notée n'est jamais republiée, et il vérifie aussi sur Instagram qu'aucun post sur le même mot n'existe déjà.
+3. **Chaque lundi**, « Instagram · vérification du jeton » teste que le jeton marche toujours.
+
+**En cas de problème** : le workflow ouvre un ticket « Alerte Instagram » dans le dépôt (onglet Issues), et GitHub envoie un e-mail. Le ticket se ferme tout seul à la publication réussie suivante.
+
+**Les visuels** : gabarits dans `scripts/instagram/gabarit.js` (couleurs et police du site). Diapos : 1 le mot + « Ça veut dire quoi ? » · 2 la définition · 3 l'exemple et la traduction boomer · 4 les générations · 5 le Trendle en devinette (réponse sur le site) · 6 « Fiche complète sur boomerz.org ». La légende est écrite par `scripts/instagram/legende.js`.
+
+**Secrets GitHub** (Settings › Secrets and variables › Actions) : `INSTAGRAM_TOKEN` (jeton « utilisateur système » de Meta, qui n'expire pas) et, facultatif, `INSTAGRAM_ID`. Ils ne figurent jamais dans le code.
+
+**Lancer à la main** : onglet Actions › « Instagram · publication » › **Run workflow**. Mode `test` = tout vérifier sans publier ; `publier` = publier pour de vrai. On peut indiquer une date.
+
+**Arrêter** : pour un seul jour, bloquer la fiche (`"statut": "bloque"`). Pour tout arrêter : onglet Actions › « Instagram · publication » › menu `…` › **Disable workflow** (et **Enable workflow** pour reprendre).
+
+**Plus tard (Reels)** : la publication passe par `scripts/instagram/publier.js`. Pour des vidéos, il suffira d'ajouter une fabrication de vidéo à côté de `visuels.js` (fichier `insta/<date>/reel.mp4`) et une fonction de publication « REELS » dans `publier.js`, avec le même journal et les mêmes garde-fous.

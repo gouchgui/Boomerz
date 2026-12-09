@@ -1,0 +1,141 @@
+#!/usr/bin/env node
+/*
+ * Boomerz · publie le carrousel du jour sur Instagram (API officielle de Meta).
+ * Lancé par .github/workflows/instagram.yml. Ne s'exécute pas sur l'ordinateur de Guillaume.
+ *
+ * Variables d'environnement :
+ *   INSTAGRAM_TOKEN   jeton Meta (secret GitHub, jamais dans le code)
+ *   INSTAGRAM_ID      identifiant du compte Instagram (facultatif : retrouvé avec le jeton sinon)
+ *   MODE              "publier" (par défaut) ou "test" (tout vérifier, ne rien publier)
+ *   DATE_FICHE        AAAA-MM-JJ (facultatif, par défaut : aujourd'hui à Paris)
+ *   PLANIFIE          "oui" quand c'est le déclenchement automatique du matin
+ *   ATTENTE_MAX_MIN   minutes d'attente maximale des images en ligne (30 par défaut)
+ *
+ * Codes de sortie : 0 = publié, déjà publié ou rien à faire normalement ; 1 = problème (e-mail d'alerte).
+ */
+const fs = require("fs");
+const { SITE, maintenantParis, lireFiche, lireJournal, ecrireJournal, dateFr } = require("./commun");
+const { NB_DIAPOS } = require("./gabarit");
+const { legende } = require("./legende");
+
+const HOTE = process.env.GRAPH_HOTE || "https://graph.facebook.com";
+const VERSION = process.env.GRAPH_VERSION || "v25.0";
+const TEST = (process.env.MODE || "publier") === "test";
+const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+
+const lignesResume = [];
+function dire(texte) { console.log(texte); lignesResume.push(texte); }
+function resume() {
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lignesResume.join("\n\n") + "\n");
+}
+function sortie(code, texte) { if (texte) dire(texte); resume(); process.exit(code); }
+
+/* Appel à l'API Meta ; le jeton passe dans l'en-tête, jamais dans l'adresse (il n'apparaît pas dans les journaux). */
+async function api(methode, chemin, params = {}) {
+  const jeton = process.env.INSTAGRAM_TOKEN;
+  if (!jeton) throw new Error("Le secret INSTAGRAM_TOKEN est absent (GitHub › Settings › Secrets and variables › Actions).");
+  const url = new URL(`${HOTE}/${VERSION}/${chemin}`);
+  const options = { method: methode, headers: { Authorization: `Bearer ${jeton}` } };
+  if (methode === "GET") Object.entries(params).forEach(([k, v]) => url.searchParams.set(k, v));
+  else { options.headers["Content-Type"] = "application/x-www-form-urlencoded"; options.body = new URLSearchParams(params).toString(); }
+  for (let essai = 1; ; essai++) {
+    const r = await fetch(url, options);
+    const corps = await r.json().catch(() => ({}));
+    if (r.ok && !corps.error) return corps;
+    const e = corps.error || {};
+    const passager = r.status >= 500 || e.is_transient || [1, 2, 4, 17, 341].includes(e.code);
+    if (passager && essai < 3 && methode === "GET") { await pause(20000 * essai); continue; }
+    throw new Error(`Meta a répondu ${r.status} sur ${chemin} : ${e.message || JSON.stringify(corps)}${e.code === 190 ? " (jeton invalide ou expiré)" : ""}`);
+  }
+}
+
+async function compteInstagram() {
+  if (process.env.INSTAGRAM_ID) {
+    const c = await api("GET", process.env.INSTAGRAM_ID, { fields: "id,username" });
+    return { id: c.id, username: c.username };
+  }
+  const r = await api("GET", "me/assigned_instagram_accounts", { fields: "id,username" });
+  const c = (r.data || [])[0];
+  if (!c) throw new Error("Le jeton ne donne accès à aucun compte Instagram : vérifie que le compte est bien choisi au moment de générer le jeton.");
+  return { id: c.id, username: c.username };
+}
+
+async function imagesEnLigne(date, attenteMax) {
+  const urls = Array.from({ length: NB_DIAPOS }, (_, i) => `${SITE}/insta/${date}/${i + 1}.jpg`);
+  const fin = Date.now() + attenteMax * 60000;
+  for (;;) {
+    const etats = await Promise.all(urls.map(async (u) => {
+      try { const r = await fetch(u, { method: "HEAD", cache: "no-store" }); return r.ok && /image\/jpeg/.test(r.headers.get("content-type") || ""); }
+      catch { return false; }
+    }));
+    if (etats.every(Boolean)) return urls;
+    const manque = urls.filter((_, i) => !etats[i]);
+    if (Date.now() >= fin) throw new Error(`Images introuvables en ligne après ${attenteMax} min : ${manque.join(", ")}`);
+    console.log(`${manque.length} image(s) pas encore en ligne, nouvel essai dans 2 min…`);
+    await pause(120000);
+  }
+}
+
+async function attendreConteneur(id) {
+  for (let i = 0; i < 20; i++) {
+    const r = await api("GET", id, { fields: "status_code,status" });
+    if (r.status_code === "FINISHED") return;
+    if (["ERROR", "EXPIRED"].includes(r.status_code)) throw new Error(`Meta a refusé un média (${r.status_code}) : ${r.status || ""}`);
+    await pause(15000);
+  }
+  throw new Error("Meta n'a pas fini de traiter les images après 5 minutes.");
+}
+
+/* Garde-fou anti-doublon : un post de moins de 20 h qui contient déjà le mot du jour. */
+async function dejaSurInstagram(compteId, fiche) {
+  const r = await api("GET", `${compteId}/media`, { fields: "id,caption,timestamp,permalink", limit: "5" });
+  return (r.data || []).find((m) => (m.caption || "").includes(`« ${fiche.mot} »`) && Date.now() - new Date(m.timestamp).getTime() < 20 * 3600000);
+}
+
+async function main() {
+  const maintenant = maintenantParis();
+  const date = process.env.DATE_FICHE || maintenant.date;
+  dire(`## Instagram · ${dateFr(date)}${TEST ? " · MODE TEST (rien ne sera publié)" : ""}`);
+
+  if (process.env.PLANIFIE === "oui" && maintenant.heure < 8) sortie(0, `Il est ${maintenant.heure} h à Paris : trop tôt, le prochain déclenchement publiera.`);
+
+  const journal = lireJournal();
+  if (journal.publications[date] && !TEST) sortie(0, `Déjà publié le ${date} : ${journal.publications[date].lien || journal.publications[date].id}.`);
+
+  const fiche = lireFiche(date);
+  if (!fiche) sortie(1, `Pas de fiche pour le ${date} (content/jours/${date}.json) : rien n'est publié. La préparation de la veille a sans doute échoué.`);
+  if (fiche.statut === "bloque") sortie(0, `La fiche du ${date} (« ${fiche.mot} ») est bloquée : rien n'est publié, comme prévu.`);
+  if (fiche.statut !== "publie") sortie(TEST ? 0 : 1, `La fiche du ${date} (« ${fiche.mot} ») est encore en « ${fiche.statut} » : rien n'est publié. La mise en ligne de la nuit a sans doute échoué.`);
+
+  const texte = legende(fiche);
+  dire(`**Mot :** ${fiche.mot}\n\n**Légende :**\n\n\`\`\`\n${texte}\n\`\`\``);
+
+  const compte = await compteInstagram();
+  dire(`**Compte Instagram :** @${compte.username} (identifiant ${compte.id}). Le jeton fonctionne.`);
+
+  const urls = await imagesEnLigne(date, TEST ? 0 : Number(process.env.ATTENTE_MAX_MIN || 30));
+  dire(`**Visuels en ligne :**\n\n${urls.map((u) => `<img src="${u}" width="216"> `).join("")}`);
+
+  const existant = await dejaSurInstagram(compte.id, fiche);
+  if (existant) {
+    if (!TEST) { journal.publications[date] = { id: existant.id, lien: existant.permalink, mot: fiche.mot, publie_le: existant.timestamp, note: "retrouvé sur Instagram" }; ecrireJournal(journal); }
+    sortie(0, `Un post sur « ${fiche.mot} » existe déjà sur Instagram (${existant.permalink}) : pas de doublon.`);
+  }
+
+  if (TEST) sortie(0, "**Test réussi :** tout est prêt, rien n'a été publié.");
+
+  const enfants = [];
+  for (const u of urls) enfants.push((await api("POST", `${compte.id}/media`, { image_url: u, is_carousel_item: "true" })).id);
+  for (const id of enfants) await attendreConteneur(id);
+  const carrousel = await api("POST", `${compte.id}/media`, { media_type: "CAROUSEL", children: enfants.join(","), caption: texte });
+  await attendreConteneur(carrousel.id);
+  const post = await api("POST", `${compte.id}/media_publish`, { creation_id: carrousel.id });
+  let lien = "";
+  try { lien = (await api("GET", post.id, { fields: "permalink" })).permalink || ""; } catch { /* le lien est un bonus */ }
+
+  journal.publications[date] = { id: post.id, lien, mot: fiche.mot, publie_le: new Date().toISOString() };
+  ecrireJournal(journal);
+  sortie(0, `**Publié :** « ${fiche.mot} » ${lien}`);
+}
+
+main().catch((err) => sortie(1, `**Échec :** ${err.message || err}`));

@@ -555,6 +555,11 @@ function page404() {
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 fs.cpSync(path.join(ROOT, "assets"), path.join(OUT, "assets"), { recursive: true });
+/* Visuels Instagram (insta/<date>/1.jpg…) : mis en ligne seulement pour les fiches publiées. */
+for (const j of publies) {
+  const src = path.join(ROOT, "insta", j.date);
+  if (fs.existsSync(src)) fs.cpSync(src, path.join(OUT, "insta", j.date), { recursive: true, filter: (f) => !f.endsWith(".txt") });
+}
 write("index.html", accueil());
 publies.forEach((j, i) => write(`mot/${j.slug}/index.html`, fiche(j, i)));
 write("mots/index.html", dictionnaire());
