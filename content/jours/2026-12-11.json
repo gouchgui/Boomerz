@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-11",
+  "statut": "brouillon",
+  "slug": "miskine",
+  "mot": "Miskine",
+  "aussi_ecrit": [
+    "miskine",
+    "mskn",
+    "miskina",
+    "miskin"
+  ],
+  "prononciation": "mis-kine",
+  "nature": "adjectif / interjection (de l'arabe)",
+  "definition": "Miskine veut dire « le pauvre » ou « la pauvre ». Ça sert à plaindre quelqu'un : « Il a raté son bus sous la pluie, miskine. » Mais attention, c'est souvent du second degré : chez les ados, « t'es miskine » veut plutôt dire « t'es pathétique », avec un petit sourire en coin. Au féminin, on dit « miskina », et par SMS ça devient « mskn ».",
+  "definition_courte": "Le pauvre, la pauvre (avec pitié ou moquerie)",
+  "origine": "Le mot vient de l'arabe « miskīn », « pauvre », lui-même hérité de l'araméen « mešken » et de l'akkadien « muškēnu », vieux de près de 4 000 ans. Le même mot a déjà voyagé une première fois : il a donné l'italien « meschino », l'espagnol « mezquino » et notre « mesquin ». Il revient par une seconde porte au XXe siècle, par l'arabe dialectal du Maghreb parlé en France, où « miskine » signifie « mon pauvre ». Le rap français le popularise à partir des années 2000, puis TikTok et Snapchat en font un tic de cour de récré. La linguiste Aurore Vincenti, autrice des « Mots du bitume » (Le Robert, 2017), rappelle ses racines akkadiennes, et les « dicos des parents » se multiplient depuis 2022 pour l'expliquer.",
+  "exemple": "Papa a liké sa propre photo de profil, miskine.",
+  "traduction_boomer": "« Le pauvre ! », « Ma pauvre chérie… », ou, version moqueuse, « Quel pauvre type ».",
+  "gene_parent": 4,
+  "etat": "en-forme",
+  "rarete": "commune",
+  "apparu": "2000",
+  "meme": {
+    "description": "Pas de vidéo d'origine unique : « miskine » vit dans les commentaires. Sous chaque vidéo de chute, de recette ratée ou de râteau en direct, il pleut des « miskine » et des « mskn ». Le plus souvent, c'est une compassion pour rire, avec un emoji 😭 ou 💀 juste derrière.",
+    "plateforme": "TikTok",
+    "annee": "2022",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Mesquin",
+      "incarne": "Le même mot arabe, arrivé en France par l'italien « meschino », qui désigne déjà le pauvre, puis le petit et le radin"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Le pauvre !",
+      "incarne": "La tante qui soupire devant le journal télévisé de 20 h"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Pauvre tache",
+      "incarne": "Les cours de récré des années Club Dorothée"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Le pauvre, il fait pitié",
+      "incarne": "Le perdant de Fort Boyard enfermé dans la cellule"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Loser",
+      "incarne": "Le « L » sur le front, doigts en équerre, des teen movies américains"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Miskine",
+      "incarne": "Les commentaires TikTok sous chaque vidéo de chute ou de gâteau raté"
+    }
+  ],
+  "genealogie": [
+    "Mesquin",
+    "Le pauvre !",
+    "Pauvre tache",
+    "Il fait pitié",
+    "Loser",
+    "Miskine"
+  ],
+  "trendle": {
+    "reponse": "BOOMER",
+    "libelle": "Boomer",
+    "indices": [
+      "Ce mot vient d'un pic de naissances qui a suivi 1945.",
+      "En novembre 2019, une députée néo-zélandaise l'a lancé en plein Parlement pour couper un collègue qui la chahutait.",
+      "Précédé de « OK », il est devenu en 2019 la réplique préférée des ados sur TikTok.",
+      "6 lettres, et c'est un peu le nom de ce site.",
+      "C'est toi. Enfin, c'est comme ça qu'ils t'appellent."
+    ],
+    "explication": "« Boomer » désigne les enfants du baby-boom d'après-guerre. En 2019, « OK boomer » devient la réplique des jeunes pour clore un débat avec un aîné jugé dépassé, jusqu'au Parlement néo-zélandais, où la députée Chlöe Swarbrick l'utilise pour répondre à un collègue."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Abécédaire de mots français qui puisent leur origine dans la langue arabe",
+      "source": "TelQuel",
+      "url": "https://telquel.ma/2017/12/28/abecedaire-de-mots-francais-qui-puise-leur-origine-dans-la-langue-arabe_1574405",
+      "langue": "fr",
+      "pourquoi": "De A à Z, les mots arabes que tu emploies sans le savoir, dont « mesquin », le vieux cousin de « miskine »."
+    },
+    {
+      "type": "article",
+      "titre": "\"Une langue qui va bien\" : comment le rap et le hip-hop transforment le français quotidien ?",
+      "source": "Euronews",
+      "url": "https://fr.euronews.com/2026/02/22/une-langue-qui-va-bien-comment-le-rap-et-le-hip-hop-transforment-le-francais-quotidien",
+      "langue": "fr",
+      "pourquoi": "Comment le rap a fait entrer « wesh » et tant d'autres mots arabes dans la langue de tous les jours, et pourquoi c'est plutôt bon signe."
+    },
+    {
+      "type": "livre",
+      "titre": "Nos ancêtres les Arabes : ce que notre langue leur doit",
+      "auteur": "Jean Pruvost",
+      "editeur": "JC Lattès",
+      "annee": "2017",
+      "pourquoi": "Un lexicologue raconte les centaines de mots que le français doit à l'arabe, bien avant les cours de récré."
+    },
+    {
+      "type": "livre",
+      "titre": "Les mots du bitume : de Rabelais aux rappeurs, petit dictionnaire de la langue de la rue",
+      "auteur": "Aurore Vincenti",
+      "editeur": "Le Robert",
+      "annee": "2017",
+      "pourquoi": "Un petit dictionnaire, préfacé par Alain Rey, qui montre que l'argot des jeunes a toujours fait vivre le français."
+    }
+  ],
+  "sources": [
+    "https://sherpas.com/blog/parents/a/miskine-def/",
+    "https://www.demotivateur.fr/lifestyle/que-signifie-miskine-28529",
+    "https://quillbot.com/fr/blog/vocabulaire/miskine-definition/",
+    "https://www.letribunaldunet.fr/societe/que-signifie-expression-miskine-utilisee-par-tous-les-ados.html",
+    "https://telquel.ma/2017/12/28/abecedaire-de-mots-francais-qui-puise-leur-origine-dans-la-langue-arabe_1574405"
+  ]
+}
