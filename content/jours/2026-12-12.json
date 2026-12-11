@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-12",
+  "statut": "brouillon",
+  "slug": "era",
+  "mot": "Era",
+  "aussi_ecrit": [
+    "mon era",
+    "in my era",
+    "villain era",
+    "flop era"
+  ],
+  "prononciation": "i-ra",
+  "nature": "nom (de l'anglais)",
+  "definition": "Une « era », c'est une période de ta vie, avec son humeur, son style et ses bonnes résolutions. Mot anglais pour « ère » ou « époque ». Tu te mets au sport ? C'est ta « fitness era ». Tu arrêtes de dire oui à tout le monde ? C'est ta « villain era », ton ère de méchant. Tu enchaînes les galères ? « Flop era ». On l'annonce avec un brin d'emphase, comme si sa vie était une discographie.",
+  "definition_courte": "Une période de sa vie, avec son style à elle",
+  "origine": "Le mot vient du vocabulaire des fans de pop au début des années 2010 : on parlait de la « Reputation era » de Taylor Swift ou de la « flop era » d'une chanteuse qui vend moins. Pendant le confinement, la Gen Z l'applique à sa propre vie (« sourdough era », l'ère du pain maison). À l'été 2022, le Washington Post note que TikTok déborde de vidéos d'« eras » ; le hashtag #FlopEra dépasse alors 2,6 milliards de vues. Puis la tournée mondiale de Taylor Swift, The Eras Tour (2023-2024, passée par Paris La Défense Arena en mai 2024), fait exploser l'expression. En décembre 2023, Dictionary.com élit « eras » « Vibe of the Year », son premier mot d'ambiance de l'année.",
+  "exemple": "Je ne réponds plus aux messages du boulot après 18 h : je suis dans ma villain era.",
+  "traduction_boomer": "Une nouvelle page de sa vie. « C'est ma période bleue », comme Picasso. Ou tout simplement : « J'ai décidé de changer. »",
+  "gene_parent": 2,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2022",
+  "meme": {
+    "description": "Sur TikTok, des vidéos montrent un avant/après de la même personne, avec un texte du genre « Moi qui entre dans ma villain era » : lunettes noires, démarche lente, musique dramatique. D'autres font défiler leurs « eras » comme les albums d'une star : « ma era frange ratée », « ma era gothique », « ma era healing ».",
+    "plateforme": "TikTok",
+    "annee": "2022",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "Début du XXe siècle",
+      "dit": "Sa période bleue",
+      "incarne": "Picasso, dont on découpe l'œuvre en périodes bleue, rose puis cubiste"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Une nouvelle page",
+      "incarne": "David Bowie, qui change de personnage à chaque album, de Ziggy Stardust au Thin White Duke"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Changer de look",
+      "incarne": "Madonna, qui se réinvente à chaque clip"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Ma période grunge",
+      "incarne": "La chemise à carreaux et le jean troué de l'époque Nirvana"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Mon époque emo",
+      "incarne": "La mèche sur l'œil et les photos de profil Skyblog"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Mon era",
+      "incarne": "The Eras Tour de Taylor Swift et les « villain era » de TikTok"
+    }
+  ],
+  "genealogie": [
+    "Période bleue",
+    "Nouvelle page",
+    "Changer de look",
+    "Période grunge",
+    "Époque emo",
+    "Era"
+  ],
+  "trendle": {
+    "reponse": "LORE",
+    "libelle": "Lore",
+    "indices": [
+      "Ce mot anglais désignait d'abord le savoir et les légendes d'un peuple, comme dans « folklore ».",
+      "Les fans de jeux vidéo et de séries l'utilisent pour parler de tout l'univers caché derrière l'histoire.",
+      "Sur TikTok, on le dit quand une personne raconte enfin son passé : « le lore de mon ex ».",
+      "4 lettres, et il rime avec « dehors ».",
+      "C'est le passé et les anecdotes qui expliquent quelqu'un : « attends, je te raconte le lore »."
+    ],
+    "explication": "Le « lore », c'est l'ensemble des histoires et des anecdotes qui expliquent une personne ou un univers. Le mot vient de l'anglais (comme dans « folklore ») et des jeux vidéo, où il désigne toute la mythologie d'un monde."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "In 2023, We Were All in Our Eras Era",
+      "source": "The Ringer",
+      "url": "https://www.theringer.com/music/2023/12/19/24006805/in-my-era-taylor-swift-eras-tour-2023",
+      "langue": "en",
+      "pourquoi": "L'histoire de l'expression, des forums de fans de pop jusqu'à la tournée de Taylor Swift, et pourquoi elle a marqué 2023."
+    },
+    {
+      "type": "article",
+      "titre": "TikTok encourage les femmes à être méchantes",
+      "source": "20 minutes (Suisse)",
+      "url": "https://www.20min.ch/fr/story/tiktok-encourage-les-femmes-a-etre-mechantes-830078554625",
+      "langue": "fr",
+      "pourquoi": "Ce qui se cache derrière la « villain era » : apprendre à poser des limites et à ne plus vouloir plaire à tout le monde."
+    },
+    {
+      "type": "livre",
+      "titre": "Soi-même comme un autre",
+      "auteur": "Paul Ricœur",
+      "editeur": "Seuil",
+      "annee": "1990",
+      "pourquoi": "Le philosophe de « l'identité narrative » : on se comprend en se racontant, chapitre après chapitre. Les « eras » en sont la version TikTok."
+    },
+    {
+      "type": "livre",
+      "titre": "Accélération. Une critique sociale du temps",
+      "auteur": "Hartmut Rosa",
+      "editeur": "La Découverte",
+      "annee": "2010",
+      "pourquoi": "Pourquoi nos vies semblent changer de plus en plus vite, au point de vivre trois « eras » dans la même année."
+    }
+  ],
+  "sources": [
+    "https://content.dictionary.com/vibe-of-the-year-2023",
+    "https://www.nme.com/news/music/dictionary-com-names-era-as-2023s-vibe-word-of-the-year-3560998",
+    "https://www.theringer.com/music/2023/12/19/24006805/in-my-era-taylor-swift-eras-tour-2023",
+    "https://www.washingtonpost.com/lifestyle/2022/08/22/online-eras/",
+    "https://www.buzzwebzine.fr/expressions-jeunes-connaitre-comprendre-reseaux-sociaux/"
+  ]
+}
