@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-13",
+  "statut": "brouillon",
+  "slug": "touch-grass",
+  "mot": "Touch grass",
+  "aussi_ecrit": [
+    "touch grass",
+    "go touch grass",
+    "touch some grass",
+    "touche de l'herbe"
+  ],
+  "prononciation": "teutch grass",
+  "nature": "expression (de l'anglais)",
+  "definition": "« Touch grass », c'est « va toucher de l'herbe » : sors de chez toi, lâche ton téléphone et reviens dans la vraie vie. On le lance à quelqu'un qui passe trop de temps en ligne, qui s'énerve pour un commentaire ou qui ne parle plus que de ses jeux vidéo. Au départ, c'est une petite pique. Aujourd'hui, beaucoup le disent aussi pour eux-mêmes, comme un conseil bien-être : « Ce week-end, je touch grass. »",
+  "definition_courte": "Va dehors et lâche un peu ton écran",
+  "origine": "L'expression naît dans la culture gamer et sur Twitter au milieu des années 2010 : Merriam-Webster date son premier usage connu de 2016, Dictionary.com le situe entre 2015 et 2020. Elle explose pendant les confinements de 2020-2021, quand tout le monde vit enfermé derrière un écran : en 2021, elle est partout sur Twitter et Reddit. Merriam-Webster l'ajoute à son dictionnaire en 2024. En France, Le Bonbon la classe en 2026 parmi les expressions de jeunes de l'année, et la créatrice new-yorkaise Collina Strada en a même fait le nom d'un défilé à la Fashion Week de 2024.",
+  "exemple": "Ça fait trois heures que tu te disputes en commentaires avec un inconnu : pose ce téléphone et va touch grass.",
+  "traduction_boomer": "« Va prendre l'air ! » Ou, version maman des années 80 : « Arrête ta console et va jouer dehors. »",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2016",
+  "meme": {
+    "description": "Sur Twitter puis TikTok, on répond « touch grass » sous les messages les plus enflammés, souvent avec une photo de pelouse bien verte. Le retour du bâton est devenu une tendance à part entière : des vidéos de gens qui posent la main sur l'herbe d'un parc, très solennels, en légendant « J'ai enfin touché de l'herbe ».",
+    "plateforme": "Twitter",
+    "annee": "2021",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XIXe siècle",
+      "dit": "Vivre dans les bois",
+      "incarne": "Henry David Thoreau, parti vivre deux ans dans une cabane au bord de l'étang de Walden"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Retour à la terre",
+      "incarne": "Les communautés hippies qui quittent la ville pour élever des chèvres en Ardèche"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Va jouer dehors !",
+      "incarne": "La mère qui débranche la console Atari pour mettre les enfants dans le jardin"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Décroche de ta Game Boy",
+      "incarne": "Les enfants scotchés à Tetris et à Pokémon sur la banquette arrière"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Déconnecte-toi de MSN",
+      "incarne": "Les soirées entières sur MSN Messenger et les nuits blanches sur World of Warcraft"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Touch grass",
+      "incarne": "Les confinements, les écrans partout et les « digital detox » du week-end"
+    }
+  ],
+  "genealogie": [
+    "Vivre dans les bois",
+    "Retour à la terre",
+    "Va jouer dehors",
+    "Décroche de ta Game Boy",
+    "Déconnecte-toi de MSN",
+    "Touch grass"
+  ],
+  "trendle": {
+    "reponse": "GLAZE",
+    "libelle": "Glaze",
+    "indices": [
+      "En anglais, ce mot désigne d'abord le glaçage brillant d'un donut ou le vernis d'une poterie.",
+      "On l'utilise pour quelqu'un qui en fait des tonnes avec une célébrité, un joueur de foot ou un influenceur.",
+      "Sur les réseaux, on accuse les fans trop zélés de le faire : « arrête de le … ».",
+      "5 lettres, commence par G, finit par E.",
+      "Ça veut dire couvrir quelqu'un de compliments exagérés, comme un gâteau sous le sucre."
+    ],
+    "explication": "« Glazer » quelqu'un, c'est le couvrir de compliments exagérés, comme on nappe un donut de glaçage. Le mot vient de l'anglais « glaze » (glaçage, vernis) et sert surtout à se moquer des fans qui encensent leur idole sans recul."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Touch grass: How Gen Z stopped going outside and why it matters",
+      "source": "The Independent (repris par AOL)",
+      "url": "https://www.aol.com/news/touch-grass-gen-z-stopped-052450786.html",
+      "langue": "en",
+      "pourquoi": "Enquêtes à l'appui, la journaliste Helen Coffey montre que les jeunes sortent de moins en moins de chez eux, et ce que cela dit de nos vies derrière les écrans."
+    },
+    {
+      "type": "article",
+      "titre": "Digital detox : véritable nécessité ou simple tendance ? (Ep. 1/5)",
+      "source": "Presse-citron",
+      "url": "https://www.presse-citron.net/reboot-digital-detox-veritable-necessite-ou-simple-tendance/",
+      "langue": "fr",
+      "pourquoi": "La version adulte de « touch grass » : pourquoi la déconnexion devient un besoin, et pourquoi elle risque de devenir un luxe payant."
+    },
+    {
+      "type": "livre",
+      "titre": "La Fabrique du crétin digital",
+      "auteur": "Michel Desmurget",
+      "editeur": "Seuil",
+      "annee": "2019",
+      "pourquoi": "Un chercheur en neurosciences fait le bilan, études à l'appui, de ce que les écrans font au cerveau des enfants et des ados. De quoi donner envie d'aller toucher de l'herbe."
+    },
+    {
+      "type": "livre",
+      "titre": "Walden ou la Vie dans les bois",
+      "auteur": "Henry David Thoreau",
+      "editeur": "Ticknor and Fields (édition originale)",
+      "annee": "1854",
+      "pourquoi": "Le grand classique du « touch grass » avant l'heure : deux ans dans une cabane au bord d'un étang pour retrouver l'essentiel."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/dictionary/touch%20grass",
+    "https://www.dictionary.com/browse/touch-grass",
+    "https://www.mentalfloss.com/language/slang/touch-grass",
+    "https://www.howtogeek.com/737650/what-does-touch-grass-mean/",
+    "https://www.lebonbon.fr/paris/news/37-expressions-jeune-coup-de-vieux/"
+  ]
+}
