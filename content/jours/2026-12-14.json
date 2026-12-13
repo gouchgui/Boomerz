@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-14",
+  "statut": "brouillon",
+  "slug": "hot-take",
+  "mot": "Hot take",
+  "aussi_ecrit": [
+    "hot take",
+    "hottake",
+    "une take",
+    "hot takes"
+  ],
+  "prononciation": "otte tèïke",
+  "nature": "nom féminin (de l'anglais)",
+  "definition": "Une « hot take », c'est un avis tranché, lancé à chaud et souvent volontairement provocateur, pour faire réagir. Littéralement, « prise de position brûlante ». On l'annonce avant de balancer son opinion : « Hot take : les pâtes, c'est meilleur réchauffé. » Ça peut être une vraie conviction, une provocation gratuite ou juste de quoi lancer le débat à table.",
+  "definition_courte": "Avis tranché et provocateur, lancé à chaud",
+  "origine": "L'expression vient des États-Unis et du journalisme sportif : vers 2012, on parle de « hot takes » pour les chroniques express et outrancières sur le quarterback Tim Tebow. Le 2 novembre 2012, le journaliste Eric Koreen tweete un avis sur « Call Me Maybe » avec le hashtag #HotTake, l'un des premiers usages connus en ligne. En 2014 et 2015, le mot gagne tous les médias : en avril 2015, le patron de BuzzFeed, Ben Smith, assure « essayer de ne pas faire de hot takes ». Merriam-Webster l'ajoute à son dictionnaire en juin 2018 et date son premier usage en ce sens de 2012. En France, la Gen Z l'a adopté sur TikTok et Twitter, souvent raccourci en « une take », et Le Bonbon le range parmi les expressions de jeunes à entendre partout en 2026.",
+  "exemple": "Hot take : le meilleur album de l'année, c'est celui que tout le monde déteste.",
+  "traduction_boomer": "« Moi, je vais te dire ce que j'en pense, et ça va pas te plaire. » Version café du commerce : « Mon avis, c'est que… »",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2012",
+  "meme": {
+    "description": "Sur Twitter puis TikTok, on commence ses messages par « Hot take: » pour livrer un avis absurde ou faussement scandaleux, comme ce tweet de 2018 : « hot take: teddy grahams in pudding count as pie ». Les plus téméraires montent d'un cran avec la « spicy take » (épicée) ou la « nuclear take » (nucléaire), et un compte @NuclearTakes collectionne les pires.",
+    "plateforme": "Twitter",
+    "annee": "2012",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIIe siècle",
+      "dit": "Un pamphlet",
+      "incarne": "Voltaire et ses libelles anonymes qui enflamment les salons"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Une grande gueule",
+      "incarne": "Les éditoriaux enflammés et les débats qui tournent au pugilat à la télé"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Un coup de gueule",
+      "incarne": "Coluche, qui dit tout haut ce que les autres pensent tout bas"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Un avis de comptoir",
+      "incarne": "Le café du commerce et les tribunes téléphoniques à la radio"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Un troll",
+      "incarne": "Les forums et les commentaires de blogs écrits pour faire enrager"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Une hot take",
+      "incarne": "Les tweets « Hot take: » et les vidéos TikTok d'opinions impopulaires"
+    }
+  ],
+  "genealogie": [
+    "Pamphlet",
+    "Grande gueule",
+    "Coup de gueule",
+    "Avis de comptoir",
+    "Troll",
+    "Hot take"
+  ],
+  "trendle": {
+    "reponse": "FLOPER",
+    "libelle": "Floper",
+    "indices": [
+      "Ce verbe vient d'un mot anglais qui imite le bruit d'une chute molle.",
+      "Ça arrive à une blague, à un film ou à une soirée.",
+      "Le contraire de « faire un carton ».",
+      "6 lettres, commence par F, finit par R.",
+      "Ça veut dire faire un bide : la blague tombe à plat, personne ne rit."
+    ],
+    "explication": "« Floper », c'est faire un bide : une blague qui ne fait rire personne, une vidéo qui ne décolle pas. Le verbe vient de l'anglais « flop », l'échec retentissant, et Le Bonbon le compte parmi les expressions de jeunes de 2026."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "A History of the Hot Take",
+      "source": "The New Republic",
+      "url": "https://newrepublic.com/article/121501/history-hot-take",
+      "langue": "en",
+      "pourquoi": "La journaliste Elspeth Reeve retrace comment l'expression est passée des chroniques sportives à toute la presse, au moment où elle devenait une insulte."
+    },
+    {
+      "type": "article",
+      "titre": "In Defense of the Take",
+      "source": "Slate",
+      "url": "https://www.slate.com/articles/news_and_politics/culturebox/2015/04/buzzfeed_dove_ad_post_ben_smith_doesn_t_like_hot_takes_but_are_takes_really.html",
+      "langue": "en",
+      "pourquoi": "La rédactrice en chef de Slate, Julia Turner, prend le contre-pied : tous les avis ne sont pas creux, et on a besoin de gens qui donnent le leur."
+    },
+    {
+      "type": "livre",
+      "titre": "Apocalypse cognitive",
+      "auteur": "Gérald Bronner",
+      "editeur": "PUF",
+      "annee": "2021",
+      "pourquoi": "Le sociologue explique pourquoi nos cerveaux préfèrent ce qui choque et ce qui divise, et pourquoi les écrans servent si bien les avis les plus brûlants."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/dictionary/hot%20take",
+    "https://www.merriam-webster.com/wordplay/origin-and-meaning-of-hot-take",
+    "https://www.dictionary.com/browse/hot-take",
+    "https://knowyourmeme.com/memes/hot-take",
+    "https://www.lebonbon.fr/paris/wtf/20-nouvelles-expressions-de-jeunes-en-2025/"
+  ]
+}
