@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-15",
+  "statut": "brouillon",
+  "slug": "dead-ca",
+  "mot": "Dead ça",
+  "aussi_ecrit": [
+    "dead ca",
+    "t'as dead ça",
+    "tu dead ça",
+    "dead"
+  ],
+  "prononciation": "dèd sa",
+  "nature": "expression (de l'anglais « dead »)",
+  "definition": "« T'as dead ça », c'est un compliment : ça veut dire « tu as assuré », « tu as tout déchiré ». Rien à voir avec la mort, même si « dead » veut dire « mort » en anglais : on « tue » l'exercice, comme les Anglais disent « you killed it ». Attention, le mot a deux cousins : « dead » tout seul, souvent avec l'émoji 💀, veut dire « je suis mort de rire », et « c'est dead » veut dire « c'est mort, c'est fichu ».",
+  "definition_courte": "Tu as assuré, tu as tout déchiré",
+  "origine": "L'expression mélange le français (« t'as », « ça ») et l'anglais « dead », mort. En France, elle a été popularisée en 2018 par Aya Nakamura, qui la glisse dans le refrain de son tube « Djadja », selon Les Sherpas et le site The Local. Dès juin 2020, Le Bonbon la range parmi les « expressions de jeunes qui font prendre un gros coup de vieux », avec sa version de luxe « t'as dead ça chacal ». En avril 2024, The Local en fait son « expression du jour » pour les expatriés anglophones. Le « dead » tout court, lui, vient de l'anglais « I'm dead (from laughing) » et s'est répandu sur TikTok, X et Instagram avec l'émoji tête de mort.",
+  "exemple": "Trois buts en un match ? Franchement, t'as dead ça.",
+  "traduction_boomer": "« Chapeau ! T'as assuré comme un chef. » Version années 90 : « T'as déchiré. »",
+  "gene_parent": 4,
+  "etat": "en-forme",
+  "rarete": "commune",
+  "apparu": "2018",
+  "meme": {
+    "description": "Sur TikTok et Instagram, « t'as dead ça » tombe en commentaire sous chaque performance réussie : une chorégraphie, un plat, un contrôle de maths. Et sous les vidéos absurdes, on répond « dead 💀 » : la tête de mort, c'est le nouveau « mdr ».",
+    "plateforme": "TikTok",
+    "annee": "2018",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Vous avez fait merveille",
+      "incarne": "Les compliments ampoulés des salons précieux"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Bravo l'artiste",
+      "incarne": "Les numéros de cirque de « La Piste aux étoiles » à la télé"
+    },
+    {
+      "epoque": "1980",
+      "dit": "T'as assuré",
+      "incarne": "Les walkmans, le Top 50 et les dance-floors"
+    },
+    {
+      "epoque": "1990",
+      "dit": "T'as déchiré",
+      "incarne": "Zidane et ses deux têtes en finale de la Coupe du monde 1998"
+    },
+    {
+      "epoque": "2000",
+      "dit": "T'as géré",
+      "incarne": "Les primes de la Star Academy et les votes par SMS"
+    },
+    {
+      "epoque": "2020",
+      "dit": "T'as dead ça",
+      "incarne": "Aya Nakamura et « Djadja », puis les commentaires TikTok"
+    }
+  ],
+  "genealogie": [
+    "Faire merveille",
+    "Bravo l'artiste",
+    "Assurer",
+    "Déchirer",
+    "Gérer",
+    "Dead ça"
+  ],
+  "trendle": {
+    "reponse": "DARKA",
+    "libelle": "Darka",
+    "indices": [
+      "Ce mot d'argot s'utilise presque toujours après « c'est la… ».",
+      "On le dit quand le frigo est vide et le compte en banque aussi.",
+      "C'est le contraire de la belle vie.",
+      "5 lettres, commence par D, finit par A.",
+      "Ça veut dire la galère, la misère."
+    ],
+    "explication": "« C'est la darka », c'est la galère, la misère : plus d'argent, plus de batterie, plus d'espoir. Le mot vient de l'argot des cités et revient sans cesse dans les listes d'expressions de jeunes."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "\"Une langue qui va bien\" : comment le rap et le hip-hop transforment le français quotidien ?",
+      "source": "Euronews",
+      "url": "https://fr.euronews.com/2026/02/22/une-langue-qui-va-bien-comment-le-rap-et-le-hip-hop-transforment-le-francais-quotidien",
+      "langue": "fr",
+      "pourquoi": "Comment les chansons, d'Aya Nakamura à PNL, font entrer de nouveaux mots dans le français de tous les jours, et pourquoi une linguiste y voit plutôt une bonne nouvelle."
+    },
+    {
+      "type": "article",
+      "titre": "How rap artists are becoming the new French poets",
+      "source": "The Connexion",
+      "url": "https://www.connexionfrance.com/magazine/how-rap-artists-are-becoming-the-new-french-poets/694735",
+      "langue": "en",
+      "pourquoi": "Entretien avec Julien Barret, spécialiste du rap, qui cite Aya Nakamura parmi les artistes qui ont fait entrer le plus de mots nouveaux dans le vocabulaire français."
+    },
+    {
+      "type": "livre",
+      "titre": "Je parle comme je suis. Ce que nos mots disent de nous",
+      "auteur": "Julie Neveux",
+      "editeur": "Grasset",
+      "annee": "2020",
+      "pourquoi": "Une linguiste de la Sorbonne montre que les anglicismes et les tics de langage d'aujourd'hui racontent notre époque plutôt qu'ils n'abîment la langue."
+    }
+  ],
+  "sources": [
+    "https://sherpas.com/blog/parents/a/dead-ca-definition/",
+    "https://www.thelocal.fr/20240419/french-expression-of-the-day-tas-dead-ca",
+    "https://www.buzzwebzine.fr/lexique/dead/",
+    "https://www.lebonbon.fr/paris/news/41-expressions-jeunes-prendre-gros-coup-vieux-volume-2/"
+  ]
+}
