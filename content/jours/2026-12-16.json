@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-16",
+  "statut": "brouillon",
+  "slug": "unc",
+  "mot": "Unc",
+  "aussi_ecrit": [
+    "unc status",
+    "uncle",
+    "unc meaning",
+    "t'es unc"
+  ],
+  "prononciation": "eunk",
+  "nature": "nom (de l'anglais « uncle », tonton)",
+  "definition": "« Unc », c'est « tonton » en version courte : un jeune l'utilise pour dire gentiment à quelqu'un qu'il fait vieux. Tu t'endors avant minuit, tu parles de ton dos, tu racontes tes soirées de 2015 ? T'es « unc ». Et quand on vieillit pour de bon, on atteint le « unc status », le statut de tonton. C'est le petit frère moqueur de « OK boomer ».",
+  "definition_courte": "Tonton, quelqu'un qui commence à faire vieux",
+  "origine": "« Unc » est l'abréviation de « uncle » (oncle) dans l'anglais afro-américain, où il désigne un oncle ou un homme plus âgé, souvent avec respect. Le rap l'a fait voyager : Defari dans « For the Love » (2003), Gucci Mane dans « On the Way » (2014), J. Cole dans « Brackets » (2018, « What's up Unc? »), selon Merriam-Webster et Know Your Meme. Le sens moqueur naît sur TikTok en juin 2021 : dans une vidéo de @callmechosen85, un jeune lance « Wassup unc » à un trentenaire lors d'une fête de famille. L'expression « unc status » se répand ensuite en 2022 et 2023. En janvier 2026, The Guardian raconte que Timothée Chalamet a fêté ses 30 ans en assumant son « unc status » et se demande si c'est le « OK boomer » de la Gen Alpha. En septembre 2026, Euronews cite encore « unc » parmi l'argot Gen Alpha le plus recherché sur Google.",
+  "exemple": "Il a mis ses chaussettes dans ses claquettes et il a dit « c'était mieux avant » : full unc.",
+  "traduction_boomer": "« Pépé », « le vieux ». Version années 80 : « T'es plus dans le coup, papa. »",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2021",
+  "meme": {
+    "description": "Sur TikTok, des trentenaires filment le moment où un ado les appelle « unc » pour la première fois, ou listent les signes qu'ils ont atteint le « unc status » : grogner en se relevant du canapé, préférer rester chez soi, s'extasier devant un bon tabouret. Le tout en riant (un peu jaune).",
+    "plateforme": "TikTok",
+    "annee": "2021",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIIe siècle",
+      "dit": "Un barbon",
+      "incarne": "Les vieux tuteurs ridicules du théâtre, comme Bartholo dans « Le Barbier de Séville »"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Un croulant",
+      "incarne": "Les parents des yéyés et des hippies, dépassés par le rock"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Un vieux schnock",
+      "incarne": "Le tonton râleur des repas de famille, devant Michel Drucker"
+    },
+    {
+      "epoque": "1990",
+      "dit": "T'es has been",
+      "incarne": "Ceux qui écoutaient encore des cassettes à l'ère du CD"
+    },
+    {
+      "epoque": "2000",
+      "dit": "T'es old school",
+      "incarne": "Les accros au Nokia 3310 face aux premiers smartphones"
+    },
+    {
+      "epoque": "2020",
+      "dit": "OK boomer, puis unc",
+      "incarne": "Timothée Chalamet qui fête ses 30 ans en assumant son « unc status »"
+    }
+  ],
+  "genealogie": [
+    "Barbon",
+    "Croulant",
+    "Vieux schnock",
+    "Has been",
+    "OK boomer",
+    "Unc"
+  ],
+  "trendle": {
+    "reponse": "CHOPPED",
+    "libelle": "Chopped",
+    "indices": [
+      "Ce mot anglais de la Gen Alpha va souvent de pair avec « unc ».",
+      "En cuisine, il voudrait dire « haché menu ».",
+      "On le dit d'une coupe de cheveux ratée ou d'une tenue qui pique les yeux.",
+      "7 lettres, commence par C, finit par D.",
+      "Ça veut dire moche, raté, pas terrible."
+    ],
+    "explication": "« Chopped », littéralement « haché », c'est le verdict sans pitié de la Gen Alpha : moche, raté, fichu. Sur TikTok, on l'associe volontiers à « unc » : un « chopped unc », c'est un tonton qui a mal vieilli."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "The rise of ‘unc’: is this gen Alpha’s way of saying ‘OK boomer’?",
+      "source": "The Guardian",
+      "url": "https://www.inkl.com/news/the-rise-of-unc-is-this-gen-alpha-s-way-of-saying-ok-boomer",
+      "langue": "en",
+      "pourquoi": "Le quotidien britannique se demande si « unc » est la nouvelle façon de renvoyer les aînés à leur âge, de Timothée Chalamet à Sabrina Carpenter."
+    },
+    {
+      "type": "article",
+      "titre": "Millennials vs boomers : pour en finir avec la prétendue guerre des générations",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/media-mutants/club-landoy/millennials-boomers-pretendue-guerre-generations/",
+      "langue": "fr",
+      "pourquoi": "Une étude montre que jeunes et plus de 55 ans partagent bien plus de valeurs qu'on ne le croit : les piques entre générations relèvent surtout du cliché."
+    },
+    {
+      "type": "livre",
+      "titre": "Le problème des générations",
+      "auteur": "Karl Mannheim",
+      "editeur": "Armand Colin",
+      "annee": "2011",
+      "pourquoi": "Le texte fondateur (1928) qui explique ce qu'est une génération, présenté par le sociologue Gérard Mauger : de quoi comprendre pourquoi chaque âge invente un mot pour l'âge d'avant."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/slang/unc",
+    "https://knowyourmeme.com/editorials/guides/what-does-unc-mean-and-what-does-it-mean-to-achieve-unc-status",
+    "https://dexerto.com/tiktok/what-does-unc-mean-on-tiktok-2721495",
+    "https://fr.euronews.com/2026/09/28/de-chud-a-bop-les-termes-dargot-gen-alpha-les-plus-recherches-en-2026-a-ce-jour"
+  ]
+}
