@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-17",
+  "statut": "brouillon",
+  "slug": "humeur-rococo",
+  "mot": "D'humeur rococo",
+  "aussi_ecrit": [
+    "humeur rococo",
+    "d'humeur rococo donc ne m'en voulez pas",
+    "rococo adkin",
+    "l'humeur rococo"
+  ],
+  "prononciation": "du-meur ro-ko-ko",
+  "nature": "expression",
+  "definition": "Être « d'humeur rococo », c'est se sentir au top, trop stylé, d'excellente humeur et prêt à en faire des tonnes. L'expression vient du refrain de « Rococo », le premier single du boys band français Adkin. Le groupe la résume lui-même ainsi : « C'est un mindset, quand tu te sens trop stylé ». Et comme il laisse chacun l'utiliser comme il veut, certains s'en servent aussi pour dire qu'ils sont d'humeur taquine… ou un peu agacés.",
+  "definition_courte": "Se sentir trop stylé, d'humeur flamboyante",
+  "origine": "« Rococo » est le premier single d'Adkin, un boys band français de six garçons (Wesley, Mathias, Kimi, Charles, Melwyin et Lou), venus de Belgique, du Québec, de métropole, de La Réunion et des Antilles. Le groupe est né d'un grand casting de la société de production Banijay, suivi de cinq mois d'entraînement intensif, et se présente comme le premier boys band créé avec la « méthodologie de la K-pop » (RTBF, 26 novembre 2026). Le refrain, « D'humeur rococo donc ne m'en voulez pas », a envahi TikTok fin novembre 2026, avec sa chorégraphie. Duolingo et Billboard France ont repris la formule, et franceinfo a demandé au groupe ce qu'elle voulait dire. Le rococo, lui, est un style artistique du XVIIIe siècle, chargé de dorures et de volutes, ce qui n'explique rien… sauf l'envie d'en faire trop.",
+  "exemple": "J'ai mis ma chemise à fleurs pour aller chercher le pain, je suis d'humeur rococo, ne m'en voulez pas.",
+  "traduction_boomer": "« Avoir la pêche », « être en pleine forme ». Version Louis XV : « Être d'humeur badine ».",
+  "gene_parent": 4,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2026",
+  "meme": {
+    "description": "Sur TikTok, des ados reprennent le refrain « D'humeur rococo donc ne m'en voulez pas » avec la chorégraphie d'Adkin : dans leur chambre, au lycée, en tutoriel pas à pas. La formule sert aussi de légende à toutes les vidéos où l'on se sent trop stylé pour s'excuser.",
+    "plateforme": "TikTok",
+    "annee": "2026",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIIe siècle",
+      "dit": "D'humeur badine",
+      "incarne": "Les fêtes galantes peintes par Watteau, en plein âge d'or du rococo"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Être dans le vent",
+      "incarne": "Les yéyés et le magazine « Salut les copains »"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Être branché",
+      "incarne": "Les nuits du Palace et les épaulettes"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Avoir la pêche",
+      "incarne": "Le boys band 2Be3 et ses chorégraphies torse nu"
+    },
+    {
+      "epoque": "2000",
+      "dit": "C'est de la balle",
+      "incarne": "Les élèves de la « Star Academy » et leurs chorés du prime"
+    },
+    {
+      "epoque": "2020",
+      "dit": "D'humeur rococo",
+      "incarne": "Adkin, le boys band français fabriqué à la façon K-pop"
+    }
+  ],
+  "genealogie": [
+    "Humeur badine",
+    "Dans le vent",
+    "Branché",
+    "Avoir la pêche",
+    "De la balle",
+    "D'humeur rococo"
+  ],
+  "trendle": {
+    "reponse": "PEPITE",
+    "libelle": "Pépite",
+    "indices": [
+      "Les chercheurs d'or en rêvaient, la Gen Z en voit partout.",
+      "On le dit d'une trouvaille, d'un bon plan ou d'une personne géniale.",
+      "Il s'emploie souvent sans article : « c'est trop … ».",
+      "6 lettres, commence par P, finit par E.",
+      "Une petite merveille, un trésor."
+    ],
+    "explication": "« C'est pépite », c'est le compliment fourre-tout des jeunes : une friperie, une série, un ami, tout ce qui brille un peu est « pépite ». Le Bonbon l'a même rangé parmi les expressions à bannir en 2026 pour cause d'usage intensif."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "K-pop Confidential : le roman qui vous fera découvrir une industrie musicale impitoyable",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/mondes-creatifs/k-pop-confidential-roman-pour-ados-coulisses-phenomene-mondial/",
+      "langue": "fr",
+      "pourquoi": "Castings, entraînement intensif, règles strictes : les coulisses de la « méthode K-pop » dont Adkin se réclame."
+    },
+    {
+      "type": "article",
+      "titre": "Claude François philosophe",
+      "source": "Acta fabula",
+      "url": "https://www.fabula.org/lodel/acta/document4881.php",
+      "langue": "fr",
+      "pourquoi": "Une lecture critique du livre de Peter Szendy : pourquoi un refrain banal finit par toucher ce qu'on a de plus intime."
+    },
+    {
+      "type": "livre",
+      "titre": "Tubes. La philosophie dans le juke-box",
+      "auteur": "Peter Szendy",
+      "editeur": "Les Éditions de Minuit",
+      "annee": "2008",
+      "pourquoi": "Un philosophe se penche sur les chansons qui nous restent dans la tête : de quoi comprendre comment une phrase de refrain devient une expression de cour de récré."
+    }
+  ],
+  "sources": [
+    "https://www.presse-citron.net/que-signifie-lexpression-humeur-rococo-quon-voit-partout-sur-les-reseaux-sociaux/",
+    "https://www.rtbf.be/article/adkin-c-est-quoi-ce-nouveau-boys-band-made-in-france-11821047",
+    "https://www.titrespresse.com/31460132603/adkin-humeur-groupe"
+  ]
+}
