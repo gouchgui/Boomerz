@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-18",
+  "statut": "brouillon",
+  "slug": "larper",
+  "mot": "Larper",
+  "aussi_ecrit": [
+    "larp",
+    "larping",
+    "t'es en train de larper",
+    "larpeur"
+  ],
+  "prononciation": "lar-pé",
+  "nature": "verbe",
+  "definition": "Larper, c'est faire semblant : jouer un rôle qui n'est pas le tien, poser, en faire des tonnes pour avoir l'air de quelqu'un d'autre. Celui qui affiche une passion qu'il n'a pas, une richesse qu'il n'a pas ou une vie parfaite qui n'existe pas, on lui dit qu'il « larpe ». Le mot est presque toujours moqueur.",
+  "definition_courte": "Faire semblant, jouer un rôle pour poser",
+  "origine": "LARP est l'acronyme anglais de « live action role-playing », le jeu de rôle grandeur nature : on se déguise en chevalier ou en elfe et on se bat à l'épée en mousse. Les premiers grandeur nature datent de la fin des années 1970, dont Dagorhir, lancé à Washington en 1977 (Know Your Meme). Au début des années 2010, le mot passe dans l'argot du web, notamment sur le forum 4chan, où des trolls « larpent » de faux agents du FBI ou de faux militaires (L'ADN). Dans les années 2020, il désigne simplement un poseur. En 2026, il explose sur TikTok, X et Reddit : le hashtag #larp dépasse 1,2 million de vidéos (L'ADN, 22 septembre 2026), Merriam-Webster ajoute le sens « faire semblant, être inauthentique » (août 2026), et « larping » entre dans le top 10 des termes d'argot Gen Alpha les plus recherchés sur Google en 2026 (Euronews, 28 septembre 2026). Pour le linguiste et TikTokeur Adam Aleksic, il a remplacé « performatif ».",
+  "exemple": "Il a acheté un vinyle de jazz pour la photo mais il n'a pas de platine, il larpe complètement.",
+  "traduction_boomer": "« Frimer », « se la jouer ». Version Molière : « Jouer les Tartuffe ».",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "epique",
+  "apparu": "2026",
+  "meme": {
+    "description": "Sous les vidéos d'influenceurs trop parfaits, de fans tout neufs ou de « day in my life » très mis en scène, les commentaires tombent : « bro is larping ». En 2026, des créateurs en font un sketch, en traitant de « larper » absolument tout et n'importe qui.",
+    "plateforme": "TikTok",
+    "annee": "2026",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Un Tartuffe",
+      "incarne": "« Le Tartuffe ou l'Imposteur » de Molière, faux dévot devenu nom commun"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Un m'as-tu-vu",
+      "incarne": "Les minets du Drugstore des Champs-Élysées"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Un frimeur",
+      "incarne": "Les golden boys en Ray-Ban et la série « Deux flics à Miami »"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Se la jouer",
+      "incarne": "Vinz qui rejoue « Taxi Driver » devant son miroir dans « La Haine » (1995)"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Un kéké",
+      "incarne": "« Brice de Nice » (2005), surfeur qui attend une vague qui ne vient jamais"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Larper",
+      "incarne": "Les vidéos #larp de TikTok et les vies trop parfaites d'Instagram"
+    }
+  ],
+  "genealogie": [
+    "Tartuffe",
+    "M'as-tu-vu",
+    "Frimeur",
+    "Se la jouer",
+    "Kéké",
+    "Larper"
+  ],
+  "trendle": {
+    "reponse": "MYTHO",
+    "libelle": "Mytho",
+    "indices": [
+      "Son ancêtre savant vient du grec et finit en « -mane ».",
+      "Il te jure que son cousin a inventé le Wi-Fi.",
+      "On le lance à quelqu'un qu'on ne croit pas une seule seconde.",
+      "5 lettres, commence par M, finit par O.",
+      "Un menteur, un raconteur d'histoires."
+    ],
+    "explication": "« Mytho », abréviation de « mythomane », c'est le menteur de la cour de récré : celui qui invente, qui exagère, qui raconte n'importe quoi. Le cousin direct du « larper », qui, lui, ne ment pas avec des mots mais avec toute sa personne."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Sur Internet, tout le monde vous accusera de « larper »",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/nouveaux-usages/tes-en-train-de-larper-la-phrase-qui-tue-sur-internet-en-2026/",
+      "langue": "fr",
+      "pourquoi": "Des trolls de 4chan aux fandoms de TikTok : comment un mot de rôlistes est devenu l'accusation préférée d'Internet."
+    },
+    {
+      "type": "article",
+      "titre": "Larpers, scammers and spoofers: how the language of pretence has evolved",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/life-style/people/2026/11/08/larpers-scammers-and-spoofers-how-the-language-of-pretence-has-evolved/",
+      "langue": "en",
+      "pourquoi": "Une histoire des mots qui servent à démasquer les faux, du bluff au larp, et pourquoi on n'arrête jamais de traquer l'inauthentique."
+    },
+    {
+      "type": "livre",
+      "titre": "La Mise en scène de la vie quotidienne. 1. La Présentation de soi",
+      "auteur": "Erving Goffman",
+      "editeur": "Les Éditions de Minuit",
+      "annee": "1973",
+      "pourquoi": "Le classique du sociologue qui montre que tout le monde joue un rôle en société : le larp, en somme, avant Internet."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/slang/larp",
+    "https://www.ladn.eu/nouveaux-usages/tes-en-train-de-larper-la-phrase-qui-tue-sur-internet-en-2026/",
+    "https://knowyourmeme.com/memes/larp-larping",
+    "https://fr.euronews.com/2026/09/28/de-chud-a-bop-les-termes-dargot-gen-alpha-les-plus-recherches-en-2026-a-ce-jour"
+  ]
+}
