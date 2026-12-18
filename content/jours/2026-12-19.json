@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-19",
+  "statut": "brouillon",
+  "slug": "lock-in",
+  "mot": "Lock in",
+  "aussi_ecrit": [
+    "locked in",
+    "lock-in",
+    "faut que je lock in",
+    "great lock in"
+  ],
+  "prononciation": "lok-inn",
+  "nature": "verbe",
+  "definition": "« Lock in », c'est se concentrer à fond : couper les distractions, poser le téléphone et se mettre enfin au travail pour réussir ce qu'on a commencé. « Je dois lock in » veut dire « il faut que je m'y mette sérieusement ». Celui qui est « locked in » est concentré, motivé, impossible à déranger.",
+  "definition_courte": "Se concentrer à fond, se mettre au travail",
+  "origine": "L'expression vient de l'anglais « to lock », verrouiller : on se verrouille sur sa tâche. Selon Merriam-Webster, ce sens circule sur Internet depuis au moins les années 2000, et sa popularité sur les réseaux est souvent attribuée au sport et aux streamers de jeux vidéo. Le 6 janvier 2025 à Philadelphie, l'American Dialect Society l'élit « mot le plus utile » de 2024, avec cette définition : « entrer dans un état de concentration profonde ». À l'été 2025, TikTok lance le « Great Lock In » : un défi pour bosser sur ses bonnes résolutions pendant les quatre derniers mois de l'année (Cal Newport, 29 septembre 2025). En France, l'expression s'installe en franglais chez les ados et les étudiants : Presse-citron lui consacre un article le 12 décembre 2026.",
+  "exemple": "Partiels lundi, j'ai supprimé TikTok jusqu'à vendredi, là je lock in.",
+  "traduction_boomer": "« Se mettre au boulot ». Version prof : « Au travail, et en silence ! ».",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2024",
+  "meme": {
+    "description": "Pendant le « Great Lock In » de l'automne 2025, TikTok se remplit de routines millimétrées : réveil aux aurores, bureau rangé, téléphone au placard, objectifs écrits au feutre. Le paradoxe fait sourire : pour apprendre à se concentrer, des millions de gens scrollent des vidéos sur l'appli la plus distrayante du monde.",
+    "plateforme": "TikTok",
+    "annee": "2025",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Remettre vingt fois son ouvrage sur le métier",
+      "incarne": "Boileau, « L'Art poétique » (1674) : « Vingt fois sur le métier remettez votre ouvrage »"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Potasser",
+      "incarne": "Les révisions du bac sous la lampe de bureau"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Être à fond",
+      "incarne": "L'entraînement de « Rocky IV » (1985) dans la neige, en musique"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Être dans sa bulle",
+      "incarne": "Le baladeur vissé sur les oreilles pour ne plus entendre personne"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Mode no-life",
+      "incarne": "Les nuits blanches sur « World of Warcraft », sans voir le jour"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Lock in",
+      "incarne": "Le « Great Lock In » de TikTok et ses réveils à 5 h du matin"
+    }
+  ],
+  "genealogie": [
+    "Sur le métier",
+    "Potasser",
+    "À fond",
+    "Dans sa bulle",
+    "No-life",
+    "Lock in"
+  ],
+  "trendle": {
+    "reponse": "CHARBON",
+    "libelle": "Charbon",
+    "indices": [
+      "Les mineurs du Nord y allaient tous les matins.",
+      "On y va quand il faut bosser dur, sans se plaindre.",
+      "Son verbe veut dire travailler comme un acharné.",
+      "7 lettres, commence par C, finit par N.",
+      "« Aller au … » : partir trimer."
+    ],
+    "explication": "« Aller au charbon » ou « charbonner », c'est travailler dur, sans compter ses heures. Une vieille image de la mine que les jeunes ont gardée : le cousin populaire du « lock in », la sueur en plus."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Is TikTok's 'Great Lock-In' more detrimental than it seems?",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/1.7633944",
+      "langue": "en",
+      "pourquoi": "La journaliste Taylor Lorenz décortique la mode du « lock in » et y voit une obsession de l'auto-optimisation dans une génération sans filet."
+    },
+    {
+      "type": "article",
+      "titre": "The Great Lock In of 2025",
+      "source": "Cal Newport",
+      "url": "https://calnewport.com/the-great-lock-in-of-2025/",
+      "langue": "en",
+      "pourquoi": "L'auteur de « Deep Work » raconte la naissance du défi sur TikTok et pourquoi il trouve ironique qu'il vienne de l'appli la plus distrayante du monde."
+    },
+    {
+      "type": "livre",
+      "titre": "La Civilisation du poisson rouge. Petit traité sur le marché de l'attention",
+      "auteur": "Bruno Patino",
+      "editeur": "Grasset",
+      "annee": "2019",
+      "pourquoi": "Pour comprendre pourquoi se concentrer est devenu un exploit : nos écrans sont conçus pour nous voler notre attention."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/slang/lock-in",
+    "https://americandialect.org/2024-word-of-the-year-press-release",
+    "https://www.presse-citron.net/que-signifie-lexpression-lock-in-quon-voit-partout-sur-les-reseaux-sociaux/",
+    "https://calnewport.com/the-great-lock-in-of-2025/"
+  ]
+}
