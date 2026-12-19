@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-20",
+  "statut": "brouillon",
+  "slug": "ai-slop",
+  "mot": "AI slop",
+  "aussi_ecrit": [
+    "slop",
+    "slop IA",
+    "AI-slop",
+    "c'est du slop"
+  ],
+  "prononciation": "aï-ail slop",
+  "nature": "nom",
+  "definition": "L'« AI slop » (ou juste « slop »), c'est la bouillie de contenus fabriqués à la chaîne par l'intelligence artificielle : images absurdes, vidéos bidon, faux articles, musiques sans âme, postés en masse pour faire des clics. Quand un ado lâche « c'est du slop » devant une vidéo, il veut dire : c'est faux, c'est vide, c'est fait par une machine, passe ton chemin.",
+  "definition_courte": "Contenu bas de gamme fabriqué en masse par l'IA",
+  "origine": "En anglais, « slop », c'est d'abord la boue molle (dès les années 1700), puis la pâtée qu'on verse aux cochons. Dès 2022, avec l'arrivée des générateurs d'images, des internautes de 4chan, Hacker News et YouTube s'en servent pour désigner la production bâclée des IA. Le 8 mai 2024, le développeur britannique Simon Willison le popularise sur son blog : « slop » sera à l'IA ce que « spam » est aux e-mails. Au printemps 2024, les réponses farfelues de l'IA de Google (comme mettre de la colle sur une pizza) lui font une publicité mondiale. Le 15 décembre 2025, le dictionnaire américain Merriam-Webster en fait son mot de l'année 2025 ; l'australien Macquarie choisit « AI slop ». En France, L'ADN, la RTBF ou Siècle Digital le traduisent par « bouillie numérique ».",
+  "exemple": "Mamie a partagé la vidéo du chat qui sauve un bébé d'un tsunami. Mamie, c'est du slop.",
+  "traduction_boomer": "« C'est de la camelote. » Version Minitel : « C'est un canular. »",
+  "gene_parent": 2,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2024",
+  "meme": {
+    "description": "Le « Shrimp Jesus » : en 2024, Facebook se remplit d'images générées par IA où Jésus est fait de crevettes, sous lesquelles des milliers de comptes (souvent des robots) commentent « Amen ». L'image devient le symbole du slop : absurde, fabriquée en série, et pourtant partagée en masse.",
+    "plateforme": "Facebook",
+    "annee": "2024",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIIe siècle",
+      "dit": "Un écrivaillon de Grub Street",
+      "incarne": "Les pamphlets bâclés de la rue londonienne des plumitifs payés à la ligne"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Du roman de gare",
+      "incarne": "Les petits livres de poche lus et oubliés entre deux trains"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Du nanar",
+      "incarne": "Les films de série Z tournés en trois semaines, vendus en VHS au vidéoclub"
+    },
+    {
+      "epoque": "1990",
+      "dit": "De la soupe",
+      "incarne": "Les tubes formatés pour la radio et le Top 50"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Du spam",
+      "incarne": "Les chaînes de mails « à transférer à 10 personnes sinon malheur »"
+    },
+    {
+      "epoque": "2020",
+      "dit": "AI slop",
+      "incarne": "Le Jésus en crevettes qui récolte des « Amen » sur Facebook"
+    }
+  ],
+  "genealogie": [
+    "Écrivaillon",
+    "Roman de gare",
+    "Nanar",
+    "Soupe",
+    "Spam",
+    "Slop"
+  ],
+  "trendle": {
+    "reponse": "TURFU",
+    "libelle": "Turfu",
+    "indices": [
+      "Les voitures volantes y sont promises depuis 1960.",
+      "C'est un mot à l'envers, comme « relou » ou « chelou ».",
+      "Être dedans, c'est être en avance sur son temps.",
+      "5 lettres, commence par T, finit par U.",
+      "Le verlan de « futur »."
+    ],
+    "explication": "« Turfu », c'est le futur en verlan. « C'est le turfu » : c'est l'avenir, c'est en avance. Un mot plein d'espoir… qui tombe pile le jour où l'on parle de la bouillie que ce futur nous sert parfois."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Tendances médias : comment le journalisme peut lutter contre le slop ?",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/media-mutants/les-medias-en-ligne-face-au-tsunami-du-contenu-automatise/",
+      "langue": "fr",
+      "pourquoi": "Chiffres à l'appui, l'article montre comment les textes écrits par des IA envahissent le web et ce que les médias peuvent faire face à ce raz-de-marée."
+    },
+    {
+      "type": "article",
+      "titre": "Slop : quand les robots écoutent de la musique créée par des robots",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/mondes-creatifs/slop-quand-les-robots-ecoutent-de-la-musique-creee-par-des-robots/",
+      "langue": "fr",
+      "pourquoi": "Le slop gagne aussi la musique : des morceaux générés par IA, écoutés par des robots, et des auditeurs incapables de faire la différence."
+    },
+    {
+      "type": "article",
+      "titre": "The Slop Cycle—How Every Media Revolution Breeds Rubbish and Art",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/ai-slop-how-every-media-revolution-breeds-rubbish-and-art/",
+      "langue": "en",
+      "pourquoi": "Un pas de recul rassurant : de Gutenberg au cinéma, chaque nouvelle technique a d'abord produit des montagnes de camelote, puis de vraies œuvres."
+    },
+    {
+      "type": "livre",
+      "titre": "L'Intelligence artificielle ou l'enjeu du siècle. Anatomie d'un antihumanisme radical",
+      "auteur": "Éric Sadin",
+      "editeur": "L'Échappée",
+      "annee": "2018",
+      "pourquoi": "Un essai critique pour réfléchir à ce qu'on perd quand on laisse les machines produire à notre place."
+    }
+  ],
+  "sources": [
+    "https://www.pbs.org/newshour/nation/merriam-websters-word-of-the-year-for-2025-is-ais-slop",
+    "https://techcrunch.com/2025/12/15/merriam-webster-names-slop-the-word-of-the-year/",
+    "https://simonwillison.net/2024/May/8/slop/",
+    "https://www.rtbf.be/article/c-est-quoi-le-slop-ce-contenu-en-ligne-cree-par-l-ia-11392730",
+    "https://siecledigital.fr/2025/12/26/ai-slop-quand-lia-transforme-internet-en-bouillie/",
+    "https://www.maddyness.com/editos/le-slop-ia-la-bouillie-numerique-qui-menace-internet/"
+  ]
+}
