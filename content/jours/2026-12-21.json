@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-21",
+  "statut": "brouillon",
+  "slug": "pick-me",
+  "mot": "Pick me",
+  "aussi_ecrit": [
+    "pickme",
+    "pick-me",
+    "pick me girl",
+    "pick me boy"
+  ],
+  "prononciation": "pik-mi",
+  "nature": "nom / adjectif",
+  "definition": "Une « pick me » (de l'anglais « choisis-moi »), c'est quelqu'un qui cherche à tout prix l'approbation de l'autre sexe, souvent en rabaissant les gens de son propre camp. La « pick me girl » répète qu'elle n'est « pas comme les autres filles » : elle, elle préfère le foot, la bière et les potes garçons. Il existe aussi le « pick me boy », qui joue au garçon fragile et incompris pour attirer la sympathie. Dans la bouche d'un ado, « t'es trop pick me » n'est pas un compliment.",
+  "definition_courte": "Qui quémande l'approbation en rabaissant les autres",
+  "origine": "Le mot remonte souvent à une scène de la série américaine Grey's Anatomy (2005), où Meredith supplie Derek de la choisir, elle, plutôt que son ex-femme. Mais l'expression elle-même naît sur le « Black Twitter » : en mars 2016, le hashtag #TweetLikeAPickMe devient tendance (premier tweet connu le 28 février 2016). Le subreddit r/notliketheothergirls apparaît en 2017. Puis TikTok s'en empare : en mars 2021, les sketchs de la créatrice @hannah.montoya mettent en scène la « pick me girl » puis le « pick me boy ». En 2023, le hashtag cumule des milliards de vues sur TikTok. En France, L'ADN en parle dès juin 2022 ; Merriam-Webster et Dictionary.com l'ont ajouté à leurs dictionnaires d'argot.",
+  "exemple": "Elle a dit qu'elle trouvait le maquillage superficiel et qu'elle ne traînait qu'avec des mecs. Total pick me.",
+  "traduction_boomer": "« Elle fait son intéressante. » Version cour d'école : « La fayotte. »",
+  "gene_parent": 4,
+  "etat": "en-forme",
+  "rarete": "commune",
+  "apparu": "2016",
+  "meme": {
+    "description": "Les sketchs TikTok de la « pick me girl » : une fille arrive au milieu de ses copines et lance, l'air de rien, qu'elle « ne mange que des burgers », qu'elle « déteste le drame » et qu'elle n'est « pas comme les autres ». En 2021, la créatrice @hannah.montoya popularise le format, avant de le décliner en « pick me boy ». Le tout fait écho à la scène culte de Grey's Anatomy où Meredith supplie Derek de la choisir.",
+    "plateforme": "TikTok",
+    "annee": "2021",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Une précieuse",
+      "incarne": "Cathos et Magdelon, les jeunes filles des Précieuses ridicules de Molière (1659), prêtes à tout pour se distinguer"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Un garçon manqué",
+      "incarne": "Claude, du Club des Cinq, qui refuse qu'on l'appelle Claudine"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Une fayotte",
+      "incarne": "La première de la classe qui rappelle au prof qu'il a oublié les devoirs"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Faire son intéressante",
+      "incarne": "Les candidates de « Tournez manège ! » prêtes à tout pour être choisies"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Je suis pas comme les autres",
+      "incarne": "Les statuts MSN et les Skyblogs « jsui pa kom lé otr »"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Pick me",
+      "incarne": "Les sketchs TikTok de la fille qui « préfère traîner avec les mecs »"
+    }
+  ],
+  "genealogie": [
+    "Précieuse",
+    "Garçon manqué",
+    "Fayotte",
+    "Intéressante",
+    "Pas comme les autres",
+    "Pick me"
+  ],
+  "trendle": {
+    "reponse": "SIMP",
+    "libelle": "Simp",
+    "indices": [
+      "Le mot existait déjà en anglais au début du XXe siècle, au sens de « nigaud ».",
+      "Il a été relancé par les joueurs de jeux vidéo et les streamers.",
+      "Il désigne quelqu'un qui en fait trop pour plaire à la personne qu'il aime.",
+      "4 lettres, commence par S, finit par P.",
+      "C'est l'équivalent masculin de la « pick me girl »."
+    ],
+    "explication": "Un « simp », c'est un garçon (le plus souvent) qui se plie en quatre pour la personne qui lui plaît, au point d'en devenir ridicule : il paie tout, like tout, approuve tout. L'ADN décrit d'ailleurs la « pick me girl » comme « la version féminine d'un simp »."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "NLOG, cool girls, pick me girls : ces figures du net complices du patriarcat",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/nouveaux-usages/nlogs-cool-girls-pick-me-girls-internet-a-la-recherche-de-lideal-feminin/",
+      "langue": "fr",
+      "pourquoi": "L'article retrace la famille de figures d'internet (« pas comme les autres filles », « cool girl », « pick me ») et ce qu'elles disent de l'idéal féminin vu par les garçons."
+    },
+    {
+      "type": "article",
+      "titre": "The Unsettling Rise of the Anti-Pick Me Girl",
+      "source": "Jezebel",
+      "url": "https://www.jezebel.com/pick-me-girl-trend-problem-1850635728",
+      "langue": "en",
+      "pourquoi": "Le revers de la médaille : à force de traquer les « pick me », internet finit par coller l'étiquette à n'importe quelle fille jugée trop sympa ou trop agaçante."
+    },
+    {
+      "type": "livre",
+      "titre": "Le Deuxième Sexe",
+      "auteur": "Simone de Beauvoir",
+      "editeur": "Gallimard",
+      "annee": "1949",
+      "pourquoi": "Le classique pour comprendre pourquoi tant de femmes ont appris à se définir à travers le regard des hommes, bien avant TikTok."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/slang/pick-me",
+    "https://www.dictionary.com/culture/slang/pick-me-girl",
+    "https://knowyourmeme.com/memes/pick-me-girl",
+    "https://www.mentalfloss.com/language/slang/what-does-pick-me-mean",
+    "https://www.ladn.eu/nouveaux-usages/nlogs-cool-girls-pick-me-girls-internet-a-la-recherche-de-lideal-feminin/",
+    "https://www.ladn.eu/mondes-creatifs/rizz-goat-slay-parlez-vous-la-langue-des-reseaux/",
+    "https://www.rtbf.be/article/le-pick-me-boy-le-garcon-trop-gentil-des-reseaux-sociaux-11168320"
+  ]
+}
