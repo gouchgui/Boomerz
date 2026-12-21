@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-22",
+  "statut": "brouillon",
+  "slug": "clutch",
+  "mot": "Clutch",
+  "aussi_ecrit": [
+    "c'est clutch",
+    "il a clutch",
+    "clutcher",
+    "être clutch"
+  ],
+  "prononciation": "keuleutch",
+  "nature": "adjectif / verbe",
+  "definition": "Être « clutch », c'est assurer pile au moment où il le faut, quand tout le monde comptait sur toi et que la pression était maximale. Le mot vient des jeux vidéo : « il a clutch », ça veut dire qu'il a gagné la manche tout seul, en infériorité, à la dernière seconde. Aujourd'hui, ça marche pour tout : le pote qui sort un chargeur quand ton téléphone est à 3 %, c'est clutch. Le prof qui annule l'interro le jour où tu n'as rien révisé, c'est clutch aussi.",
+  "definition_courte": "Qui assure au moment décisif, sous pression",
+  "origine": "En anglais, « to clutch » veut dire agripper, serrer fort. Dès les années 1920, les commentateurs de baseball américains parlent du « clutch » pour le moment décisif d'un match, celui où il faut un exploit (Etymonline, Dictionary.com). Dans les années 1980-1990, le mot s'étend à tout ce qui tombe pile quand on en a besoin. Vers 2010, les joueurs de jeux de tir en ligne comme Counter-Strike et Call of Duty en font un verbe : « clutcher », c'est gagner une manche seul contre plusieurs adversaires. Puis Fortnite, Valorant et les streams Twitch le diffusent chez les ados. En France, Presse-citron note en septembre 2026 que l'expression « s'est incrustée dans la bouche des générations Z et alpha », bien au-delà du gaming.",
+  "exemple": "J'avais oublié mon pass Navigo et le contrôleur est descendu juste avant moi. Clutch.",
+  "traduction_boomer": "« Il a sauvé les meubles. » Version stade : « Le but à la 90e. »",
+  "gene_parent": 2,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2010",
+  "meme": {
+    "description": "Les vidéos de « clutch » en 1 contre 4 ou 1 contre 5 sur Counter-Strike puis Valorant : un joueur se retrouve seul face à toute l'équipe adverse, le chat vocal hurle, et il gagne la manche à la dernière seconde. Ces extraits tournent en boucle sur YouTube, Twitch et TikTok sous le titre « INSANE CLUTCH », et la réplique « Il a clutch ça ?! » est devenue un classique.",
+    "plateforme": "Twitch",
+    "annee": "2010",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "Antiquité",
+      "dit": "Un deus ex machina",
+      "incarne": "Le dieu qui descend sur scène, suspendu à une machine, pour sauver la situation à la fin des tragédies grecques"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Arriver comme la cavalerie",
+      "incarne": "Le clairon des westerns, quand le régiment surgit au dernier moment"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Le roi de la débrouille",
+      "incarne": "MacGyver, qui désamorce une bombe avec un trombone et du chewing-gum"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Sauver les meubles",
+      "incarne": "Le doublé de Lilian Thuram contre la Croatie, en demi-finale de la Coupe du monde 1998"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Assurer grave",
+      "incarne": "Jack Bauer dans 24 heures chrono, qui règle tout avant la fin du compte à rebours"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Clutch",
+      "incarne": "Les extraits « 1v5 » de Valorant et Fortnite qui tournent sur TikTok"
+    }
+  ],
+  "genealogie": [
+    "Deus ex machina",
+    "La cavalerie",
+    "Débrouille",
+    "Sauver les meubles",
+    "Assurer grave",
+    "Clutch"
+  ],
+  "trendle": {
+    "reponse": "TRYHARD",
+    "libelle": "Tryhard",
+    "indices": [
+      "Le mot vient de l'anglais et veut dire, mot à mot, « essayer fort ».",
+      "Il est né chez les joueurs de jeux vidéo en ligne.",
+      "Il désigne quelqu'un qui se donne beaucoup trop de mal, même pour une partie sans enjeu.",
+      "7 lettres, commence par T, finit par D.",
+      "« Calme-toi, c'est qu'une partie entre potes, arrête de… »"
+    ],
+    "explication": "Un « tryhard », c'est celui qui joue chaque partie comme une finale de Coupe du monde : il ne rigole pas, il optimise tout, il s'énerve. Le mot est passé des jeux vidéo à la vie courante : on peut aussi tryhard un exposé ou une tenue de soirée. Le tryhard rêve d'être clutch, mais il est surtout fatigant."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "\"PNJ\" : comment un terme issu du jeu vidéo est devenu une injure dans le langage courant",
+      "source": "RTBF",
+      "url": "https://www.rtbf.be/article/pnj-comment-un-terme-issu-du-jeu-video-est-devenu-une-injure-dans-le-langage-courant-11661600",
+      "langue": "fr",
+      "pourquoi": "Le même chemin que « clutch », en sens inverse : comment un mot de gamer sort de la console et change de sens dans la bouche des ados."
+    },
+    {
+      "type": "article",
+      "titre": "Cooldown, drop, AFK... Savez-vous parler gamer ?",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/nouveaux-usages/cooldown-drop-afk-savez-vous-parler-gamer/",
+      "langue": "fr",
+      "pourquoi": "Un petit lexique pour comprendre d'où vient une bonne partie du vocabulaire de tes enfants : le chat vocal d'un jeu en ligne."
+    },
+    {
+      "type": "livre",
+      "titre": "Les Jeux et les Hommes",
+      "auteur": "Roger Caillois",
+      "editeur": "Gallimard",
+      "annee": "1958",
+      "pourquoi": "Le classique sur le jeu : Caillois y décrit l'« agôn », le goût de la compétition et de l'exploit sous pression, exactement ce que célèbre le mot « clutch »."
+    }
+  ],
+  "sources": [
+    "https://www.presse-citron.net/que-signifie-lexpression-clutch-quon-voit-partout-sur-les-reseaux-sociaux/",
+    "https://www.dictionary.com/e/slang/clutch/",
+    "https://www.etymonline.com/fr/word/clutch",
+    "https://www.buzzwebzine.fr/lexique/clutch/"
+  ]
+}
