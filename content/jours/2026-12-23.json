@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-23",
+  "statut": "brouillon",
+  "slug": "mettre-un-tunnel",
+  "mot": "Mettre un tunnel",
+  "aussi_ecrit": [
+    "tunnel",
+    "il m'a mis un tunnel",
+    "prendre un tunnel",
+    "tunneliser"
+  ],
+  "prononciation": "mè-tre un tu-nèl",
+  "nature": "locution verbale / nom",
+  "definition": "Mettre un tunnel à quelqu'un, c'est lui imposer un monologue interminable sans jamais le laisser placer un mot. La victime, elle, « se prend un tunnel » : elle hoche la tête, elle cherche la sortie, et la sortie ne vient pas. Le tunnel, c'est le collègue qui te raconte ses vacances étape par étape, le pote qui t'envoie un vocal de huit minutes, l'oncle qui t'explique la réforme des retraites au repas de Noël. Attention, ça marche aussi dans l'autre sens : « Désolé pour le tunnel d'hier soir », c'est une excuse très Gen Z.",
+  "definition_courte": "Imposer un long monologue à quelqu'un",
+  "origine": "L'image est simple : un long couloir sombre dont on ne voit pas le bout, comme l'histoire qu'on est en train de subir. L'origine exacte reste floue, et le site anglophone The Local reconnaît en août 2025 qu'elle n'est « pas entièrement claire ». En mai 2024, Welcome to the Jungle consacre déjà un article à « ces collègues qui mettent des tunnels » et note que le mot s'est inséré dans le langage courant, avec ses dérivés : « tunneliser », « tunnelier ». En avril 2026, le magazine The Connexion le range parmi les phrases des jeunes en France. Consécration en décembre 2026 : la RTBF, Le Soir et l'UCLouvain retiennent « tunnel (mettre un tunnel) » parmi les dix mots en lice pour le mot de l'année 2026 en Belgique, définis comme le fait d'imposer à quelqu'un un long monologue sans lui laisser la possibilité d'intervenir. Résultat annoncé le 29 décembre.",
+  "exemple": "Je l'ai croisée à la boulangerie, elle m'a mis un tunnel de quarante minutes sur sa cuisine Ikea. Ma baguette était froide.",
+  "traduction_boomer": "« Il m'a tenu la jambe pendant une heure. » Version bistrot : « Quel raseur ! »",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2024",
+  "meme": {
+    "description": "Pas de vidéo fondatrice identifiée : l'expression circule surtout en légende de vidéos TikTok et de captures de vocaux WhatsApp interminables, sous la forme « il m'a mis un tunnel ». Le comique tient toujours au même ressort : une personne coincée qui sourit poliment pendant que l'autre enchaîne les anecdotes.",
+    "plateforme": "TikTok",
+    "annee": "2024",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Un fâcheux",
+      "incarne": "Les Fâcheux de Molière (1661), une galerie de bavards qui empêchent le héros de rejoindre sa belle"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Tenir la jambe",
+      "incarne": "Le pilier de bistrot qui refait le monde au comptoir, verre après verre"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Une vraie pipelette",
+      "incarne": "Le téléphone à fil torsadé, quand tata appelait le dimanche pour une heure de nouvelles"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Saouler quelqu'un",
+      "incarne": "Le répondeur à cassette rempli par un seul message qui ne finissait jamais"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Pavé César",
+      "incarne": "Les messages interminables sur les forums et MSN, accueillis par un « trop long, pas lu »"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Mettre un tunnel",
+      "incarne": "Le vocal WhatsApp de huit minutes, écouté en vitesse x2"
+    }
+  ],
+  "genealogie": [
+    "Fâcheux",
+    "Tenir la jambe",
+    "Pipelette",
+    "Saouler",
+    "Pavé César",
+    "Tunnel"
+  ],
+  "trendle": {
+    "reponse": "RELOU",
+    "libelle": "Relou",
+    "indices": [
+      "C'est un mot à l'envers, né dans les cités avant de gagner toutes les cours de récré.",
+      "Il est en verlan.",
+      "Il désigne quelqu'un d'agaçant, de pénible, qui ne lâche pas l'affaire.",
+      "5 lettres, commence par R, finit par U.",
+      "Le contraire de « léger »… à l'envers."
+    ],
+    "explication": "« Relou », c'est « lourd » en verlan : pénible, agaçant, insistant. Le mot a plus de trente ans et il tient toujours debout. Celui qui te met un tunnel tous les matins à la machine à café ? Il est un peu relou."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Parler trop, est-ce vraiment un défaut?",
+      "source": "Slate",
+      "url": "https://www.slate.fr/story/233258/parler-trop-defaut-discussion-conversation-impression-interlocuteur-interactions-sociales",
+      "langue": "fr",
+      "pourquoi": "Une étude de psychologie qui nuance : parler un peu plus plaît, mais il y a une limite, et le tunnel est de l'autre côté."
+    },
+    {
+      "type": "article",
+      "titre": "Nos conversations sont orchestrées comme des œuvres musicales",
+      "source": "Slate",
+      "url": "https://www.slate.fr/story/192543/conversation-ordinaire-mecanique-complexe-discussion-interlocuteurs",
+      "langue": "fr",
+      "pourquoi": "Les règles invisibles du tour de parole, ces quelques millisecondes de silence que le tunnelier, justement, ne laisse jamais."
+    },
+    {
+      "type": "livre",
+      "titre": "Les Caractères",
+      "auteur": "Jean de La Bruyère",
+      "editeur": "Étienne Michallet",
+      "annee": "1688",
+      "pourquoi": "Le chapitre « De la société et de la conversation » croque déjà, il y a plus de trois siècles, ceux qui parlent sans écouter personne."
+    }
+  ],
+  "sources": [
+    "https://www.rtbf.be/article/dix-mots-en-lice-lequel-sera-le-mot-de-l-annee-2026-le-vote-est-ouvert-11824673",
+    "https://www.welcometothejungle.com/fr/articles/comment-eviter-les-tunnels-de-ses-collegues",
+    "https://www.thelocal.fr/20250801/french-phrase-of-the-day-mettre-un-tunnel",
+    "https://www.connexionfrance.com/magazine/phrases-used-by-young-people-in-france-in-2026/782136",
+    "https://lepetitjournal.com/expat-mag/societe/bismillah-tenebres-france-macron-etes-vous-jour-vocabulaire-francais-462327"
+  ]
+}
