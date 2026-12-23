@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-24",
+  "statut": "brouillon",
+  "slug": "rent-free",
+  "mot": "Rent free",
+  "aussi_ecrit": [
+    "rent-free",
+    "rentfree",
+    "il vit rent free dans ma tête",
+    "living rent free in my head"
+  ],
+  "prononciation": "rènte fri",
+  "nature": "locution adverbiale / adjectif",
+  "definition": "Quand quelque chose vit « rent free » dans ta tête, ça veut dire que ça y tourne en boucle sans ton accord : une chanson, une vidéo, une phrase gênante, une personne. Littéralement, ça « loge gratuitement » : pas de loyer, pas de préavis, impossible de l'expulser. Le refrain de Noël que tu entends depuis le 1er novembre ? Il vit rent free dans ta tête. Attention, ça sert aussi à taquiner : dire à quelqu'un « je vis rent free dans ta tête », c'est lui faire remarquer qu'il pense un peu trop à toi, surtout s'il prétend te détester.",
+  "definition_courte": "Qui tourne en boucle dans ta tête",
+  "origine": "L'expression vient de l'anglais « to live rent free in someone's head », loger sans payer de loyer dans la tête de quelqu'un. Selon le dictionnaire Merriam-Webster, elle apparaît d'abord dans des livres de développement personnel au milieu des années 1980, avec un premier exemple imprimé en 1984. En 1990, la célèbre chroniqueuse américaine Ann Landers l'utilise dans le Chicago Tribune pour dire que ruminer une rancune, c'est laisser la personne qu'on déteste habiter gratuitement dans sa tête. Internet en fait ensuite une pique : Know Your Meme date un premier dessin moqueur de 2010, une entrée sur Urban Dictionary de juillet 2018, et BuzzFeed la sacre « l'insulte parfaite de notre époque » en octobre 2018. TikTok l'exporte partout, y compris en France, où L'ADN la classe en décembre 2024 parmi les expressions à connaître pour ne pas passer pour un daron pendant les fêtes.",
+  "exemple": "Ce mème du chat qui crie, je l'ai vu il y a trois jours et depuis il vit rent free dans ma tête.",
+  "traduction_boomer": "« Ça me trotte dans la tête. » Version scie musicale : « Je l'ai en tête toute la journée. »",
+  "gene_parent": 2,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2018",
+  "meme": {
+    "description": "Le format fondateur est un dessin fait sous Paint : un petit bonhomme se tient à l'intérieur de la tête d'un autre, tranquillement installé comme chez lui. On l'utilise pour répondre à quelqu'un qui parle sans arrêt de ce qu'il dit détester. Aujourd'hui, on le trouve surtout en légende de vidéos TikTok : « cette chanson vit rent free dans ma tête ».",
+    "plateforme": "Twitter, puis TikTok",
+    "annee": "2018",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "Antiquité",
+      "dit": "Le chant des sirènes",
+      "incarne": "L'Odyssée d'Homère, où Ulysse se fait attacher au mât pour résister à une mélodie impossible à oublier"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Une scie",
+      "incarne": "Les tubes yéyé matraqués à la radio, que tout le monde fredonnait sans les avoir choisis"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Ça me trotte dans la tête",
+      "incarne": "Les génériques de dessins animés du Club Dorothée, impossibles à déloger trente ans plus tard"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Je l'ai en boucle",
+      "incarne": "La Macarena, l'été 1996, de la plage au mariage du cousin"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Un ver d'oreille",
+      "incarne": "Les sonneries de portable téléchargées par SMS, avec la grenouille Crazy Frog en 2005"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Rent free",
+      "incarne": "Le son TikTok entendu cinquante fois en dix minutes de scroll"
+    }
+  ],
+  "genealogie": [
+    "Sirènes",
+    "Scie",
+    "Ça me trotte",
+    "En boucle",
+    "Ver d'oreille",
+    "Rent free"
+  ],
+  "trendle": {
+    "reponse": "PURR",
+    "libelle": "Purr",
+    "indices": [
+      "Ce mot s'utilise comme « yasss » ou « periodt » sur TikTok.",
+      "C'est une onomatopée animale.",
+      "On le lâche pour approuver, comme un « yesss » satisfait.",
+      "4 lettres, en anglais, commence par P.",
+      "Le bruit d'un chat content."
+    ],
+    "explication": "« Purr », c'est le ronronnement du chat en anglais. La Gen Z s'en sert pour dire qu'elle approuve à fond : une tenue réussie, une réplique bien placée, purr. Et le chat content qui ronronne sur tes genoux ? Il vit rent free dans ta tête."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Why do some songs get stuck in our heads so easily? The science of earworms",
+      "source": "The Conversation (republié par UNSW)",
+      "url": "https://www.unsw.edu.au/newsroom/news/2025/10/why-do-some-songs-get-stuck-in-our-heads-so-easily-the-science-of-earworms",
+      "langue": "en",
+      "pourquoi": "Un musicologue explique pourquoi plus de neuf personnes sur dix ont des chansons qui squattent leur tête, et comment les déloger."
+    },
+    {
+      "type": "article",
+      "titre": "Why Do Songs Get Stuck in Your Head? A Psychologist Explains Earworms",
+      "source": "The Conversation (republié par ScienceAlert)",
+      "url": "https://www.sciencealert.com/why-do-songs-get-stuck-in-your-head-a-psychologist-explains-earworms",
+      "langue": "en",
+      "pourquoi": "Un psychologue fait le point sur la mémoire, la répétition et les pensées qui tournent en boucle, avec une astuce inattendue : le chewing-gum."
+    },
+    {
+      "type": "livre",
+      "titre": "Musicophilia : la musique, le cerveau et nous",
+      "auteur": "Oliver Sacks",
+      "editeur": "Seuil",
+      "annee": "2009",
+      "pourquoi": "Le neurologue consacre un chapitre aux airs qui nous obsèdent : le ver d'oreille, version clinique du rent free."
+    },
+    {
+      "type": "livre",
+      "titre": "Pour une écologie de l'attention",
+      "auteur": "Yves Citton",
+      "editeur": "Seuil",
+      "annee": "2014",
+      "pourquoi": "Un essai sur la bataille pour occuper nos esprits, à l'heure où chaque contenu rêve de s'installer gratuitement dans nos têtes."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/slang/rent-free",
+    "https://knowyourmeme.com/memes/rent-free",
+    "https://www.ladn.eu/nouveaux-usages/6-expressions-a-connaitre-pour-ne-pas-passer-pour-un-daron-pendant-les-fetes-et-au-dela/",
+    "https://www.buzzwebzine.fr/lexique/rent-free/"
+  ]
+}
