@@ -1,18 +1,14 @@
 # Boomerz · publie les mots du site sur Instagram, dans l'ordre, du plus ancien au plus récent.
-# Deux créneaux par jour, 8 h et 18 h (heure de Paris), un post au maximum par créneau.
-# Une fois Instagram à jour, seul le créneau de 8 h publie (le mot du jour).
-# Les horaires GitHub sont en heure universelle (UTC), d'où deux passages par créneau :
-#   6 h 05 et 16 h 05 UTC = 8 h 05 et 18 h 05 à Paris en été (7 h 05 et 17 h 05 en hiver : hors créneau, rien ne se passe)
-#   7 h 05 et 17 h 05 UTC = 8 h 05 et 18 h 05 à Paris en hiver (9 h 05 et 19 h 05 en été : créneau déjà servi)
+# Deux créneaux par jour (heure de Paris) : le matin (8 h – 17 h 59) et le soir (18 h – 23 h 59), un post au maximum par créneau.
+# Une fois Instagram à jour, seul le créneau du matin publie (le mot du jour).
+# GitHub lance souvent ses tâches programmées avec plusieurs heures de retard : on passe donc toutes les deux heures
+# (7 h 37 à 21 h 37 UTC, soit 8 h 37 à 22 h 37 à Paris en hiver), et chaque passage publie si son créneau n'a pas encore eu de post.
 # Lancement manuel : onglet Actions › « Instagram · publication » › Run workflow (mode test par défaut).
 name: Instagram · publication
 
 on:
   schedule:
-    - cron: "5 6 * * *"
-    - cron: "5 7 * * *"
-    - cron: "5 16 * * *"
-    - cron: "5 17 * * *"
+    - cron: "37 7-21/2 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -38,8 +34,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
@@ -63,6 +59,7 @@ jobs:
           exit 1
 
       - name: Publier sur Instagram
+        id: publier
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           INSTAGRAM_ID: ${{ secrets.INSTAGRAM_ID }}
@@ -82,7 +79,7 @@ jobs:
           exit 1
 
       - name: Fermer l'alerte en cours
-        if: success()
+        if: success() && steps.publier.outputs.publie == 'oui'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

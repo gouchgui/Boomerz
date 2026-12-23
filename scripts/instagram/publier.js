@@ -8,7 +8,8 @@
  *   INSTAGRAM_ID      identifiant du compte Instagram (facultatif : retrouvé avec le jeton sinon)
  *   MODE              "publier" (par défaut) ou "test" (tout vérifier, ne rien publier)
  *   DATE_FICHE        AAAA-MM-JJ (facultatif ; par défaut : le plus ancien mot du site pas encore sur Instagram)
- *   PLANIFIE          "oui" pour les déclenchements automatiques (créneaux de 8 h et 18 h, un post maximum par créneau)
+ *   PLANIFIE          "oui" pour les déclenchements automatiques : créneau du matin (8 h – 17 h 59) et du soir (18 h – 23 h 59),
+ *                     un post maximum par créneau. Les créneaux sont larges car GitHub lance souvent ses tâches avec des heures de retard.
  *   ATTENTE_MAX_MIN   minutes d'attente maximale des images en ligne (30 par défaut)
  *
  * Codes de sortie : 0 = publié, déjà publié ou rien à faire normalement ; 1 = problème (e-mail d'alerte).
@@ -28,18 +29,20 @@ function dire(texte) { console.log(texte); lignesResume.push(texte); }
 function resume() {
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lignesResume.join("\n\n") + "\n");
 }
+function signalerPublication() { if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, "publie=oui\n"); }
 function sortie(code, texte) { if (texte) dire(texte); resume(); process.exit(code); }
 
 /* Appel à l'API Meta ; le jeton passe dans l'en-tête, jamais dans l'adresse (il n'apparaît pas dans les journaux). */
 async function api(methode, chemin, params = {}) {
   const jeton = process.env.INSTAGRAM_TOKEN;
   if (!jeton) throw new Error("Le secret INSTAGRAM_TOKEN est absent (GitHub › Settings › Secrets and variables › Actions).");
-  const url = new URL(`${HOTE}/${VERSION}/${chemin}`);
+  const url = new URL(chemin ? `${HOTE}/${VERSION}/${chemin}` : `${HOTE}/${VERSION}/`);
   const options = { method: methode, headers: { Authorization: `Bearer ${jeton}` } };
   if (methode === "GET") Object.entries(params).forEach(([k, v]) => url.searchParams.set(k, v));
   else { options.headers["Content-Type"] = "application/x-www-form-urlencoded"; options.body = new URLSearchParams(params).toString(); }
   for (let essai = 1; ; essai++) {
     const r = await fetch(url, options);
+    surveillerQuota(r.headers);
     const corps = await r.json().catch(() => ({}));
     if (r.ok && !corps.error) return corps;
     const e = corps.error || {};
@@ -48,6 +51,20 @@ async function api(methode, chemin, params = {}) {
     throw new Error(`Meta a répondu ${r.status} sur ${chemin} : ${e.message || JSON.stringify(corps)}${e.code === 190 ? " (jeton invalide ou expiré)" : ""}`);
   }
 }
+
+/* Meta renvoie sa consommation (en %) dans des en-têtes : on ralentit avant d'atteindre la limite. */
+let pauseQuota = 0;
+function surveillerQuota(entetes) {
+  let max = 0;
+  for (const nom of ["x-app-usage", "x-business-use-case-usage"]) {
+    const v = entetes.get(nom);
+    if (!v) continue;
+    const nombres = (v.match(/"(?:call_count|total_cputime|total_time)"\s*:\s*(\d+)/g) || []).map((x) => Number(x.split(":")[1]));
+    max = Math.max(max, ...nombres, 0);
+  }
+  if (max >= 75) { pauseQuota = 60000; console.log(`Quota Meta utilisé à ${max} % : pause d'une minute entre les appels.`); }
+}
+async function ralentir() { if (pauseQuota) { await pause(pauseQuota); pauseQuota = 0; } }
 
 async function compteInstagram() {
   if (process.env.INSTAGRAM_ID) {
@@ -76,14 +93,20 @@ async function imagesEnLigne(date, attenteMax) {
   }
 }
 
-async function attendreConteneur(id) {
-  for (let i = 0; i < 20; i++) {
-    const r = await api("GET", id, { fields: "status_code,status" });
-    if (r.status_code === "FINISHED") return;
-    if (["ERROR", "EXPIRED"].includes(r.status_code)) throw new Error(`Meta a refusé un média (${r.status_code}) : ${r.status || ""}`);
-    await pause(15000);
+/* Attend que Meta ait fini de préparer les médias. Un seul appel pour tous à la fois, toutes les 20 s,
+   pour ne pas épuiser le quota d'appels (cause des échecs « Application request limit reached »). */
+async function attendreConteneurs(ids) {
+  await pause(10000);
+  for (let i = 0; i < 18; i++) {
+    await ralentir();
+    const r = await api("GET", "", { ids: ids.join(","), fields: "status_code,status" });
+    const etats = ids.map((id) => (r[id] || {}).status_code);
+    const refus = ids.find((id) => ["ERROR", "EXPIRED"].includes((r[id] || {}).status_code));
+    if (refus) throw new Error(`Meta a refusé un média (${r[refus].status_code}) : ${r[refus].status || ""}`);
+    if (etats.every((e) => e === "FINISHED")) return;
+    await pause(20000);
   }
-  throw new Error("Meta n'a pas fini de traiter les images après 5 minutes.");
+  throw new Error("Meta n'a pas fini de traiter les images après 6 minutes.");
 }
 
 /* Garde-fou anti-doublon : un post de moins de 20 h qui contient déjà le mot du jour. */
@@ -102,8 +125,8 @@ async function main() {
   /* Deux créneaux par jour : le matin (8 h) et le soir (18 h), heure de Paris. */
   let creneau = null;
   if (process.env.PLANIFIE === "oui") {
-    if (maintenant.heure >= 8 && maintenant.heure < 12) creneau = `${maintenant.date} matin`;
-    else if (maintenant.heure >= 18 && maintenant.heure < 22) creneau = `${maintenant.date} soir`;
+    if (maintenant.heure >= 8 && maintenant.heure < 18) creneau = `${maintenant.date} matin`;
+    else if (maintenant.heure >= 18) creneau = `${maintenant.date} soir`;
     else sortie(0, `Il est ${maintenant.heure} h à Paris : hors créneau, le prochain déclenchement publiera.`);
     if (Object.values(journal.publications).some((p) => p.creneau === creneau)) sortie(0, `Déjà un post sur le créneau « ${creneau} ».`);
   }
@@ -145,23 +168,39 @@ async function main() {
 
   const existant = await dejaSurInstagram(compte.id, fiche);
   if (existant) {
-    if (!TEST) { journal.publications[date] = { id: existant.id, lien: existant.permalink, mot: fiche.mot, publie_le: existant.timestamp, note: "retrouvé sur Instagram" }; ecrireJournal(journal); }
+    if (!TEST) { journal.publications[date] = { id: existant.id, lien: existant.permalink, mot: fiche.mot, publie_le: existant.timestamp, creneau: creneau || "manuel", note: "retrouvé sur Instagram" }; ecrireJournal(journal); signalerPublication(); }
     sortie(0, `Un post sur « ${fiche.mot} » existe déjà sur Instagram (${existant.permalink}) : pas de doublon.`);
   }
 
   if (TEST) sortie(0, "**Test réussi :** tout est prêt, rien n'a été publié.");
 
   const enfants = [];
-  for (const u of urls) enfants.push((await api("POST", `${compte.id}/media`, { image_url: u, is_carousel_item: "true" })).id);
-  for (const id of enfants) await attendreConteneur(id);
+  for (const u of urls) { await ralentir(); enfants.push((await api("POST", `${compte.id}/media`, { image_url: u, is_carousel_item: "true" })).id); }
+  await attendreConteneurs(enfants);
+  await ralentir();
   const carrousel = await api("POST", `${compte.id}/media`, { media_type: "CAROUSEL", children: enfants.join(","), caption: texte });
-  await attendreConteneur(carrousel.id);
-  const post = await api("POST", `${compte.id}/media_publish`, { creation_id: carrousel.id });
+  await attendreConteneurs([carrousel.id]);
+  await ralentir();
+  let post;
+  try {
+    post = await api("POST", `${compte.id}/media_publish`, { creation_id: carrousel.id });
+  } catch (err) {
+    /* Meta répond parfois par une erreur alors que le post est bien parti : on vérifie avant de crier à l'échec. */
+    console.log(`Réponse de Meta à la publication : ${err.message}. Vérification sur Instagram dans 2 minutes…`);
+    await pause(120000);
+    const retrouve = await dejaSurInstagram(compte.id, fiche).catch(() => null);
+    if (!retrouve) throw err;
+    journal.publications[date] = { id: retrouve.id, lien: retrouve.permalink, mot: fiche.mot, publie_le: retrouve.timestamp, creneau: creneau || "manuel", note: "publié malgré une réponse d'erreur de Meta" };
+    ecrireJournal(journal);
+    signalerPublication();
+    sortie(0, `**Publié :** « ${fiche.mot} » ${retrouve.permalink} (Meta avait répondu par une erreur, mais le post est bien en ligne).`);
+  }
   let lien = "";
   try { lien = (await api("GET", post.id, { fields: "permalink" })).permalink || ""; } catch { /* le lien est un bonus */ }
 
   journal.publications[date] = { id: post.id, lien, mot: fiche.mot, publie_le: new Date().toISOString(), creneau: creneau || "manuel" };
   ecrireJournal(journal);
+  signalerPublication();
   sortie(0, `**Publié :** « ${fiche.mot} » ${lien}`);
 }
 
