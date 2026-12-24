@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-25",
+  "statut": "brouillon",
+  "slug": "eclate-au-sol",
+  "mot": "Éclaté au sol",
+  "aussi_ecrit": [
+    "eclate au sol",
+    "éclaté",
+    "c'est éclaté",
+    "claqué au sol"
+  ],
+  "prononciation": "é-cla-té ô sol",
+  "nature": "locution adjectivale",
+  "definition": "« Éclaté au sol » veut dire nul, raté, complètement à côté de la plaque. Un film, une blague, une idée ou même une personne peuvent être éclatés au sol : c'est tellement mauvais que ça s'est écrasé par terre en mille morceaux. Les jeunes raccourcissent souvent en « c'est éclaté », et la variante « claqué au sol » circule aussi. Le pull de Noël avec un renne qui clignote ? Pour ton ado, il est éclaté au sol. Toi, tu l'adores, et c'est très bien comme ça.",
+  "definition_courte": "Complètement nul, raté, sans intérêt",
+  "origine": "Au départ, « éclaté » veut dire brisé en morceaux, comme un verre tombé par terre. Le Wiktionnaire attribue l'expression « éclaté au sol » au rappeur et youtubeur grenoblois Mister V (Yvick Letexier), qui l'aurait lancée dans une de ses vidéos YouTube avant qu'elle ne fasse le tour des cours de récré. Dès juin 2020, Le Bonbon range « c'est claqué au sol » parmi les expressions qui font prendre un coup de vieux. En mai 2023, L'ADN publie une étude Google menée avec l'institut Censuswide auprès des 18-24 ans : « éclaté au sol » y arrive deuxième des mots d'argot les plus utilisés, cité par 55 % des jeunes interrogés. Le dictionnaire en ligne lalanguefrancaise.com l'enregistre avec un sens simple : « Nul, de mauvaise qualité ». Aujourd'hui, la version courte « c'est éclaté » figure dans la plupart des listes d'expressions de jeunes.",
+  "exemple": "Le dernier épisode de la série, franchement, la fin est éclatée au sol, ils ont tout gâché en dix minutes.",
+  "traduction_boomer": "« C'est nul à chier. » Version polie : « C'est un navet. »",
+  "gene_parent": 4,
+  "etat": "en-forme",
+  "rarete": "commune",
+  "apparu": "2016",
+  "meme": {
+    "description": "Pas un mème unique mais un réflexe de commentaire : sous une vidéo ratée, un but manqué ou une bande-annonce décevante, quelqu'un écrit « éclaté au sol », parfois avec l'émoji 💀. On le retrouve aussi en légende de TikTok qui comparent une attente et la réalité : la photo du gâteau sur Pinterest, puis le gâteau maison, éclaté au sol.",
+    "plateforme": "YouTube, puis TikTok",
+    "annee": "2016",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Un four",
+      "incarne": "Les pièces qui échouaient si lamentablement qu'on éteignait les chandelles et que la salle restait sombre comme un four"
+    },
+    {
+      "epoque": "1960",
+      "dit": "C'est tarte",
+      "incarne": "Les copains de Salut les copains, qui trouvaient tout ce qui venait des parents un peu tarte"
+    },
+    {
+      "epoque": "1980",
+      "dit": "C'est nul",
+      "incarne": "Les Nuls sur Canal+, qui ont fait du mot une marque de fabrique"
+    },
+    {
+      "epoque": "1990",
+      "dit": "C'est naze",
+      "incarne": "Le Tamagotchi mort au fond du cartable"
+    },
+    {
+      "epoque": "2000",
+      "dit": "C'est pourri",
+      "incarne": "Le Nokia 3310 qu'on ne pouvait pas casser, contrairement à la dignité des sonneries polyphoniques"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Éclaté au sol",
+      "incarne": "Le commentaire YouTube posté sous une bande-annonce décevante"
+    }
+  ],
+  "genealogie": [
+    "Un four",
+    "Tarte",
+    "Nul",
+    "Naze",
+    "Pourri",
+    "Éclaté au sol"
+  ],
+  "trendle": {
+    "reponse": "MASTERCLASS",
+    "libelle": "Masterclass",
+    "indices": [
+      "Au départ, c'est un cours donné par un grand maître à des élèves avancés.",
+      "Les jeunes l'utilisent pour saluer une performance parfaite.",
+      "On peut le dire d'un but, d'un look ou d'une réplique bien envoyée.",
+      "Mot anglais de 11 lettres, qui commence par M.",
+      "« Ce but, c'est une … » : le contraire exact d'éclaté au sol."
+    ],
+    "explication": "« Masterclass », c'est d'abord une leçon donnée par un maître. Chez les jeunes, ça désigne une prestation impeccable : un but magnifique, une tenue parfaite, une réponse bien placée. Bref, tout l'inverse de ce qui est éclaté au sol."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Existe-t-il un « langage jeune » ?",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/existe-t-il-un-langage-jeune-241634",
+      "langue": "fr",
+      "pourquoi": "Une linguiste de l'Université de Strasbourg montre qu'il n'y a pas un parler jeune unique, et que les réseaux sociaux grossissent l'effet à la loupe."
+    },
+    {
+      "type": "article",
+      "titre": "Que reste-t-il de nos argots ?",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/que-reste-t-il-de-nos-argots-270994",
+      "langue": "fr",
+      "pourquoi": "L'histoire de l'argot, de la marginalité au jeu, et comment le rap et les réseaux accélèrent la circulation des mots."
+    },
+    {
+      "type": "livre",
+      "titre": "Comment tu tchatches ! Dictionnaire du français contemporain des cités",
+      "auteur": "Jean-Pierre Goudaillier",
+      "editeur": "Maisonneuve et Larose",
+      "annee": "1997",
+      "pourquoi": "Le dictionnaire de référence du français des cités, pour voir que l'invention de mots chez les jeunes ne date pas de YouTube."
+    }
+  ],
+  "sources": [
+    "https://www.ladn.eu/nouveaux-usages/quels-sont-mots-argot-les-plus-utilises/",
+    "https://www.lalanguefrancaise.com/dictionnaire/definition/eclate-au-sol",
+    "https://kaikki.org/dictionary/French/meaning/%C3%A9/%C3%A9c/%C3%A9clat%C3%A9%20au%20sol.html",
+    "https://www.lebonbon.fr/paris/news/41-expressions-jeunes-prendre-gros-coup-vieux-volume-2/"
+  ]
+}
