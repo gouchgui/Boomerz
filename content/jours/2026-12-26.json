@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-26",
+  "statut": "brouillon",
+  "slug": "le-sang",
+  "mot": "Le sang",
+  "aussi_ecrit": [
+    "wesh le sang",
+    "ça marche le sang",
+    "sang de la veine",
+    "sdlv"
+  ],
+  "prononciation": "le san",
+  "nature": "nom, appellatif affectueux",
+  "definition": "« Le sang » veut dire mon meilleur ami, celui qui est comme un frère ou une sœur. Les jeunes l'utilisent pour s'adresser à un pote très proche, souvent en fin de phrase : « Wesh le sang », « Ça marche le sang ». L'idée : on n'a pas le même sang, mais c'est tout comme. La version longue, « le sang de la veine », insiste encore plus. Si ton ado t'appelle « le sang » un jour, savoure : tu viens de passer de parent à membre de la bande.",
+  "definition_courte": "Mon meilleur pote, presque un frère",
+  "origine": "L'expression vient du rap français. Le Tribunal du Net explique en août 2023 qu'elle a été popularisée par des rappeurs comme JUL, Kaaris, RK ou Medi Meyz, puis par des footballeurs comme Benjamin Mendy ou Rémy Cabella, et qu'elle est très utilisée dans le sud de la France. En février 2023, le magazine The Connexion la présente comme la façon de désigner les amis qu'on considère « du même sang », et rappelle que Kaaris et Kalash ont chacun sorti un morceau intitulé « Le Sang ». Elle a ensuite donné toute une famille de variantes : « t'es la veine », « t'es sanguin », « t'es la globule », et l'abréviation « SDLV » pour « sang de la veine ». Sur les réseaux, on l'écrit parfois avec les émojis 💉💯.",
+  "exemple": "Wesh le sang, tu me gardes une place à côté de toi au réveillon ? Je supporte pas tonton Gérard tout seul.",
+  "traduction_boomer": "« Mon vieux », « mon pote ». Version Montaigne : « Parce que c'était lui, parce que c'était moi. »",
+  "gene_parent": 4,
+  "etat": "en-forme",
+  "rarete": "commune",
+  "apparu": "2020",
+  "meme": {
+    "description": "Pas un mème unique mais une signature : des vidéos TikTok de potes qui se retrouvent, un montage de photos de vacances, et en légende « le sang de la veine 💉 ». Le même réflexe vit dans les commentaires, où l'on tague son meilleur ami avec un simple « le sang ».",
+    "plateforme": "Rap, puis TikTok et Snapchat",
+    "annee": "2021",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIe siècle",
+      "dit": "Mon ami",
+      "incarne": "Montaigne parlant de La Boétie : « Parce que c'était lui, parce que c'était moi »"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Mon copain",
+      "incarne": "L'émission et le magazine Salut les copains"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Mon pote",
+      "incarne": "La petite main jaune « Touche pas à mon pote » de SOS Racisme, en 1985"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Mon reuf",
+      "incarne": "Le verlan des cités, et les trois copains de La Haine en 1995"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Ma BFF",
+      "incarne": "Les bracelets « Best Friends » coupés en deux, un morceau chacun"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Le sang",
+      "incarne": "Les rappeurs marseillais, et le pote tagué en commentaire avec 💉💯"
+    }
+  ],
+  "genealogie": [
+    "Mon ami",
+    "Mon copain",
+    "Mon pote",
+    "Mon reuf",
+    "Ma BFF",
+    "Le sang"
+  ],
+  "trendle": {
+    "reponse": "DETER",
+    "libelle": "Déter",
+    "indices": [
+      "C'est un mot raccourci, coupé en plein milieu.",
+      "On le dit de quelqu'un qui ne lâche rien.",
+      "Avant un exam ou un match, on peut être « grave … ».",
+      "Cinq lettres, commence par D.",
+      "Version courte de « déterminé »."
+    ],
+    "explication": "« Déter », c'est « déterminé » coupé en deux. Être déter, c'est être motivé à fond, prêt à tout donner. Et pour réussir, rien de tel que d'avoir le sang à côté de soi."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "\"Une langue qui va bien\" : comment le rap et le hip-hop transforment le français quotidien ?",
+      "source": "Euronews",
+      "url": "https://fr.euronews.com/2026/02/22/une-langue-qui-va-bien-comment-le-rap-et-le-hip-hop-transforment-le-francais-quotidien",
+      "langue": "fr",
+      "pourquoi": "Comment le rap fait entrer des mots dans la langue de tous les jours, de « wesh » au Robert, exactement le chemin pris par « le sang »."
+    },
+    {
+      "type": "article",
+      "titre": "Halte au meilleur ami pour la vie, l'avenir est dans la camaraderie",
+      "source": "Slate",
+      "url": "https://www.slate.fr/story/152417/halte-au-bff-lavenir-est-dans-la-simple-camaraderie",
+      "langue": "fr",
+      "pourquoi": "Une réflexion sur l'amitié fusionnelle façon BFF, l'ancêtre direct de « le sang », face à la simple camaraderie."
+    },
+    {
+      "type": "livre",
+      "titre": "Comment tu tchatches ! Dictionnaire du français contemporain des cités",
+      "auteur": "Jean-Pierre Goudaillier",
+      "editeur": "Maisonneuve et Larose",
+      "annee": "1997",
+      "pourquoi": "Le dictionnaire de référence du français des cités, pour voir que les mots inventés entre potes ne datent pas du rap d'aujourd'hui."
+    }
+  ],
+  "sources": [
+    "https://www.letribunaldunet.fr/le-saviez-vous/que-veut-dire-le-sang-signification-expression.html",
+    "https://www.connexionfrance.com/magazine/poto-ami-le-sang-de-la-veine-how-to-say-friends-in-french/104004",
+    "https://www.konbini.com/lifestyle/les-personnes-qui-disent-ma-vie-considerent-elles-vraiment-leurs-proches-comme-leur-vie/"
+  ]
+}
