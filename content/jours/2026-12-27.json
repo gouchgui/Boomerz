@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-27",
+  "statut": "brouillon",
+  "slug": "soft-launch",
+  "mot": "Soft launch",
+  "aussi_ecrit": [
+    "soft launcher",
+    "soft-launch",
+    "hard launch",
+    "soft launch couple"
+  ],
+  "prononciation": "soft lonntch",
+  "nature": "nom / verbe",
+  "definition": "Faire un « soft launch », c'est présenter son nouveau ou sa nouvelle chérie sur les réseaux sans vraiment le montrer. On poste un indice : une main posée sur la table, deux verres, une épaule, une silhouette floue. Les amis comprennent, mais rien n'est officiel. Le contraire, c'est le « hard launch » : la vraie photo de couple, visage compris, qui officialise tout. Littéralement, « lancement en douceur ». Si ton ado poste une photo de deux cafés, ne demande pas tout de suite qui est l'autre tasse.",
+  "definition_courte": "Montrer son couple en ligne par petits indices",
+  "origine": "Au départ, c'est du jargon d'entreprise : un « soft launch », c'est lancer un produit discrètement, auprès d'un petit public, avant la grande sortie. Le sens amoureux décolle à l'été 2020, quand l'actrice américaine Rachel Sennott tweete ses « félicitations pour le soft launch de ton petit ami sur les réseaux », selon L'ADN. En novembre 2020, MEL Magazine consacre déjà un article à cette façon de poster « juste assez » sur Instagram en gardant une porte de sortie. Les stars s'y mettent : Zendaya et Tom Holland, ou Kourtney Kardashian, cités par la chercheuse Lisa Portolan dans The Conversation en février 2022. Le dictionnaire américain Merriam-Webster l'a ajouté à ses pages d'argot, avec son contraire, le « hard launch ».",
+  "exemple": "Elle a posté une main d'homme qui tient un chocolat chaud au marché de Noël. Soft launch validé, on attend le hard launch pour le Nouvel An.",
+  "traduction_boomer": "Laisser traîner une deuxième brosse à dents quand les parents passent, sans rien dire.",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2020",
+  "meme": {
+    "description": "La photo type : une table de restaurant, deux assiettes, et une main inconnue qui dépasse du cadre. En légende, rien, ou juste un émoji cœur. Sur TikTok, des vidéos entières décortiquent l'art du soft launch, de l'épaule floue au reflet dans le miroir.",
+    "plateforme": "Instagram, puis TikTok",
+    "annee": "2020",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "Moyen Âge",
+      "dit": "Publier les bans",
+      "incarne": "L'annonce du mariage affichée à la porte de l'église, pour que tout le village sache"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Présenter son fiancé",
+      "incarne": "Le déjeuner du dimanche chez les futurs beaux-parents, en costume"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Sortir avec quelqu'un",
+      "incarne": "La Boum, en 1980, et le slow qui dit tout sans un mot"
+    },
+    {
+      "epoque": "1990",
+      "dit": "On sort ensemble",
+      "incarne": "Le message codé sur le Tatoo ou le Tam-Tam"
+    },
+    {
+      "epoque": "2000",
+      "dit": "En couple sur Facebook",
+      "incarne": "Le statut « En couple avec… » qui tombe dans le fil d'actualité"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Soft launch",
+      "incarne": "La main inconnue posée sur la table du resto, en story Instagram"
+    }
+  ],
+  "genealogie": [
+    "Publier les bans",
+    "Présenter son fiancé",
+    "Sortir avec",
+    "On sort ensemble",
+    "En couple sur Facebook",
+    "Soft launch"
+  ],
+  "trendle": {
+    "reponse": "SHIP",
+    "libelle": "Shipper",
+    "indices": [
+      "Ça vient des fans de séries et de mangas.",
+      "On le fait quand on rêve que deux personnes finissent ensemble.",
+      "Ça vient de « relationship », coupé au bout.",
+      "Quatre lettres, comme un bateau en anglais.",
+      "« Je les … trop », dit-on d'un couple qu'on adore imaginer."
+    ],
+    "explication": "« Shipper », c'est souhaiter que deux personnes (réelles ou de fiction) se mettent en couple. Le mot vient de « relationship ». Et quand le couple qu'on shippe fait enfin son soft launch, c'est la fête."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "« Soft Launch », ou comment les internautes présentent leur nouveau partenaire sur les réseaux",
+      "source": "L'ADN",
+      "url": "https://www.ladn.eu/nouveaux-usages/soft-launch-couple-reseaux-sociaux/",
+      "langue": "fr",
+      "pourquoi": "Le décryptage de la tendance, du tweet de Rachel Sennott à l'origine marketing du mot."
+    },
+    {
+      "type": "article",
+      "titre": "What is a 'soft' or 'hard' relationship launch? Explaining the celebrity led trend",
+      "source": "The Conversation (Lisa Portolan, Western Sydney University)",
+      "url": "https://www.westernsydney.edu.au/news-centre/stories/2022/opinion-what-is-a-soft-or-hard-relationship-launch-explaining-the-celebrity-led-trend",
+      "langue": "en",
+      "pourquoi": "Une chercheuse explique pourquoi les stars, puis tout le monde, mettent en scène leur couple en douceur ou en grand."
+    },
+    {
+      "type": "livre",
+      "titre": "La Mise en scène de la vie quotidienne, tome 1 : La présentation de soi",
+      "auteur": "Erving Goffman",
+      "editeur": "Éditions de Minuit",
+      "annee": "1973",
+      "pourquoi": "Le classique de la sociologie sur l'art de choisir ce qu'on montre aux autres, bien avant Instagram."
+    },
+    {
+      "type": "livre",
+      "titre": "La Fin de l'amour. Enquête sur un désarroi contemporain",
+      "auteur": "Eva Illouz",
+      "editeur": "Seuil",
+      "annee": "2020",
+      "pourquoi": "Pourquoi s'engager est devenu si incertain à l'heure des applis : de quoi comprendre l'envie de ne rien officialiser trop vite."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/slang/soft-launch",
+    "https://www.ladn.eu/nouveaux-usages/soft-launch-couple-reseaux-sociaux/",
+    "https://melmagazine.com/en-us/story/what-it-means-to-soft-launch-a-relationship",
+    "https://www.westernsydney.edu.au/news-centre/stories/2022/opinion-what-is-a-soft-or-hard-relationship-launch-explaining-the-celebrity-led-trend"
+  ]
+}
