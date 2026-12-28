@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-29",
+  "statut": "brouillon",
+  "slug": "etre-a-son-prime",
+  "mot": "Être à son prime",
+  "aussi_ecrit": [
+    "etre a son prime",
+    "être au prime",
+    "à mon prime",
+    "le prime"
+  ],
+  "prononciation": "ê-tre a son praïme",
+  "nature": "expression",
+  "definition": "« Être à son prime », ça veut dire être au sommet de sa forme, au meilleur de soi-même, « au max du max ». Le mot vient de l'anglais « prime », l'apogée, comme dans « in the prime of life », la fleur de l'âge. On l'utilise pour une personne (« Ronaldo était à son prime au Real »), pour soi (« ce matin j'ai tout fini avant midi, je suis à mon prime »), mais aussi pour une série, un resto ou une tenue. Au passé, c'est souvent nostalgique : « le prime de Michael Jackson », c'est l'époque où il était au top. Si ton ado te dit que tu étais à ton prime dans les années 90, prends le compliment… et le petit coup de vieux qui va avec.",
+  "definition_courte": "Être au sommet de sa forme, au meilleur de soi",
+  "origine": "« Prime » vient du latin « primus », le premier. En anglais, le nom désigne l'âge d'or de quelqu'un ou de quelque chose : Merriam-Webster le définit comme une période de grande activité, de prospérité ou de réussite (« in the prime of her life »). Les fans de sport en ont fait un réflexe dans les débats sans fin du type « Messi à son prime contre Ronaldo à son prime ». Les jeunes Français l'ont repris tel quel, avec un article devant : « être à son prime », ou « être au prime ». Le guide « Dico des parents » des Sherpas lui consacre une fiche dès 2025. En juin 2026, Presse-citron publie « Que signifie l'expression \"prime\" qu'on voit partout sur les réseaux sociaux ? », en citant des messages sur X comme « le prime de l'existence » pour une soirée parfaite. Le Bonbon le range dans ses « expressions de jeunes en 2026 ».",
+  "exemple": "Avec ta veste en cuir et ta coupe mulet, sur les photos de 1987, t'étais clairement à ton prime, papa.",
+  "traduction_boomer": "Être en pleine bourre, au top de sa forme, dans la fleur de l'âge.",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2025",
+  "meme": {
+    "description": "Le format type : une photo ou une vidéo d'archive d'une star au sommet (Michael Jackson en concert, Ronaldo au Real), avec la légende « X à son prime » ou « le prime de X ». On le décline aussi sur soi, avec humour : une tenue réussie, un bon son et un verre à la main, et c'est « le prime de l'existence ».",
+    "plateforme": "X (Twitter) et TikTok",
+    "annee": "2026",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIe siècle",
+      "dit": "Cueillir la rose de la vie",
+      "incarne": "Ronsard et son « Cueillez dès aujourd'hui les roses de la vie »"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Être en pleine bourre",
+      "incarne": "Les Verts de Saint-Étienne et leurs poteaux carrés"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Être au top",
+      "incarne": "Le Top 50 et ses classements du samedi"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Être au taquet",
+      "incarne": "Les Bleus de 1998 et la nuit du 12 juillet"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Être à fond",
+      "incarne": "Les années Zidane au Real Madrid"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Être à son prime",
+      "incarne": "Les débats sans fin « Messi à son prime contre Ronaldo à son prime »"
+    }
+  ],
+  "genealogie": [
+    "Cueillir la rose",
+    "En pleine bourre",
+    "Au top",
+    "Au taquet",
+    "À fond",
+    "À son prime"
+  ],
+  "trendle": {
+    "reponse": "PEAK",
+    "libelle": "Peak",
+    "indices": [
+      "Comme « prime », c'est un mot anglais qui parle de sommet.",
+      "On le lâche devant un film, un album ou un plat qui touche au génie.",
+      "Version ironique : « peak fiction », pour une histoire absurdement parfaite.",
+      "En montagne, c'est le pic, le point le plus haut.",
+      "Quatre lettres, et ça rime avec « pic » : c'est le top du top."
+    ],
+    "explication": "« Peak », littéralement « le sommet », c'est ce qu'on dit d'un truc génial : « cet album, c'est peak ». Le cousin parfait de « prime » : quand tu es à ton prime, tout ce que tu fais est peak."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Why Gen Z is nostalgic for a past they never lived",
+      "source": "Monitor on Psychology (American Psychological Association), Zara Abrams",
+      "url": "https://www.apa.org/monitor/2026/11-12/gen-z-nostalgia-identity-meaning",
+      "langue": "en",
+      "pourquoi": "Pourquoi la Gen Z regrette le « prime » d'époques qu'elle n'a pas connues, et en quoi cette nostalgie l'aide plutôt qu'elle ne l'enferme."
+    },
+    {
+      "type": "article",
+      "titre": "Des iPods aux écouteurs filaires: pourquoi la génération Z revient au rétro",
+      "source": "Euronews",
+      "url": "https://fr.euronews.com/next/2026/08/24/des-ipods-aux-ecouteurs-filaires-pourquoi-la-generation-z-revient-au-retro",
+      "langue": "fr",
+      "pourquoi": "Quand les jeunes ressortent les objets du « prime » de leurs parents pour échapper aux écrans."
+    },
+    {
+      "type": "livre",
+      "titre": "Le Culte de la performance",
+      "auteur": "Alain Ehrenberg",
+      "editeur": "Calmann-Lévy",
+      "annee": "1991",
+      "pourquoi": "Un sociologue raconte comment le sport et l'entreprise ont fait de « être au top » un idéal pour tout le monde."
+    }
+  ],
+  "sources": [
+    "https://www.presse-citron.net/que-signifie-lexpression-etre-a-son-prime-quon-voit-partout-sur-les-reseaux-sociaux/",
+    "https://sherpas.com/blog/parents/a/etre-a-son-prime/",
+    "https://www.lebonbon.fr/paris/news/37-expressions-jeune-coup-de-vieux/",
+    "https://www.merriam-webster.com/thesaurus/prime"
+  ]
+}
