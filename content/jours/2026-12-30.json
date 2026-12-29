@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-30",
+  "statut": "brouillon",
+  "slug": "chill-guy",
+  "mot": "Chill guy",
+  "aussi_ecrit": [
+    "just a chill guy",
+    "chill-guy",
+    "chill girl",
+    "chil guy"
+  ],
+  "prononciation": "tchil gaï",
+  "nature": "nom / expression",
+  "definition": "Un « chill guy », c'est quelqu'un de détendu en toutes circonstances, qui ne stresse pas et laisse glisser les problèmes. L'expression vient d'un mème : un chien marron dessiné, en pull gris et jean retroussé, mains dans les poches, petit sourire en coin, présenté comme « just a chill guy », juste un mec tranquille. On l'utilise pour soi (« j'ai raté mon train, mais je suis un chill guy »), souvent avec beaucoup d'ironie, quand on fait semblant d'être zen alors que tout brûle autour. Au féminin, ça donne « chill girl ». Si ton ado te traite de chill guy, c'est un compliment : tu n'as pas haussé le ton en découvrant son bulletin.",
+  "definition_courte": "Quelqu'un de détendu, qui ne stresse jamais",
+  "origine": "Le chien a été dessiné par l'artiste américain Phillip Banks (un pseudonyme), installé en Caroline du Nord, qui le publie sur X le 4 octobre 2023 sous le titre « My new character ». Le 30 août 2024, un diaporama TikTok le fait décoller, puis une deuxième vague déferle fin novembre 2024, avec des montages sur une musique douce. Les marques s'en emparent (Adidas, Uber Eats, l'importateur européen de Sprite), un « memecoin » $CHILLGUY est lancé sans autorisation sur Solana, et Phillip Banks dépose le copyright de son dessin le 21 novembre 2024 pour réclamer le retrait des produits non autorisés. En France, Konbini publie le jour même « Ça sort d'où, ce chien chill qu'on voit partout sur Internet ? ». Depuis, « chill guy » est resté dans le vocabulaire des cours de récré.",
+  "exemple": "Le Wi-Fi a sauté pendant mon partiel en ligne, mais tranquille, je suis un chill guy.",
+  "traduction_boomer": "Un mec cool, un pépère, quelqu'un qui reste zen quoi qu'il arrive.",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "epique",
+  "apparu": "2024",
+  "meme": {
+    "description": "Un chien anthropomorphe dessiné, au pelage marron, en pull gris, jean retroussé, mains dans les poches et sourire satisfait. On le colle sur une situation catastrophique (examen raté, retard, panne) avec la légende « just a chill guy », sur fond de musique douce : il reste calme, quoi qu'il arrive.",
+    "plateforme": "X (Twitter) puis TikTok",
+    "annee": "2024",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIIe siècle",
+      "dit": "Cultiver son jardin",
+      "incarne": "Voltaire et la fin de Candide : « il faut cultiver notre jardin »"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Un baba cool",
+      "incarne": "Les hippies, les pattes d'eph et le « peace and love »"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Cool, Raoul",
+      "incarne": "Fonzie de Happy Days et son blouson en cuir"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Reste zen",
+      "incarne": "Le Duc de The Big Lebowski, en peignoir au bowling"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Pépouze",
+      "incarne": "Le hamac, le reggae et les tongs en terrasse"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Just a chill guy",
+      "incarne": "Le chien en pull gris de Phillip Banks, mains dans les poches"
+    }
+  ],
+  "genealogie": [
+    "Cultiver son jardin",
+    "Baba cool",
+    "Cool, Raoul",
+    "Reste zen",
+    "Pépouze",
+    "Chill guy"
+  ],
+  "trendle": {
+    "reponse": "DEMURE",
+    "libelle": "Demure",
+    "indices": [
+      "Un vieux mot anglais un peu précieux, remis à la mode en 2024.",
+      "Le dictionnaire Dictionary.com en a fait son mot de l'année 2024.",
+      "Il a explosé grâce à la créatrice américaine Jools Lebron sur TikTok.",
+      "On le dit souvent avec « mindful » : « very … , very mindful ».",
+      "Six lettres : ça veut dire réservé, discret, plein de retenue."
+    ],
+    "explication": "« Demure », c'est « réservé, distingué ». En août 2024, Jools Lebron lance sur TikTok sa série « very demure, very mindful » pour décrire, avec humour, sa façon élégante et discrète d'aller au travail. Le mot devient le mot de l'année 2024 de Dictionary.com. Le chill guy, lui, reste calme ; la demure girl, elle, reste classe."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Chill Guy Is the Internet’s Latest Viral Meme Because It’s Something More Profound: Everything We Aspire to Be",
+      "source": "Xataka On, Javier Lacort",
+      "url": "https://www.xatakaon.com/magnet/chill-guy-is-the-internets-latest-viral-meme-because-its-something-more-profound-everything-we-aspire-to-be",
+      "langue": "en",
+      "pourquoi": "Pourquoi un chien qui ne stresse jamais est devenu l'idéal d'une génération épuisée par l'anxiété et la vie connectée."
+    },
+    {
+      "type": "livre",
+      "titre": "La Société de la fatigue",
+      "auteur": "Byung-Chul Han",
+      "editeur": "Circé",
+      "annee": "2014",
+      "pourquoi": "Le philosophe explique comment l'injonction à performer nous épuise : de quoi comprendre pourquoi tout le monde rêve d'être un chill guy."
+    },
+    {
+      "type": "livre",
+      "titre": "Vita contemplativa ou de l'inactivité",
+      "auteur": "Byung-Chul Han",
+      "editeur": "Actes Sud",
+      "annee": "2024",
+      "pourquoi": "Un éloge du droit de ne rien faire, ou presque : la version philosophique du « just a chill guy »."
+    }
+  ],
+  "sources": [
+    "https://www.konbini.com/popculture/ca-sort-dou-ce-chien-chill-quon-voit-partout-sur-internet/",
+    "https://en.wikipedia.org/wiki/Chill_Guy",
+    "https://www.xatakaon.com/magnet/chill-guy-is-the-internets-latest-viral-meme-because-its-something-more-profound-everything-we-aspire-to-be",
+    "https://knowyourmeme.com/memes/just-a-chill-guy-my-new-character"
+  ]
+}
