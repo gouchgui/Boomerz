@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-31",
+  "statut": "brouillon",
+  "slug": "cest-carre",
+  "mot": "C'est carré",
+  "aussi_ecrit": [
+    "c'est carre",
+    "cest carré",
+    "carré comme en Corée",
+    "c carré"
+  ],
+  "prononciation": "sè ka-ré",
+  "nature": "expression",
+  "definition": "« C'est carré », ça veut dire « c'est bon », « ça marche », « c'est réglé » : une affaire propre, nette, sans bavure. On le répond pour valider un plan (« On se voit à 16 h ? – C'est carré »), pour dire qu'un travail est impeccable (« ton exposé, c'est carré ») ou qu'une personne est fiable (« lui, il est carré »). La version longue, « c'est carré comme en Corée », ajoute une rime et un clin d'œil à la Corée du Nord, où tout file droit. Si ton ado te dit « c'est carré » quand tu proposes de payer le resto, ne cherche pas de forme géométrique : c'est un oui franc et massif.",
+  "definition_courte": "C'est bon, c'est réglé, c'est impeccable",
+  "origine": "« Carré » désigne depuis longtemps quelqu'un de net et d'organisé (« un esprit carré »). Le sens de « c'est d'accord, c'est réglé » a été popularisé par le rap français dans la deuxième moitié des années 2010. Le rappeur parisien Moha La Squale en fait un gimmick (on trouve des « C'est carré ! » sur X dès mars 2018). La même année, Heuss l'Enfoiré lance « carré comme en Corée » dans son morceau « L'enfoiré », après des allusions à la Corée du Nord chez Rohff (2001) et Maître Gims (vers 2013), selon Le Monde (27 avril 2022). Naps sort ensuite un titre « C'est carré » (2021). Depuis, l'expression est passée des studios aux cours de récré, puis aux réunions d'équipe.",
+  "exemple": "J'ai réservé la table, prévenu tout le monde et acheté les cotillons : c'est carré pour ce soir.",
+  "traduction_boomer": "C'est bon, c'est dans la poche, ça roule.",
+  "gene_parent": 2,
+  "etat": "en-forme",
+  "rarete": "commune",
+  "apparu": "2018",
+  "meme": {
+    "description": "Pas un mème image, mais un gimmick de rappeur : Moha La Squale et Heuss l'Enfoiré lâchent « c'est carré » et « carré comme en Corée » dans leurs morceaux et leurs vidéos, et la formule est reprise en boucle en commentaire, en story et en réponse à tous les « ça marche ? » de la planète.",
+    "plateforme": "Rap français, YouTube et X (Twitter)",
+    "annee": "2018",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XIXe siècle",
+      "dit": "Tope là !",
+      "incarne": "Les maquignons des foires aux bestiaux, qui concluent un marché d'une tape dans la main"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Banco !",
+      "incarne": "Le Jeu des 1 000 francs à la radio et son public qui valide en chœur"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Ça baigne",
+      "incarne": "Le walkman, les épaulettes et l'optimisme des années fric"
+    },
+    {
+      "epoque": "1990",
+      "dit": "C'est nickel",
+      "incarne": "La chambre rangée à fond avant que les parents rentrent"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Ça roule, ma poule",
+      "incarne": "MSN Messenger, ses wizz et ses rendez-vous calés en trois clics"
+    },
+    {
+      "epoque": "2020",
+      "dit": "C'est carré",
+      "incarne": "Heuss l'Enfoiré et son « carré comme en Corée »"
+    }
+  ],
+  "genealogie": [
+    "Tope là",
+    "Banco",
+    "Ça baigne",
+    "C'est nickel",
+    "Ça roule",
+    "C'est carré"
+  ],
+  "trendle": {
+    "reponse": "GOLRI",
+    "libelle": "Golri",
+    "indices": [
+      "Un mot d'ado fabriqué à l'envers, comme « ouf » ou « relou ».",
+      "C'est du verlan, mais seulement d'une partie du mot d'origine.",
+      "On le dit souvent pour se moquer : « tu me fais … ».",
+      "Le contraire de pleurer, version cour de récré.",
+      "Cinq lettres : c'est « rigoler » à l'envers."
+    ],
+    "explication": "« Golri », c'est le verlan de « rigoler » (ri-go devient go-ri, avec un « l » au passage). « Tu me fais golri » veut dire « tu me fais rire », souvent avec une pointe de moquerie. Quand c'est carré, en général, on golri."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "“C'est carré comme en Corée” / It's square like in Korea",
+      "source": "Language Log (Université de Pennsylvanie), Victor Mair",
+      "url": "https://languagelog.ldc.upenn.edu/nll/?p=54488",
+      "langue": "en",
+      "pourquoi": "Un blog de linguistes reprend l'enquête du Monde : de Rohff à Heuss l'Enfoiré, comment une rime sur la Corée du Nord est devenue un simple « OK »."
+    },
+    {
+      "type": "article",
+      "titre": "\"Une langue qui va bien\" : comment le rap et le hip-hop transforment le français quotidien ?",
+      "source": "Euronews, Anushka Roy",
+      "url": "https://fr.euronews.com/2026/02/22/une-langue-qui-va-bien-comment-le-rap-et-le-hip-hop-transforment-le-francais-quotidien",
+      "langue": "fr",
+      "pourquoi": "Pourquoi tant de mots des jeunes, comme « c'est carré », naissent dans le rap avant d'arriver dans les dictionnaires."
+    },
+    {
+      "type": "livre",
+      "titre": "Comment tu tchatches ! Dictionnaire du français contemporain des cités",
+      "auteur": "Jean-Pierre Goudaillier",
+      "editeur": "Maisonneuve & Larose / Hémisphères",
+      "annee": "2019",
+      "pourquoi": "Le dictionnaire de référence du linguiste qui étudie depuis trente ans l'argot des cités, d'où vient une bonne partie du vocabulaire ado."
+    },
+    {
+      "type": "livre",
+      "titre": "Je parle comme je suis. Ce que nos mots disent de nous",
+      "auteur": "Julie Neveux",
+      "editeur": "Grasset",
+      "annee": "2020",
+      "pourquoi": "Une linguiste décortique plus de cent expressions du moment pour montrer ce que nos tics de langage racontent de notre époque."
+    }
+  ],
+  "sources": [
+    "https://languagelog.ldc.upenn.edu/nll/?p=54488",
+    "https://sherpas.com/blog/parents/a/definition-cest-carre/",
+    "https://www.connexionfrance.com/magazine/what-does-carre-mean-and-when-should-it-be-used/742716",
+    "https://www.letribunaldunet.fr/buzz/que-veut-dire-lexpression-cest-carre.html"
+  ]
+}
