@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "statut": "brouillon",
+  "slug": "bed-rotting",
+  "mot": "Bed rotting",
+  "aussi_ecrit": [
+    "bed rot",
+    "bedrotting",
+    "bed-rotting",
+    "pourrir au lit"
+  ],
+  "prononciation": "bèd ro-tingue",
+  "nature": "nom / verbe (to bed rot)",
+  "definition": "Le « bed rotting », littéralement « pourrir au lit », c'est le fait de rester volontairement au lit pendant des heures, voire une journée entière, sans dormir : on scrolle, on grignote, on regarde des séries sous la couette. Pour la Gen Z, ce n'est pas de la paresse mais une pause revendiquée, une forme de « soin de soi » après une semaine trop chargée. On dit « je bed rot aujourd'hui » comme on disait « je fais la grasse matinée », sauf que là, ça dure jusqu'au soir. Un 1er janvier, si ton ado n'est pas sorti de sa chambre à 16 h, il ne boude pas : il est en plein bed rotting.",
+  "definition_courte": "Rester au lit toute la journée, exprès",
+  "origine": "L'expression vient de l'anglais « bed » (lit) et « to rot » (pourrir). Selon Know Your Meme, des blagues sur le fait de « rot in bed » circulent sur Twitter dès décembre 2017, puis sur Instagram en 2021. Le dictionnaire américain Merriam-Webster, qui a ajouté « bed rotting » en août 2026, date sa première utilisation connue de 2021. Le mot explose sur TikTok en 2022 et 2023, avec des vidéos de jeunes filmant leur journée sous la couette, entourés de snacks et d'écrans. Le 29 mai 2023, le New York Post en fait une « tendance self-care » de la Gen Z, et la presse du monde entier suit. En France, il arrive tel quel, en anglais, avec ses débats : vraie pause ou signe de déprime ?",
+  "exemple": "Hier soir, réveillon jusqu'à 4 h, alors aujourd'hui c'est bed rotting intégral : couette, chips et trois saisons d'une série.",
+  "traduction_boomer": "Faire la grasse mat' jusqu'au soir, comme un dimanche de pluie.",
+  "gene_parent": 3,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2023",
+  "meme": {
+    "description": "Sur TikTok, des vidéos filmées du lit : une couette en vrac, un plateau de snacks, l'ordinateur sur les genoux et la légende « bed rotting day ». Plus c'est assumé, plus ça fait de vues. Le mouvement a ensuite donné son lot de parodies, avec des « tutoriels » pour pourrir au lit « dans les règles de l'art ».",
+    "plateforme": "TikTok",
+    "annee": "2023",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XIXe siècle",
+      "dit": "Garder la chambre",
+      "incarne": "Oblomov, le héros du roman d'Ivan Gontcharov (1859), qui passe sa vie allongé sur son divan"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Faire la grasse matinée",
+      "incarne": "Le dimanche matin sans réveil, avant la messe ou le marché"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Buller",
+      "incarne": "Les matinées devant le Club Dorothée, en pyjama"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Glander",
+      "incarne": "L'ado affalé devant la télé, la zappette à la main"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Larver",
+      "incarne": "Les journées entières sous la couette avec le coffret DVD de Friends"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Bed rotting",
+      "incarne": "Les vidéos TikTok filmées du lit, snacks et écrans à portée de main"
+    }
+  ],
+  "genealogie": [
+    "Garder la chambre",
+    "Grasse matinée",
+    "Buller",
+    "Glander",
+    "Larver",
+    "Bed rotting"
+  ],
+  "trendle": {
+    "reponse": "IZI",
+    "libelle": "Izi",
+    "indices": [
+      "Un mot anglais écrit à la française, comme on l'entend.",
+      "Les ados le disent d'un contrôle, d'un jeu ou d'un niveau trop simple.",
+      "On le trouve souvent dans « c'est … » ou « trop … ».",
+      "Le contraire de « galère » ou de « chaud ».",
+      "Trois lettres : c'est « easy », facile."
+    ],
+    "explication": "« Izi », c'est « easy » (facile) en anglais, écrit comme ça se prononce. « Le contrôle de maths, c'était izi » veut dire qu'il était simple. Le bed rotting, lui, c'est izi : il suffit de ne pas se lever."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Bed rotting: the social media trend the Victorians would love",
+      "source": "The Conversation (repris par Nation.Cymru), Alice Vernon",
+      "url": "https://nation.cymru/culture/bed-rotting-the-social-media-trend-the-victorians-would-love",
+      "langue": "en",
+      "pourquoi": "Une spécialiste de la littérature du XIXe siècle montre que la jeune femme alanguie au lit était déjà une image romantique chez les Victoriens, et que le bed rotting est surtout une mise en scène."
+    },
+    {
+      "type": "article",
+      "titre": "Is ‘Bed Rotting’ Good or Bad for Your Sleep?",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/is-bed-rotting-good-or-bad-for-your-sleep/",
+      "langue": "en",
+      "pourquoi": "Des spécialistes du sommeil de Stanford et de l'UCLA expliquent pourquoi une journée au lit, ça passe, mais qu'en faire une habitude dérègle l'horloge interne."
+    },
+    {
+      "type": "livre",
+      "titre": "24/7. Le capitalisme à l'assaut du sommeil",
+      "auteur": "Jonathan Crary (traduit par Grégoire Chamayou)",
+      "editeur": "Zones",
+      "annee": "2014",
+      "pourquoi": "Un essai sur un monde connecté en permanence qui grignote le repos : de quoi comprendre pourquoi une génération revendique le droit de ne rien faire."
+    }
+  ],
+  "sources": [
+    "https://www.merriam-webster.com/dictionary/bed%20rotting",
+    "https://knowyourmeme.com/memes/bed-rotting",
+    "https://www.allodocteurs.fr/bed-rotting-oui-rester-au-lit-toute-la-journee-est-dangereux-pour-votre-sante-37180.html",
+    "https://www.sleepfoundation.org/sleep-hygiene/what-is-bed-rotting"
+  ]
+}
