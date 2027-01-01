@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-02",
+  "statut": "brouillon",
+  "slug": "beige-flag",
+  "mot": "Beige flag",
+  "aussi_ecrit": [
+    "beige flags",
+    "beigeflag",
+    "drapeau beige"
+  ],
+  "prononciation": "béje flague",
+  "nature": "nom",
+  "definition": "Un « beige flag », littéralement « drapeau beige », c'est une petite manie bizarre chez quelqu'un, surtout chez son ou sa partenaire : ni grave, ni géniale, juste étrange. Le red flag (drapeau rouge) dit « fuis », le green flag (drapeau vert) dit « fonce », le beige flag dit « tiens, c'est curieux… mais ça passe ». Exemples typiques : applaudir quand l'avion atterrit, tremper ses Oreo dans l'eau ou parler au GPS. Au départ, le mot visait autre chose : les profils de sites de rencontre si fades qu'ils en devenaient suspects. Aujourd'hui, c'est surtout une façon tendre de se moquer de celui qu'on aime.",
+  "definition_courte": "Une manie bizarre mais sans gravité chez quelqu'un",
+  "origine": "Le mot est construit sur « red flag » et « green flag », avec le beige, couleur réputée la plus fade du nuancier. Selon Know Your Meme et Dictionary.com, c'est la TikTokeuse @itscaito (Caitlin MacPhail), qui se surnomme « CEO des beige flags », qui l'a lancé le 8 mai 2022 avec une liste de « signes que tu es sûrement très ennuyeux » sur les applis de rencontre : aimer la série How I Met Your Mother, faire de « j'adore manger » un trait de personnalité… Urban Dictionary l'enregistre le 2 septembre 2022, et la presse anglaise s'en empare dix jours plus tard. Début 2023, le sens glisse : sur TikTok, on se met à lister les manies étranges mais attachantes de son partenaire, et le hashtag #beigeflag cumule des centaines de millions de vues. Le Merriam-Webster l'a ajouté à sa rubrique argot, avec un sens neutre : un trait « ni vraiment séduisant, ni rédhibitoire ».",
+  "exemple": "Mon copain dit merci à l'enceinte connectée à chaque fois qu'elle lui donne la météo : c'est pas un red flag, c'est un beige flag.",
+  "traduction_boomer": "Une petite manie, un travers attendrissant : « il a ses petites habitudes ».",
+  "gene_parent": 2,
+  "etat": "en-forme",
+  "rarete": "rare",
+  "apparu": "2022",
+  "meme": {
+    "description": "Sur TikTok, des vidéos où l'on filme son ou sa partenaire en pleine manie avec la légende « beige flag » : il applaudit à l'atterrissage, elle range ses livres par couleur, il met des minuteurs au lieu de réveils. La chute est toujours la même : « et pourtant je l'aime ».",
+    "plateforme": "TikTok",
+    "annee": "2023",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XVIIe siècle",
+      "dit": "Un travers",
+      "incarne": "Les Caractères de La Bruyère (1688), galerie de portraits de gens et de leurs petites manies"
+    },
+    {
+      "epoque": "1960",
+      "dit": "Avoir ses petites habitudes",
+      "incarne": "Monsieur Hulot, le héros de Jacques Tati, et ses gestes toujours un peu à côté"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Une lubie",
+      "incarne": "Le collectionneur de porte-clés ou de capsules de Champagne, rangées au millimètre"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Un tic",
+      "incarne": "Monica dans Friends, maniaque du rangement au point d'en faire un running gag"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Être un peu chelou",
+      "incarne": "Le pote qui met du ketchup sur ses pâtes et qui l'assume sur MSN"
+    },
+    {
+      "epoque": "2020",
+      "dit": "Beige flag",
+      "incarne": "Les vidéos TikTok de partenaires qui applaudissent à l'atterrissage"
+    }
+  ],
+  "genealogie": [
+    "Un travers",
+    "Ses petites habitudes",
+    "Une lubie",
+    "Un tic",
+    "Chelou",
+    "Beige flag"
+  ],
+  "trendle": {
+    "reponse": "REUF",
+    "libelle": "Reuf",
+    "indices": [
+      "Un mot de la famille, passé à la moulinette du verlan.",
+      "On l'entend dans le rap français depuis les années 2000, et encore plus aujourd'hui.",
+      "On le dit à sa frangine… ou à une copine très proche.",
+      "C'est un peu la version féminine de « frérot ».",
+      "Quatre lettres : c'est « sœur » à l'envers."
+    ],
+    "explication": "« Reuf », c'est « sœur » en verlan (« sœur » à l'envers donne « reu-seu », raccourci en « reuf »). On l'utilise pour sa sœur ou pour une amie très proche. Et ta reuf qui parle à ses plantes ? Un beige flag."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "From being mildly late to sucking on people's tears – what is a 'beige flag' on TikTok?",
+      "source": "The Conversation, Lisa Portolan",
+      "url": "https://theconversation.com/from-being-mildly-late-to-sucking-on-peoples-tears-what-is-a-beige-flag-on-tiktok-206408",
+      "langue": "en",
+      "pourquoi": "Une chercheuse de l'université Western Sydney raconte comment le mot est passé des profils fades des applis de rencontre aux manies assumées des couples installés, souvent sur le ton de la satire."
+    },
+    {
+      "type": "article",
+      "titre": "Move Over, Red: Beige Flags Are the Newest Dating App Warning Signs",
+      "source": "Vice, Romano Santos",
+      "url": "https://www.vice.com/en/article/what-beige-flags-dating-online-tinder-hinge-boring/",
+      "langue": "en",
+      "pourquoi": "L'article de 2022 qui interroge la créatrice du mot, Caitlin MacPhail : un instantané du sens d'origine, quand « beige » voulait dire « profil ennuyeux »."
+    },
+    {
+      "type": "livre",
+      "titre": "Les Nouvelles Lois de l'amour. Sexualité, couple et rencontres au temps du numérique",
+      "auteur": "Marie Bergström",
+      "editeur": "La Découverte",
+      "annee": "2019",
+      "pourquoi": "Une sociologue de l'Ined décortique les sites et applis de rencontre : de quoi comprendre pourquoi on en est venu à trier les gens avec des drapeaux de couleur."
+    }
+  ],
+  "sources": [
+    "https://www.dictionary.com/e/pop-culture/beige-flag",
+    "https://knowyourmeme.com/memes/beige-flag",
+    "https://www.merriam-webster.com/slang/beige-flag",
+    "https://time.com/6286130/tiktok-beige-flags",
+    "https://www.buzzwebzine.fr/lexique/beige-flag/"
+  ]
+}
