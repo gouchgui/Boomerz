@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-03",
+  "statut": "brouillon",
+  "slug": "en-pls",
+  "mot": "En PLS",
+  "aussi_ecrit": [
+    "pls",
+    "être en pls",
+    "mettre en pls",
+    "je suis en pls"
+  ],
+  "prononciation": "an pé-èl-èss",
+  "nature": "locution",
+  "definition": "Être « en PLS », c'est être au bout du rouleau : épuisé, dépité, sonné ou franchement mal. PLS veut dire « position latérale de sécurité », la position qu'on apprend en secourisme pour mettre une personne inconsciente sur le côté. Les jeunes l'utilisent pour exagérer un petit drame : une réunion interminable, un lendemain de fête, des clés oubliées, une série qui finit mal. Ça marche aussi dans l'autre sens : « mettre quelqu'un en PLS », c'est le mettre KO, au sens propre (dans un jeu) ou au sens figuré (avec une vanne ou une rupture).",
+  "definition_courte": "Épuisé, dépité, à terre, au bout du rouleau",
+  "origine": "Au départ, la PLS est un geste de premiers secours : on allonge sur le côté une victime inconsciente qui respire encore, pour éviter qu'elle s'étouffe. On l'apprend dans toutes les formations de secourisme. Au milieu des années 2010, le sigle glisse sur les réseaux sociaux : « je suis en PLS » devient une façon théâtrale de dire qu'on s'effondre. En novembre 2016, après l'élection de Donald Trump, Slate remarque que des internautes en masse se déclarent « en PLS », et Libération y voit un équivalent de la position fœtale. La consécration arrive en mai 2023 : « PLS » fait partie des nouveaux mots des dictionnaires de l'édition 2024, présenté par le Larousse comme « position latérale de sécurité, se sentir mal » et cité par Euronews parmi les entrées du Petit Robert, aux côtés de « quoicoubeh ».",
+  "exemple": "Trois heures de réunion sur le budget de la photocopieuse, je suis en PLS.",
+  "traduction_boomer": "Être sur les rotules, au fond du trou, lessivé.",
+  "gene_parent": 2,
+  "etat": "en-forme",
+  "rarete": "commune",
+  "apparu": "2015",
+  "meme": {
+    "description": "Sur Twitter puis sur TikTok, la réaction en image : une photo de quelqu'un (ou d'un chat) allongé de tout son long sur le côté, avec la légende « moi en PLS après… ». Le gag revient à chaque mauvaise nouvelle, du lundi matin à la fin d'une série.",
+    "plateforme": "Twitter",
+    "annee": "2016",
+    "embed_url": null
+  },
+  "generations": [
+    {
+      "epoque": "XIXe siècle",
+      "dit": "Tomber en pâmoison",
+      "incarne": "Les héroïnes évanouies des romans et des mélodrames romantiques, flacon de sels à portée de main"
+    },
+    {
+      "epoque": "1970",
+      "dit": "Être sur les rotules",
+      "incarne": "Le retour de vacances en 4L, après douze heures de bouchons sur la Nationale 7"
+    },
+    {
+      "epoque": "1980",
+      "dit": "Être au fond du trou",
+      "incarne": "Le lendemain de boum, en écoutant un slow en boucle sur le walkman"
+    },
+    {
+      "epoque": "1990",
+      "dit": "Être à l'ouest",
+      "incarne": "L'étudiant qui sort du bac de philo en se demandant ce qui vient de lui arriver"
+    },
+    {
+      "epoque": "2000",
+      "dit": "Être au bout de ma life",
+      "incarne": "Les statuts MSN dramatiques, avec smiley qui pleure"
+    },
+    {
+      "epoque": "2020",
+      "dit": "En PLS",
+      "incarne": "La photo d'un chat étalé sur le carrelage, légendée « moi après ma journée »"
+    }
+  ],
+  "genealogie": [
+    "Pâmoison",
+    "Sur les rotules",
+    "Au fond du trou",
+    "À l'ouest",
+    "Au bout de ma life",
+    "En PLS"
+  ],
+  "trendle": {
+    "reponse": "MALAISANT",
+    "libelle": "Malaisant",
+    "indices": [
+      "Un adjectif tout neuf, fabriqué à partir d'un nom très ancien.",
+      "Il est entré dans les dictionnaires en même temps que « PLS ».",
+      "On le dit d'une blague qui tombe à plat ou d'un silence qui dure trop.",
+      "C'est la version française de « cringe ».",
+      "Neuf lettres : ce qui provoque un malaise."
+    ],
+    "explication": "« Malaisant », c'est ce qui met mal à l'aise : une vanne ratée, un tonton qui danse le dab au mariage. Et si c'est vraiment trop malaisant, on finit… en PLS."
+  },
+  "pour_aller_plus_loin": [
+    {
+      "type": "article",
+      "titre": "Et si on sortait de la PLS pour regarder la réalité en face?",
+      "source": "Slate",
+      "url": "https://www.slate.fr/story/128300/pls-realite",
+      "langue": "fr",
+      "pourquoi": "Écrit en novembre 2016, au lendemain de l'élection de Trump, ce texte voit dans la vague de « je suis en PLS » un réflexe de repli émotionnel plutôt qu'une réaction politique : un bon instantané du moment où l'expression a explosé."
+    },
+    {
+      "type": "livre",
+      "titre": "Comment tu tchatches ! Dictionnaire du français contemporain des cités",
+      "auteur": "Jean-Pierre Goudaillier",
+      "editeur": "Maisonneuve & Larose",
+      "annee": "2001",
+      "pourquoi": "Un linguiste, préfacé par Claude Hagège, montre comment les jeunes inventent, tordent et recyclent les mots : sigles, verlan, emprunts. De quoi comprendre comment un terme de secourisme devient de l'argot."
+    }
+  ],
+  "sources": [
+    "https://sherpas.com/blog/parents/a/pls-definition",
+    "https://www.thelocal.fr/20221129/french-phrase-of-the-day-etre-en-pls",
+    "https://www.euronews.com/2023/05/11/know-your-pls-from-your-quoicoubeh-here-are-the-new-additions-to-frances-le-petit-robert",
+    "https://leclaireur.fnac.com/article/292034-pls-boboiser-bimbimbap-150-nouveaux-mots-integrent-le-larousse/",
+    "https://www.lavenir.net/actu/societe/2023/05/09/pls-megenrer-boboiser-voici-les-nouveaux-mots-du-larousse-et-du-petit-robert-2024-QBRVXZTVRBCCXCNLJXZTBIPM5E/"
+  ]
+}
